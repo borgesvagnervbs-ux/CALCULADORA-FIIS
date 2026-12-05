@@ -66,20 +66,25 @@ async function buscar(ticker) {
   return null;
 }
 
-// ---------- Lista oficial de FIIs da B3 ----------
+// ---------- Lista de FIIs negociados ----------
+// Só os códigos importam: o nome vem do Yahoo.
 async function listaB3() {
   const nomes = {};
-  for (let pagina = 1; pagina <= 20; pagina++) {
-    const q = Buffer.from(JSON.stringify({ language: "pt-br", typeFund: 7, pageNumber: pagina, pageSize: 120 })).toString("base64");
-    const res = await fetch(`https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedFundsSIG/${q}`, { headers: { "User-Agent": UA, Accept: "application/json" } });
-    if (!res.ok) throw new Error(`B3 HTTP ${res.status}`);
-    const j = await res.json();
-    if (pagina === 1) console.log("Exemplo B3:", JSON.stringify(j).slice(0, 400));
-    for (const f of j.results || []) {
-      const sigla = String(f.acronym || "").trim().toUpperCase();
-      if (/^[A-Z]{4}$/.test(sigla)) nomes[sigla + "11"] = String(f.tradingName || f.fundName || "").trim();
-    }
-    if (!j.page || pagina >= j.page.totalPages) break;
+  // Fundamentus: tabela com todos os FIIs negociados
+  try {
+    const res = await fetch("https://www.fundamentus.com.br/fii_resultado.php", { headers: { "User-Agent": UA, Accept: "text/html" } });
+    const html = await res.text();
+    console.log(`Fundamentus HTTP ${res.status}, ${html.length} bytes`);
+    for (const m of html.matchAll(/detalhes\.php\?papel=([A-Z]{4}11)/g)) nomes[m[1]] = nomes[m[1]] || "";
+  } catch (e) { console.warn("Fundamentus:", e.message); }
+  // B3 (sondagem)
+  for (const [ep, body] of [["GetListedFundsSIG", { typeFund: 7, pageNumber: 1, pageSize: 120 }], ["GetListedFunds", { typeFund: 7, pageNumber: 1, pageSize: 120 }], ["GetListedFundsSIG", { language: "pt-br", typeFund: 1, pageNumber: 1, pageSize: 120 }]]) {
+    try {
+      const q = Buffer.from(JSON.stringify(body)).toString("base64");
+      const res = await fetch(`https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/${ep}/${q}`, { headers: { "User-Agent": UA, Accept: "application/json" } });
+      const t = await res.text();
+      console.log(`B3 ${ep} ${JSON.stringify(body)}: HTTP ${res.status} ${t.slice(0, 250)}`);
+    } catch (e) { console.warn("B3:", e.message); }
   }
   return nomes;
 }
