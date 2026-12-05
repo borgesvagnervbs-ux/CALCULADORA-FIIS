@@ -1,4 +1,5 @@
-// Atualiza data/fiis.json com cotação e dividendos de todos os FIIs listados na B3\n// (mais os de scripts/tickers.txt, caso a lista da B3 esteja fora do ar).
+// Atualiza data/fiis.json com cotação e dividendos de todos os FIIs negociados
+// (lista do Fundamentus, mais scripts/tickers.txt caso ela esteja fora do ar).
 // Roda no GitHub Actions (Node 20+). Fonte: Yahoo Finance (com cookie/crumb).
 import { readFile, writeFile } from "node:fs/promises";
 
