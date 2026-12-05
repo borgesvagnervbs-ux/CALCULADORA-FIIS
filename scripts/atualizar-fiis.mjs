@@ -66,38 +66,24 @@ async function buscar(ticker) {
   return null;
 }
 
-// ---------- Lista de FIIs negociados ----------
+// ---------- Lista de FIIs negociados (Fundamentus) ----------
 // Só os códigos importam: o nome vem do Yahoo.
-async function listaB3() {
-  const nomes = {};
-  // Fundamentus: tabela com todos os FIIs negociados
-  try {
-    const res = await fetch("https://www.fundamentus.com.br/fii_resultado.php", { headers: { "User-Agent": UA, Accept: "text/html" } });
-    const html = await res.text();
-    console.log(`Fundamentus HTTP ${res.status}, ${html.length} bytes`);
-    for (const m of html.matchAll(/detalhes\.php\?papel=([A-Z]{4}11)/g)) nomes[m[1]] = nomes[m[1]] || "";
-  } catch (e) { console.warn("Fundamentus:", e.message); }
-  // B3 (sondagem)
-  for (const [ep, body] of [["GetListedFundsSIG", { typeFund: 7, pageNumber: 1, pageSize: 120 }], ["GetListedFunds", { typeFund: 7, pageNumber: 1, pageSize: 120 }], ["GetListedFundsSIG", { language: "pt-br", typeFund: 1, pageNumber: 1, pageSize: 120 }]]) {
-    try {
-      const q = Buffer.from(JSON.stringify(body)).toString("base64");
-      const res = await fetch(`https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/${ep}/${q}`, { headers: { "User-Agent": UA, Accept: "application/json" } });
-      const t = await res.text();
-      console.log(`B3 ${ep} ${JSON.stringify(body)}: HTTP ${res.status} ${t.slice(0, 250)}`);
-    } catch (e) { console.warn("B3:", e.message); }
-  }
-  return nomes;
+async function listaFIIs() {
+  const res = await fetch("https://www.fundamentus.com.br/fii_resultado.php", { headers: { "User-Agent": UA, Accept: "text/html" } });
+  if (!res.ok) throw new Error(`Fundamentus HTTP ${res.status}`);
+  const html = await res.text();
+  return [...new Set([...html.matchAll(/detalhes\.php\?papel=([A-Z]{4}11)/g)].map((m) => m[1]))];
 }
 
 // ---------- Execução ----------
-let nomesB3 = {};
+let listados = [];
 try {
-  nomesB3 = await listaB3();
-  console.log(`B3: ${Object.keys(nomesB3).length} FIIs listados.`);
+  listados = await listaFIIs();
+  console.log(`Fundamentus: ${listados.length} FIIs listados.`);
 } catch (e) {
-  console.warn("Lista da B3 indisponível:", e.message);
+  console.warn("Lista de FIIs indisponível; usando só scripts/tickers.txt:", e.message);
 }
-const todos = [...new Set([...tickers, ...Object.keys(nomesB3)])].sort();
+const todos = [...new Set([...tickers, ...listados])].sort();
 const caminho = new URL("../data/fiis.json", import.meta.url);
 let anterior = { fiis: {} };
 try { anterior = JSON.parse(await readFile(caminho, "utf8")); } catch {}
@@ -107,7 +93,6 @@ const porFonte = {};
 for (const t of todos) {
   const d = await buscar(t);
   if (d) {
-    if (nomesB3[t]) d.nomeB3 = nomesB3[t];
     fiis[t] = d;
     porFonte[d.fonte] = (porFonte[d.fonte] || 0) + 1;
   }

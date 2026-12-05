@@ -334,7 +334,7 @@
 
         $('btn-buscar').addEventListener('click', buscarCotacao);
         // ================= Sugestões enquanto digita =================
-        // A lista vem de data/fiis.json (todos os FIIs da B3 com cotação), sem banco de dados.
+        // A lista vem de data/fiis.json (todos os FIIs negociados, com cotação), sem banco de dados.
         const semAcento = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
         let indiceFIIs = null;
         let sugestoesAtuais = [];
@@ -344,8 +344,8 @@
             if (indiceFIIs) return indiceFIIs;
             const arq = await carregarArquivo();
             indiceFIIs = Object.entries(arq.fiis || {}).map(([codigo, d]) => {
-                const nome = d.nome || d.nomeB3 || '';
-                return { codigo, nome, cota: d.cota, busca: semAcento(codigo + ' ' + nome + ' ' + (d.nomeB3 || '')) };
+                const nome = d.nome || '';
+                return { codigo, nome, cota: d.cota, busca: semAcento(codigo + ' ' + nome) };
             });
             return indiceFIIs;
         }
