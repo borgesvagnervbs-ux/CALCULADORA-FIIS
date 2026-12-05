@@ -96,7 +96,15 @@
         }
 
         .busca-row { display: flex; gap: 8px; }
-        .busca-row input { text-transform: uppercase; }
+        .campo-busca { position: relative; flex: 1; }
+        .sugestoes { position: absolute; top: 100%; left: 0; right: 0; z-index: 10; background: #fff; border: 1px solid #ccc; border-top: 0; border-radius: 0 0 4px 4px; box-shadow: 0 6px 12px rgba(0,0,0,.12); max-height: 290px; overflow-y: auto; margin: 0; padding: 0; list-style: none; }
+        .sugestoes li { padding: 8px 10px; cursor: pointer; border-top: 1px solid #f0f0f0; display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+        .sugestoes li:first-child { border-top: 0; }
+        .sugestoes li.ativo, .sugestoes li:hover { background: #e8f1fd; }
+        .sugestoes .cod { font-weight: bold; color: #0056b3; flex: 0 0 auto; }
+        .sugestoes .nome { font-size: 12px; color: #555; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .sugestoes .preco { font-size: 12px; color: #333; flex: 0 0 auto; }
+        .sugestoes mark { background: #fff3a8; color: inherit; padding: 0; }
         .busca-row button { flex: 0 0 auto; padding: 10px 14px; font-size: 14px; }
         button:disabled { opacity: .6; cursor: wait; }
         .status { font-size: 13px; margin-top: 6px; min-height: 1em; color: #555; }
@@ -135,9 +143,12 @@
         <h2>Simulador de Investimento em FII</h2>
         <form id="simulador-form" novalidate>
             <div class="input-group">
-                <label for="nomeFundo">Código do Fundo (ex: MXRF11):</label>
+                <label for="nomeFundo">Código ou nome do Fundo (ex: MXRF11 ou Maxi Renda):</label>
                 <div class="busca-row">
-                    <input type="text" id="nomeFundo" name="nomeFundo" maxlength="8" autocomplete="off" required>
+                    <div class="campo-busca">
+                        <input type="text" id="nomeFundo" name="nomeFundo" maxlength="60" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="lista-sugestoes" placeholder="Comece a digitar..." required>
+                        <ul id="lista-sugestoes" class="sugestoes" role="listbox" hidden></ul>
+                    </div>
                     <button type="button" id="btn-buscar">Buscar cotação</button>
                 </div>
                 <div id="status-busca" class="status"></div>
@@ -227,7 +238,7 @@
             }
         }
 
-        async function buscarNoArquivo(ticker) {
+        async function carregarArquivo() {
             if (!cacheArquivo) {
                 try {
                     cacheArquivo = await fetchComTempo('data/fiis.json?t=' + Date.now(), 8000);
@@ -236,6 +247,11 @@
                     cacheArquivo = { fiis: {} };
                 }
             }
+            return cacheArquivo;
+        }
+
+        async function buscarNoArquivo(ticker) {
+            await carregarArquivo();
             const d = cacheArquivo.fiis && cacheArquivo.fiis[ticker];
             if (!d || !d.cota) return null;
             return { ...d, fonte: d.fonte || 'Yahoo Finance', atualizadoEm: cacheArquivo.atualizadoEm };
@@ -275,10 +291,17 @@
         }
 
         async function buscarCotacao() {
-            const ticker = $('nomeFundo').value.trim().toUpperCase();
+            let ticker = $('nomeFundo').value.trim().toUpperCase();
+            if (ticker && !/^[A-Z]{4}\d{1,2}[A-Z]?$/.test(ticker)) {
+                // Digitou um nome: usa o primeiro FII da lista que combina
+                const q = semAcento(ticker);
+                const f = (await obterIndice()).find(x => x.busca.includes(q));
+                if (f) ticker = f.codigo;
+            }
             $('nomeFundo').value = ticker;
+            fecharSugestoes();
             if (!/^[A-Z]{4}\d{1,2}[A-Z]?$/.test(ticker)) {
-                setStatus('Digite um código válido, por exemplo MXRF11.', 'erro');
+                setStatus('Não encontrei esse fundo. Digite o código, por exemplo MXRF11, ou escolha uma sugestão.', 'erro');
                 return false;
             }
 
@@ -310,13 +333,101 @@
         }
 
         $('btn-buscar').addEventListener('click', buscarCotacao);
+        // ================= Sugestões enquanto digita =================
+        // A lista vem de data/fiis.json (todos os FIIs da B3 com cotação), sem banco de dados.
+        const semAcento = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+        let indiceFIIs = null;
+        let sugestoesAtuais = [];
+        let ativo = -1;
+
+        async function obterIndice() {
+            if (indiceFIIs) return indiceFIIs;
+            const arq = await carregarArquivo();
+            indiceFIIs = Object.entries(arq.fiis || {}).map(([codigo, d]) => {
+                const nome = d.nome || d.nomeB3 || '';
+                return { codigo, nome, cota: d.cota, busca: semAcento(codigo + ' ' + nome + ' ' + (d.nomeB3 || '')) };
+            });
+            return indiceFIIs;
+        }
+
+        function destacar(texto, termo) {
+            const t = esc(texto);
+            if (!termo) return t;
+            const i = semAcento(texto).indexOf(semAcento(termo));
+            if (i < 0) return t;
+            return esc(texto.slice(0, i)) + '<mark>' + esc(texto.slice(i, i + termo.length)) + '</mark>' + esc(texto.slice(i + termo.length));
+        }
+
+        function fecharSugestoes() {
+            $('lista-sugestoes').hidden = true;
+            $('nomeFundo').setAttribute('aria-expanded', 'false');
+            sugestoesAtuais = [];
+            ativo = -1;
+        }
+
+        function marcarAtivo(i) {
+            ativo = i;
+            [...$('lista-sugestoes').children].forEach((li, j) => li.classList.toggle('ativo', j === i));
+            const li = $('lista-sugestoes').children[i];
+            if (li) li.scrollIntoView({ block: 'nearest' });
+        }
+
+        async function mostrarSugestoes() {
+            const termo = $('nomeFundo').value.trim();
+            if (!termo) return fecharSugestoes();
+            const q = semAcento(termo);
+            const idx = await obterIndice();
+            if ($('nomeFundo').value.trim() !== termo) return; // usuário continuou digitando
+            const peso = (f) => (f.codigo.toLowerCase().startsWith(q) ? 0 : f.codigo.toLowerCase().includes(q) ? 1 : 2);
+            sugestoesAtuais = idx.filter(f => f.busca.includes(q))
+                .sort((a, b) => peso(a) - peso(b) || a.codigo.localeCompare(b.codigo))
+                .slice(0, 10);
+            const ul = $('lista-sugestoes');
+            if (!sugestoesAtuais.length) {
+                ul.innerHTML = '<li style="cursor:default;color:#777">Nenhum FII encontrado na lista. Você ainda pode digitar o código completo.</li>';
+            } else {
+                ul.innerHTML = sugestoesAtuais.map((f, i) => `
+                    <li role="option" data-i="${i}">
+                        <span class="cod">${destacar(f.codigo, termo)}</span>
+                        <span class="nome">${destacar(f.nome, termo)}</span>
+                        <span class="preco">R$ ${moeda(f.cota)}</span>
+                    </li>`).join('');
+            }
+            ul.hidden = false;
+            $('nomeFundo').setAttribute('aria-expanded', 'true');
+            ativo = -1;
+        }
+
+        function escolher(i) {
+            const f = sugestoesAtuais[i];
+            if (!f) return;
+            $('nomeFundo').value = f.codigo;
+            fecharSugestoes();
+            buscarCotacao();
+        }
+
+        $('nomeFundo').addEventListener('input', () => { ultimoTickerBuscado = null; mostrarSugestoes(); });
+        $('nomeFundo').addEventListener('focus', () => { if ($('nomeFundo').value.trim() && !ultimoTickerBuscado) mostrarSugestoes(); });
+        $('nomeFundo').addEventListener('blur', () => setTimeout(fecharSugestoes, 150));
+        $('lista-sugestoes').addEventListener('mousedown', (e) => {
+            e.preventDefault(); // não tira o foco do campo
+            const li = e.target.closest('li[data-i]');
+            if (li) escolher(+li.dataset.i);
+        });
         $('nomeFundo').addEventListener('keydown', (e) => {
-            if (e.key === 'Enter') { e.preventDefault(); buscarCotacao(); }
+            const aberto = !$('lista-sugestoes').hidden && sugestoesAtuais.length;
+            if (e.key === 'ArrowDown' && aberto) { e.preventDefault(); marcarAtivo((ativo + 1) % sugestoesAtuais.length); }
+            else if (e.key === 'ArrowUp' && aberto) { e.preventDefault(); marcarAtivo((ativo - 1 + sugestoesAtuais.length) % sugestoesAtuais.length); }
+            else if (e.key === 'Escape') { fecharSugestoes(); }
+            else if (e.key === 'Enter') {
+                e.preventDefault();
+                const exato = /^[A-Z]{4}\d{1,2}[A-Z]?$/i.test($('nomeFundo').value.trim());
+                if (aberto && (ativo >= 0 || !exato)) escolher(Math.max(ativo, 0));
+                else { fecharSugestoes(); buscarCotacao(); }
+            }
         });
-        $('nomeFundo').addEventListener('change', () => {
-            const t = $('nomeFundo').value.trim().toUpperCase();
-            if (t && t !== ultimoTickerBuscado) buscarCotacao();
-        });
+        // Carrega a lista em segundo plano para as sugestões aparecerem na hora
+        obterIndice();
 
         // ================= Simulação =================
         // Compra só cotas inteiras. O troco fica guardado e entra na compra do mês seguinte.

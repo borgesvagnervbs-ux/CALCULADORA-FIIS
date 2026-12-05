@@ -70,11 +70,11 @@ async function buscar(ticker) {
 async function listaB3() {
   const nomes = {};
   for (let pagina = 1; pagina <= 20; pagina++) {
-    const q = Buffer.from(JSON.stringify({ typeFund: 7, pageNumber: pagina, pageSize: 120 })).toString("base64");
+    const q = Buffer.from(JSON.stringify({ language: "pt-br", typeFund: 7, pageNumber: pagina, pageSize: 120 })).toString("base64");
     const res = await fetch(`https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedFundsSIG/${q}`, { headers: { "User-Agent": UA, Accept: "application/json" } });
     if (!res.ok) throw new Error(`B3 HTTP ${res.status}`);
     const j = await res.json();
-    if (pagina === 1) console.log("Exemplo B3:", JSON.stringify(j.results?.[0]));
+    if (pagina === 1) console.log("Exemplo B3:", JSON.stringify(j).slice(0, 400));
     for (const f of j.results || []) {
       const sigla = String(f.acronym || "").trim().toUpperCase();
       if (/^[A-Z]{4}$/.test(sigla)) nomes[sigla + "11"] = String(f.tradingName || f.fundName || "").trim();
