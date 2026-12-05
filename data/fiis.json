@@ -1,6 +1,102 @@
 {
- "atualizadoEm": "2026-12-05T23:14:43.265Z",
+ "atualizadoEm": "2026-12-05T23:51:48.257Z",
  "fiis": {
+  "AAZQ11": {
+   "nome": "Az Quest Sole Fundo De Investimento Nas Cadeias Produtivas Do Agronegocio - Fiagro - Imobiliario",
+   "cota": 5.29,
+   "dividendo": 0.05,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.1875,
+   "fonte": "Yahoo Finance"
+  },
+  "ABCP11": {
+   "nome": "FII ABC Plaza Shopping Fund",
+   "cota": 66,
+   "dividendo": 0.55,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.5833,
+   "fonte": "Yahoo Finance"
+  },
+  "ADSH11": {
+   "nome": "Ad Shopping Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 10.9,
+   "dividendo": 0.03,
+   "dataDividendo": "2026-11-17",
+   "media12m": 0.0367,
+   "fonte": "Yahoo Finance"
+  },
+  "AERO11": {
+   "nome": "Hco Opps Aero I Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 100.01,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "AFHF11": {
+   "nome": "AF Invest Real Estate Multiestrategia Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 9.99,
+   "dividendo": 0.12,
+   "dataDividendo": "2026-11-17",
+   "media12m": 0.1323,
+   "fonte": "Yahoo Finance"
+  },
+  "AFHI11": {
+   "nome": "Af Invest Cri Fundo De Investimento Imobiliario - Recebiveis Imobiliarios",
+   "cota": 93.54,
+   "dividendo": 0.97,
+   "dataDividendo": "2026-11-17",
+   "media12m": 0.9988,
+   "fonte": "Yahoo Finance"
+  },
+  "AGRX11": {
+   "nome": "Fiagro Agrx",
+   "cota": 7.75,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "AIEC11": {
+   "nome": "Autonomy Edifícios Corporativos Fundo de Investimento Imobiliario",
+   "cota": 71.95,
+   "dividendo": 0.38,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.3582,
+   "fonte": "Yahoo Finance"
+  },
+  "AJFI11": {
+   "nome": "Capitania Malls Fundo De Investimento Imobiliario",
+   "cota": 8.27,
+   "dividendo": 0.062,
+   "dataDividendo": "2026-11-17",
+   "media12m": 0.0553,
+   "fonte": "Yahoo Finance"
+  },
+  "ALMI11": {
+   "nome": "Fundo De Investimento Imobiliario Torre Almirante",
+   "cota": 597.11,
+   "dividendo": 8.3312,
+   "dataDividendo": "2026-12-01",
+   "media12m": 4.1024,
+   "fonte": "Yahoo Finance"
+  },
+  "ALZC11": {
+   "nome": "Alianza Crédito Imobiliário Fundo De Investimento Imobiliário",
+   "cota": 6.44,
+   "dividendo": 0.09,
+   "dataDividendo": "2026-11-18",
+   "media12m": 0.0988,
+   "fonte": "Yahoo Finance"
+  },
+  "ALZM11": {
+   "nome": "Alianza Multiestrategia Fundo De Investimento Imobiliario",
+   "cota": 6.4,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
   "ALZR11": {
    "nome": "Alianza Trust Renda Imobiliaria Fundo Investimento Imobiliario",
    "cota": 9.83,
@@ -9,12 +105,292 @@
    "media12m": 0.0839,
    "fonte": "Yahoo Finance"
   },
+  "ALZT11": {
+   "nome": "Alianza Títulos Imobiliários Fundo De Investimento Imobiliário",
+   "cota": 33,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "ANCR11": {
+   "nome": "Fundo de Investimento Imobiliário - FII Ancar IC",
+   "cota": 199.44,
+   "dividendo": 0.5578,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.999,
+   "fonte": "Yahoo Finance"
+  },
+  "APTO11": {
+   "nome": "Navi Residencial Fundo De Investimento Imobiliario",
+   "cota": 5.9,
+   "dividendo": 0.135,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.085,
+   "fonte": "Yahoo Finance"
+  },
+  "APXM11": {
+   "nome": "Vinci Malls II Fundo de Investimento Imobiliário Responsabilidade Limitada",
+   "cota": 48,
+   "dividendo": 0.2852,
+   "dataDividendo": "2026-11-23",
+   "media12m": 0.2905,
+   "fonte": "Yahoo Finance"
+  },
+  "AQPA11": {
+   "nome": "Arquipeo Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 1,
+   "dividendo": 0.0085,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0068,
+   "fonte": "Yahoo Finance"
+  },
+  "AROA11": {
+   "nome": "Aroeira 333 Renda Logastica Fundo De Investimento Imobiliario",
+   "cota": 1.35,
+   "dividendo": 0.0076,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0075,
+   "fonte": "Yahoo Finance"
+  },
+  "ARRI11": {
+   "nome": "Fundo De Investimento Imobiliario Atrio Reit Recebiveis Imobiliarios",
+   "cota": 2.98,
+   "dividendo": 0.05,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0683,
+   "fonte": "Yahoo Finance"
+  },
+  "ARTE11": {
+   "nome": "Artemis Fundo De Investimento Imobiliario",
+   "cota": 5.6,
+   "dividendo": 0.12,
+   "dataDividendo": "2026-11-11",
+   "media12m": 0.1125,
+   "fonte": "Yahoo Finance"
+  },
+  "ARXD11": {
+   "nome": "Arx Dover Recebiveis Fundo De Investimento Imobiliario",
+   "cota": 6.53,
+   "dividendo": 0.09,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0917,
+   "fonte": "Yahoo Finance"
+  },
+  "ASRF11": {
+   "nome": "Asa Retrofits I Fundo De Investimento Imobiliario",
+   "cota": 12290,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "ATSA11": {
+   "nome": "Cshg Atrium Shopping Santo Andr Fundo De Investimento Imobilirio Fii",
+   "cota": 60.39,
+   "dividendo": 0.2,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.31,
+   "fonte": "Yahoo Finance"
+  },
+  "AUMT11": {
+   "nome": "Fundo De Investimento Imobiliário Aurum Terra Responsabilidade Limitada",
+   "cota": 100,
+   "dividendo": 1.1339,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.1339,
+   "fonte": "Yahoo Finance"
+  },
+  "AURB11": {
+   "nome": "Alianza Urban Hub Renda Fundo De Investimento Imobiliario",
+   "cota": 87.68,
+   "dividendo": 0.4,
+   "dataDividendo": "2026-11-16",
+   "media12m": 0.4736,
+   "fonte": "Yahoo Finance"
+  },
+  "AVUR11": {
+   "nome": "Arch Vanguarda Unidades Residenciais Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 88.19,
+   "dividendo": 3.4,
+   "dataDividendo": "2026-12-01",
+   "media12m": 2.4777,
+   "fonte": "Yahoo Finance"
+  },
+  "AZPL11": {
+   "nome": "Az Quest Panorama Logistica Fundo De Investimento Imobiliario Renda",
+   "cota": 7.58,
+   "dividendo": 0.075,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0762,
+   "fonte": "Yahoo Finance"
+  },
+  "BARI11": {
+   "nome": "Fundo De Investimento Imobiliario Barigui Rendimentos Imobiliario I Fii",
+   "cota": 79.2,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "BBFI11": {
+   "nome": "BB Fundo De Investimento Imobiliario Progressivo",
+   "cota": 629,
+   "dividendo": 55.8944,
+   "dataDividendo": "2026-02-10",
+   "media12m": 55.8944,
+   "fonte": "Yahoo Finance"
+  },
+  "BBFO11": {
+   "nome": "BB Fundos De Fundos - Fundo De Investimento Imobiliario",
+   "cota": 57.6,
+   "dividendo": 0.67,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.8783,
+   "fonte": "Yahoo Finance"
+  },
+  "BBGO11": {
+   "nome": "Bb Fundo De Investimento De Credito Fiagro-Imobiliario",
+   "cota": 61.19,
+   "dividendo": 0.8,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.8433,
+   "fonte": "Yahoo Finance"
+  },
+  "BBIG11": {
+   "nome": "Bb Premium Malls Fundo De Investimento Imobiliário De Responsabilidade Limitada",
+   "cota": 5.22,
+   "dividendo": 0.04,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0533,
+   "fonte": "Yahoo Finance"
+  },
+  "BBRC11": {
+   "nome": "BB Renda Corporativa Fundo de Investimento Imobiliário - FII",
+   "cota": 98.3,
+   "dividendo": 1.05,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.2292,
+   "fonte": "Yahoo Finance"
+  },
+  "BCIA11": {
+   "nome": "Bradesco Carteira Imobiliaria Ativa Fundos de Investimento Imobiliario",
+   "cota": 80.1,
+   "dividendo": 0.86,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.8692,
+   "fonte": "Yahoo Finance"
+  },
   "BCRI11": {
    "nome": "Banestes Recebiveis Imobiliarios Fundo Investimento Imobiliario FII",
    "cota": 50.36,
    "dividendo": 0.63,
    "dataDividendo": "2026-12-01",
    "media12m": 0.7458,
+   "fonte": "Yahoo Finance"
+  },
+  "BFCC11": {
+   "nome": "Bfc Fundo De Investimento Imobiliario",
+   "cota": 105.48,
+   "dividendo": 0.7348,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.7217,
+   "fonte": "Yahoo Finance"
+  },
+  "BGRB11": {
+   "nome": "Bgr B32 Fundo De Investimento Imobiliario",
+   "cota": 120,
+   "dividendo": 0.35,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.5495,
+   "fonte": "Yahoo Finance"
+  },
+  "BICE11": {
+   "nome": "Brio Credito Estruturado - Fundo De Investimento Imobiliario",
+   "cota": 365,
+   "dividendo": 0.4,
+   "dataDividendo": "2026-12-01",
+   "media12m": 30.3917,
+   "fonte": "Yahoo Finance"
+  },
+  "BIME11": {
+   "nome": "Brio Multiestrategia - Fundo De Investimento Imobiliario",
+   "cota": 4.37,
+   "dividendo": 0.06,
+   "dataDividendo": "2026-11-09",
+   "media12m": 0.0645,
+   "fonte": "Yahoo Finance"
+  },
+  "BIPD11": {
+   "nome": "Brio Real Estate IV - Fundo De Investimento Imobiliario - Fund",
+   "cota": 989.33,
+   "dividendo": 2.85,
+   "dataDividendo": "2026-08-07",
+   "media12m": 8.14,
+   "fonte": "Yahoo Finance"
+  },
+  "BIPE11": {
+   "nome": "Brio Real Estate V - Fundo De Investimento Imobiliario",
+   "cota": 1000,
+   "dividendo": 29.78,
+   "dataDividendo": "2026-09-09",
+   "media12m": 29.78,
+   "fonte": "Yahoo Finance"
+  },
+  "BLCA11": {
+   "nome": "Bluemacaw Catuai Triple A Fundo De Investimento Imobiliario",
+   "cota": 85.47,
+   "dividendo": 0.55,
+   "dataDividendo": "2026-11-11",
+   "media12m": 0.93,
+   "fonte": "Yahoo Finance"
+  },
+  "BLMG11": {
+   "nome": "Bluemacaw Logastica Fundo De Investimento ImobiliaRio",
+   "cota": 26.61,
+   "dividendo": 0.39,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.3951,
+   "fonte": "Yahoo Finance"
+  },
+  "BLMO11": {
+   "nome": "Bluemacaw Office Fund Ii - Fundo De Investimento Imobiliario",
+   "cota": 94.99,
+   "dividendo": 0.35,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.455,
+   "fonte": "Yahoo Finance"
+  },
+  "BLOG11": {
+   "nome": "Bluecap Log Fundo De Investimento Imobiliario",
+   "cota": 7.8,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "BLUR11": {
+   "nome": "Fundo De Investimento Imobiliario - Blue Recebiveis Imobiliarios",
+   "cota": 76.03,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "BMLC11": {
+   "nome": "Fundo de Investimento Imobiliário Rio Bravo Renda Corporativa",
+   "cota": 100.02,
+   "dividendo": 0.8,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.75,
+   "fonte": "Yahoo Finance"
+  },
+  "BNFS11": {
+   "nome": "Banrisul N Front Fund Investment IMO FII Fund",
+   "cota": 30.5,
+   "dividendo": 0.4,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.5,
    "fonte": "Yahoo Finance"
   },
   "BPML11": {
@@ -41,12 +417,52 @@
    "media12m": 0.41,
    "fonte": "Yahoo Finance"
   },
+  "BRIP11": {
+   "nome": "Brio Real Estate III - Fundo De Investimento Imobiliario",
+   "cota": 600,
+   "dividendo": 25.53,
+   "dataDividendo": "2026-08-10",
+   "media12m": 37.1325,
+   "fonte": "Yahoo Finance"
+  },
+  "BROF11": {
+   "nome": "Brpr Corporate Offices Fundo De Investimento Imobiliario",
+   "cota": 56.34,
+   "dividendo": 0.57,
+   "dataDividendo": "2026-11-19",
+   "media12m": 0.5645,
+   "fonte": "Yahoo Finance"
+  },
+  "BTAL11": {
+   "nome": "FII Btg Pactual Agro Logistica",
+   "cota": 77.88,
+   "dividendo": 1,
+   "dataDividendo": "2026-11-23",
+   "media12m": 0.9955,
+   "fonte": "Yahoo Finance"
+  },
   "BTCI11": {
    "nome": "Fundo Infestimento Imobiliario Btg Pactual Credito Imobiliario",
    "cota": 8.02,
    "dividendo": 0.085,
    "dataDividendo": "2026-11-10",
    "media12m": 0.0968,
+   "fonte": "Yahoo Finance"
+  },
+  "BTHF11": {
+   "nome": "Btg Pactual Real Estate Hedge Fund Fii Fundo De Investimento Imobiliario",
+   "cota": 8.02,
+   "dividendo": 0.101,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.1015,
+   "fonte": "Yahoo Finance"
+  },
+  "BTHI11": {
+   "nome": "Btg Pactual Hoteis Fundo De Investimento Imobiliario",
+   "cota": 43.49,
+   "dividendo": 0.45,
+   "dataDividendo": "2026-11-06",
+   "media12m": 0.4114,
    "fonte": "Yahoo Finance"
   },
   "BTLG11": {
@@ -57,11 +473,187 @@
    "media12m": 0.8057,
    "fonte": "Yahoo Finance"
   },
+  "BTML11": {
+   "nome": "Barra Malls Fundo De Investimento Imobiliario",
+   "cota": 111.28,
+   "dividendo": 1.13,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.1673,
+   "fonte": "Yahoo Finance"
+  },
+  "BTRA11": {
+   "nome": "Fundo De Investimento Imobiliario Btg Pactual Terras Agricolas",
+   "cota": 60.61,
+   "dividendo": 1,
+   "dataDividendo": "2026-11-24",
+   "media12m": 0.9273,
+   "fonte": "Yahoo Finance"
+  },
+  "BTRU11": {
+   "nome": "BTG Pactual Renda Urbana Fundo de Investimento Imobiliário",
+   "cota": 85.5,
+   "dividendo": 0.85,
+   "dataDividendo": "2026-11-23",
+   "media12m": 0.8625,
+   "fonte": "Yahoo Finance"
+  },
+  "BTSG11": {
+   "nome": "Imob IV Fundo De Investimento Imobiliario",
+   "cota": 146.92,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "BTSI11": {
+   "nome": "Btsp II Fundo De Investimento Imobiliario - Fii",
+   "cota": 109.15,
+   "dividendo": 0.83,
+   "dataDividendo": "2026-11-24",
+   "media12m": 0.8264,
+   "fonte": "Yahoo Finance"
+  },
+  "BTWR11": {
+   "nome": "Btowers Fundo Investimento Imobiliario",
+   "cota": 92.49,
+   "dividendo": 0.6,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.693,
+   "fonte": "Yahoo Finance"
+  },
+  "BTYU11": {
+   "nome": "BTG Pactual You Inc. Desenvolvimento Imobiliario - Fundo De Investimento Imobiliario Resp Limitada",
+   "cota": 535,
+   "dividendo": 5,
+   "dataDividendo": "2026-10-15",
+   "media12m": 7.8345,
+   "fonte": "Yahoo Finance"
+  },
+  "BVAR11": {
+   "nome": "Fundo de Investimento Imobiliário Brasil Varejo - FII",
+   "cota": 1144.33,
+   "dividendo": 5,
+   "dataDividendo": "2026-11-16",
+   "media12m": 16.5223,
+   "fonte": "Yahoo Finance"
+  },
+  "CACR11": {
+   "nome": "Supernova Fundo De Investimento Imobiliario - Recebiveis Imobiliarios",
+   "cota": 9.03,
+   "dividendo": 0.04,
+   "dataDividendo": "2026-09-01",
+   "media12m": 0.9129,
+   "fonte": "Yahoo Finance"
+  },
+  "CARE11": {
+   "nome": "Brazilian Graveyard Death Care Services Fundo Investimento Imobiliario - Fii",
+   "cota": 6,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "CBOP11": {
+   "nome": "Castello Branco Off Park Fund In Im",
+   "cota": 26.5,
+   "dividendo": 0.2,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.205,
+   "fonte": "Yahoo Finance"
+  },
+  "CCME11": {
+   "nome": "Canuma Capital Multiestrategia Fundo De Investimento Imobiliario",
+   "cota": 8.76,
+   "dividendo": 0.086,
+   "dataDividendo": "2026-11-11",
+   "media12m": 0.0865,
+   "fonte": "Yahoo Finance"
+  },
+  "CCVA11": {
+   "nome": "Canuma Capital Renda Varejo Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 100.07,
+   "dividendo": 16.7003,
+   "dataDividendo": "2026-11-09",
+   "media12m": 2.6175,
+   "fonte": "Yahoo Finance"
+  },
+  "CEOC11": {
+   "nome": "Fundo de Investimento Imobiliário FII CEO Cyrela Fund",
+   "cota": 40.99,
+   "dividendo": 0.53,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.471,
+   "fonte": "Yahoo Finance"
+  },
+  "CFII11": {
+   "nome": "CF3 Fundo De Investimento Imobiliario",
+   "cota": 365,
+   "dividendo": 85,
+   "dataDividendo": "2026-10-08",
+   "media12m": 77.725,
+   "fonte": "Yahoo Finance"
+  },
+  "CJCT11": {
+   "nome": "Cidade Jardim Continental Tower Fundo De Investimento Imobiliario",
+   "cota": 87.49,
+   "dividendo": 0.24,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.2732,
+   "fonte": "Yahoo Finance"
+  },
+  "CLIN11": {
+   "nome": "Clave Indices De Precos Fundo De Investimento Imobiliario",
+   "cota": 83.18,
+   "dividendo": 0.9,
+   "dataDividendo": "2026-11-11",
+   "media12m": 1,
+   "fonte": "Yahoo Finance"
+  },
+  "CNES11": {
+   "nome": "Fundo De Investimento Imobiliario Bm Cenesp - Fii - Inicio De Negociacao",
+   "cota": 1.47,
+   "dividendo": 0.0074,
+   "dataDividendo": "2026-06-23",
+   "media12m": 0.0099,
+   "fonte": "Yahoo Finance"
+  },
+  "CPFF11": {
+   "nome": "Capitania Reit FOF - Fundo De Investimento Imobiliario",
+   "cota": 69.9,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "CPLG11": {
+   "nome": "Capitania Logistica Fundo De Investimento Imobiliario - Responsabilidade Limitada",
+   "cota": 10.97,
+   "dividendo": 0.13,
+   "dataDividendo": "2026-11-17",
+   "media12m": 0.1324,
+   "fonte": "Yahoo Finance"
+  },
+  "CPOF11": {
+   "nome": "Capitania Office Properties FII - Fundo De Investimento Imobiliario",
+   "cota": 120,
+   "dividendo": 2,
+   "dataDividendo": "2026-11-18",
+   "media12m": 1.2166,
+   "fonte": "Yahoo Finance"
+  },
   "CPSH11": {
    "nome": "Capitania Shoppings Fundo De Investimento Imobiliario",
    "cota": 9.53,
    "dividendo": 0.11,
    "dataDividendo": "2026-11-17",
+   "media12m": 0.11,
+   "fonte": "Yahoo Finance"
+  },
+  "CPTR11": {
+   "nome": "Capitania Agro Strategies - Fiagro - Imobiliario Fund",
+   "cota": 6.61,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-11-13",
    "media12m": 0.11,
    "fonte": "Yahoo Finance"
   },
@@ -73,12 +665,460 @@
    "media12m": 0.09,
    "fonte": "Yahoo Finance"
   },
+  "CPUR11": {
+   "nome": "Capitania HBC Renda Urbana Fundo De Investimento Imobiliario",
+   "cota": 10.33,
+   "dividendo": 0.065,
+   "dataDividendo": "2026-11-17",
+   "media12m": 0.0918,
+   "fonte": "Yahoo Finance"
+  },
+  "CRAA11": {
+   "nome": "Sparta Fiagro Fundo De Investimento Nas Cadeias Produtivas Agroindustriais - Imobiliario",
+   "cota": 85.98,
+   "dividendo": 0.95,
+   "dataDividendo": "2026-11-10",
+   "media12m": 1.1455,
+   "fonte": "Yahoo Finance"
+  },
+  "CRFF11": {
+   "nome": "Caixa Rio Bravo Fundo De Fundos De Investimento Imobiliario II-Cotas",
+   "cota": 64.69,
+   "dividendo": 0.65,
+   "dataDividendo": "2026-12-02",
+   "media12m": 0.6467,
+   "fonte": "Yahoo Finance"
+  },
+  "CTXT11": {
+   "nome": "Fundo Invest Imobiliario Centro Textil Internacional - Cotas Fund",
+   "cota": 4.07,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "CXAG11": {
+   "nome": "Fundo De Investimento Imobiliario Caixa Agencias",
+   "cota": 71,
+   "dividendo": 0.75,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.7842,
+   "fonte": "Yahoo Finance"
+  },
+  "CXCE11": {
+   "nome": "Fundo de Investimento Caixa Cedae",
+   "cota": 39.99,
+   "dividendo": 0.4994,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.4786,
+   "fonte": "Yahoo Finance"
+  },
+  "CXCI11": {
+   "nome": "Fundo De Investimento Imobiliario Caixa Carteira Imobiliaria",
+   "cota": 62.27,
+   "dividendo": 0.75,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.7636,
+   "fonte": "Yahoo Finance"
+  },
+  "CXCO11": {
+   "nome": "Fundo De Investimento Imobiliario Caixa Imoveis Corporativos",
+   "cota": 72.5,
+   "dividendo": 0.75,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.7633,
+   "fonte": "Yahoo Finance"
+  },
+  "CXRI11": {
+   "nome": "CXFI - Caixa Rio Bravo Fundo Fundos",
+   "cota": 63.69,
+   "dividendo": 0.65,
+   "dataDividendo": "2026-12-02",
+   "media12m": 0.635,
+   "fonte": "Yahoo Finance"
+  },
+  "CXTL11": {
+   "nome": "Fundo De Investimento Imobiliário Caixa Trx Logística Renda",
+   "cota": 345,
+   "dividendo": 2.3116,
+   "dataDividendo": "2026-09-01",
+   "media12m": 0.9099,
+   "fonte": "Yahoo Finance"
+  },
+  "CYLD11": {
+   "nome": "Cyrela Desenvolvimento Logistico Fundo De Investimento Imobiliario",
+   "cota": 120,
+   "dividendo": 9.8986,
+   "dataDividendo": "2026-11-18",
+   "media12m": 13.1987,
+   "fonte": "Yahoo Finance"
+  },
+  "DAMA11": {
+   "nome": "Dama Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 4.32,
+   "dividendo": 0.0563,
+   "dataDividendo": "2026-07-08",
+   "media12m": 0.0687,
+   "fonte": "Yahoo Finance"
+  },
+  "DAMT11": {
+   "nome": "Diamante Fundo Investimento Imobiliario",
+   "cota": 11.74,
+   "dividendo": 0.7109,
+   "dataDividendo": "2026-08-03",
+   "media12m": 0.6467,
+   "fonte": "Yahoo Finance"
+  },
+  "DAYM11": {
+   "nome": "Daycoval Real Estate Multiestrategia Fundo De Investimento Imobiliario De Resp Ltd.",
+   "cota": 3.98,
+   "dividendo": 0.037,
+   "dataDividendo": "2026-11-17",
+   "media12m": 0.0368,
+   "fonte": "Yahoo Finance"
+  },
+  "DCRA11": {
+   "nome": "Devant Fundo De Investimento Nas Cadeias Produtivas Agroindustriais - Fiagro-Imobiliario",
+   "cota": 5.98,
+   "dividendo": 0.09,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.0945,
+   "fonte": "Yahoo Finance"
+  },
   "DEVA11": {
    "nome": "Devant Recebiveis Imobiliarios Fundo De Investimento Imobiliario",
    "cota": 14.12,
    "dividendo": 0.26,
    "dataDividendo": "2026-11-10",
    "media12m": 0.3055,
+   "fonte": "Yahoo Finance"
+  },
+  "DOVL11": {
+   "nome": "Dovel Fundo de Investimento Imobiliário",
+   "cota": 583.04,
+   "dividendo": 6.6144,
+   "dataDividendo": "2026-11-13",
+   "media12m": 6.7902,
+   "fonte": "Yahoo Finance"
+  },
+  "DPRO11": {
+   "nome": "Devant Properties Fundo De Investimento Imobiliario",
+   "cota": 4.93,
+   "dividendo": 0.06,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.06,
+   "fonte": "Yahoo Finance"
+  },
+  "DRIT11": {
+   "nome": "Multigestao Renda Comercial Fundo De Investimento Imobiliario - FII",
+   "cota": 8.68,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "DVFF11": {
+   "nome": "Fundo De Investimento Imobiliario - Devant Fundo De Fundos Imobiliarios",
+   "cota": 5,
+   "dividendo": 0.065,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.0905,
+   "fonte": "Yahoo Finance"
+  },
+  "DVLP11": {
+   "nome": "Speciale Real Estate Development Fundo De Investimento Imobiliario",
+   "cota": 140.86,
+   "dividendo": 4.02,
+   "dataDividendo": "2026-08-12",
+   "media12m": 4.02,
+   "fonte": "Yahoo Finance"
+  },
+  "DVLT11": {
+   "nome": "Speciale Real Estate Development II Fundo De Investimento Imobiliario De Responsabilidade Limitada",
+   "cota": 104.28,
+   "dividendo": 0.52,
+   "dataDividendo": "2026-08-12",
+   "media12m": 0.52,
+   "fonte": "Yahoo Finance"
+  },
+  "EBTA11": {
+   "nome": "FII EBTA    CI  ER",
+   "cota": 1.2,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "EDFO11": {
+   "nome": "Fundo de Investimento Imobiliário Edifício Ourinvest",
+   "cota": 124.99,
+   "dividendo": 0.8038,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.8228,
+   "fonte": "Yahoo Finance"
+  },
+  "EDGA11": {
+   "nome": "Fundo de Investimento Imobiliario - FII Edificio Galeria",
+   "cota": 12.8,
+   "dividendo": 0.06,
+   "dataDividendo": "2026-11-24",
+   "media12m": 0.0722,
+   "fonte": "Yahoo Finance"
+  },
+  "EDGE11": {
+   "nome": "Daycoval D28 Fundo De Investimento Imobiliario",
+   "cota": 700.06,
+   "dividendo": 36.6,
+   "dataDividendo": "2026-10-01",
+   "media12m": 64.39,
+   "fonte": "Yahoo Finance"
+  },
+  "EGAF11": {
+   "nome": "Ecoagro I Fundo De Investimento Nas Cadeias Produtivas Agroindustriais Fiagro Imobiliario",
+   "cota": 67.22,
+   "dividendo": 1.13,
+   "dataDividendo": "2026-12-03",
+   "media12m": 1.3283,
+   "fonte": "Yahoo Finance"
+  },
+  "EIRA11": {
+   "nome": "Aroeira Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 104.6,
+   "dividendo": 1.12,
+   "dataDividendo": "2026-11-10",
+   "media12m": 1.1884,
+   "fonte": "Yahoo Finance"
+  },
+  "EMET11": {
+   "nome": "Emet Multiestrategia Fundo De Investimento I Mobiliario Responsabilidade Limitada",
+   "cota": 9.11,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.1064,
+   "fonte": "Yahoo Finance"
+  },
+  "EQIR11": {
+   "nome": "Eqi Recebiveis Imobiliarios Fundo De Investimento Imobiliario",
+   "cota": 7.94,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-11-23",
+   "media12m": 0.1001,
+   "fonte": "Yahoo Finance"
+  },
+  "ERCR11": {
+   "nome": "Estoque Residencial E Comercial Rio De Janeiro Fundo De Investimento Imobiliario",
+   "cota": 5008.34,
+   "dividendo": 229.5914,
+   "dataDividendo": "2026-11-18",
+   "media12m": 256.2209,
+   "fonte": "Yahoo Finance"
+  },
+  "ERPA11": {
+   "nome": "Europa 105 Fundo Investimento Imobiliario",
+   "cota": 132.55,
+   "dividendo": 0.94,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.9355,
+   "fonte": "Yahoo Finance"
+  },
+  "EURO11": {
+   "nome": "Coinvalores Dtvm Ltda.",
+   "cota": 301.8,
+   "dividendo": 2.25,
+   "dataDividendo": "2026-12-01",
+   "media12m": 2.2027,
+   "fonte": "Yahoo Finance"
+  },
+  "EXES11": {
+   "nome": "Exes Fundo De Investimento Imobiliario",
+   "cota": 9.55,
+   "dividendo": 0.13,
+   "dataDividendo": "2026-11-23",
+   "media12m": 0.13,
+   "fonte": "Yahoo Finance"
+  },
+  "FAED11": {
+   "nome": "Fundo de Investimento Imobiliário - FII Anhanguera Educacional",
+   "cota": 152.99,
+   "dividendo": 1.72,
+   "dataDividendo": "2026-11-10",
+   "media12m": 1.7322,
+   "fonte": "Yahoo Finance"
+  },
+  "FAMB11": {
+   "nome": "Fundo de Investimento Imobiliario Edificio Almirante Barroso",
+   "cota": 700,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "FATN11": {
+   "nome": "BRC Renda Corporativa FII - FII Athena I",
+   "cota": 77.65,
+   "dividendo": 0.8,
+   "dataDividendo": "2026-11-09",
+   "media12m": 0.8,
+   "fonte": "Yahoo Finance"
+  },
+  "FCFL11": {
+   "nome": "Fundo De Investimento Imobiliario Campus Faria Lima - Inicio De Negociacao",
+   "cota": 117.01,
+   "dividendo": 0.945,
+   "dataDividendo": "2026-11-18",
+   "media12m": 0.9266,
+   "fonte": "Yahoo Finance"
+  },
+  "FGAA11": {
+   "nome": "FG/Agro Fundo De Investimento Nas Cadeias Produtivas Agroindustriais - Fiagro-Imobiliario",
+   "cota": 8.02,
+   "dividendo": 0.11,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.1132,
+   "fonte": "Yahoo Finance"
+  },
+  "FIGS11": {
+   "nome": "Fundo de Investimento Imobiliário General Shopping Ativo e Renda - FII",
+   "cota": 47.25,
+   "dividendo": 0.48,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.4817,
+   "fonte": "Yahoo Finance"
+  },
+  "FIIB11": {
+   "nome": "Real Estate Investment Fund Industry in Brazil",
+   "cota": 417.4,
+   "dividendo": 3.6,
+   "dataDividendo": "2026-12-01",
+   "media12m": 3.0392,
+   "fonte": "Yahoo Finance"
+  },
+  "FIIP11": {
+   "nome": "RB Capital Renda I Fundo de Investimento Imobiliário - FII",
+   "cota": 130.93,
+   "dividendo": 1.44,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.415,
+   "fonte": "Yahoo Finance"
+  },
+  "FISC11": {
+   "nome": "Fundo De Investimento Imobiliário SC  401",
+   "cota": 68.5,
+   "dividendo": 0.64,
+   "dataDividendo": "2026-11-09",
+   "media12m": 0.6018,
+   "fonte": "Yahoo Finance"
+  },
+  "FIXX11": {
+   "nome": "BUENA VISTA NEOS ENCHANCED INCOME 1-3 MONTH T-BILL ETF BR INDEX FUNDO DE ÍNDICE - RESP LIMITADA",
+   "cota": 104.37,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "FLCR11": {
+   "nome": "Faria Lima Capital Recebiveis Imobiliarios I FII",
+   "cota": 89.41,
+   "dividendo": 1.05,
+   "dataDividendo": "2026-11-10",
+   "media12m": 1.0955,
+   "fonte": "Yahoo Finance"
+  },
+  "FLMA11": {
+   "nome": "Unitas DTVM S.A.",
+   "cota": 152.69,
+   "dividendo": 1.11,
+   "dataDividendo": "2026-11-09",
+   "media12m": 1.18,
+   "fonte": "Yahoo Finance"
+  },
+  "FLRP11": {
+   "nome": "Fundo de Investimento Imobiliário - FII Floripa Shopping",
+   "cota": 20.18,
+   "dividendo": 0.15,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.15,
+   "fonte": "Yahoo Finance"
+  },
+  "FMOF11": {
+   "nome": "Fundos de Investimento Imobiliário Memorial Office Of Cotas",
+   "cota": 19,
+   "dividendo": 5,
+   "dataDividendo": "2026-11-03",
+   "media12m": 6.4125,
+   "fonte": "Yahoo Finance"
+  },
+  "FPAB11": {
+   "nome": "Fundo de Investimento Imobiliário Projeto Água Branca",
+   "cota": 218,
+   "dividendo": 2.1,
+   "dataDividendo": "2026-11-11",
+   "media12m": 2.073,
+   "fonte": "Yahoo Finance"
+  },
+  "FPNG11": {
+   "nome": "Fundo Investimento Imobiliario Pedra Negra Renda Imobiliaria",
+   "cota": 339.99,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "FTCA11": {
+   "nome": "Nch Recebiveis Do Agronegocio - Fiagro Imobiliario",
+   "cota": 6.06,
+   "dividendo": 0.067,
+   "dataDividendo": "2026-11-19",
+   "media12m": 0.0882,
+   "fonte": "Yahoo Finance"
+  },
+  "FTCE11": {
+   "nome": "Fundo de Investimento Imobiliário Trade Center",
+   "cota": 2914.9,
+   "dividendo": 47.4346,
+   "dataDividendo": "2026-07-17",
+   "media12m": 40.0017,
+   "fonte": "Yahoo Finance"
+  },
+  "FVPQ11": {
+   "nome": "FVPQ - Fii V Parque",
+   "cota": 40.42,
+   "dividendo": 0.25,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.3864,
+   "fonte": "Yahoo Finance"
+  },
+  "FYTO11": {
+   "nome": "Fii Nch Brasil Recebiveis Imobiliarios Para Fii Fyto Recebiveis Imob",
+   "cota": 7.23,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.0999,
+   "fonte": "Yahoo Finance"
+  },
+  "FZDA11": {
+   "nome": "051 Capital Fundo De Investimento Nas Cadeias Produtivas Agroindustriais Fiagro Imobiliario",
+   "cota": 106.5,
+   "dividendo": 0.2696,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.8738,
+   "fonte": "Yahoo Finance"
+  },
+  "FZDB11": {
+   "nome": "051 Agro Fazendas Iii Fundo De Investimento Nas Cadeias Produtivas Agroindustriais",
+   "cota": 158.87,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "GAME11": {
+   "nome": "Fundo De Investimento Imobiliario Guardian Multiestrategia Imobiliaria I",
+   "cota": 8.2,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-11-12",
+   "media12m": 0.0995,
    "fonte": "Yahoo Finance"
   },
   "GARE11": {
@@ -89,12 +1129,108 @@
    "media12m": 0.083,
    "fonte": "Yahoo Finance"
   },
+  "GCOI11": {
+   "nome": "Galapagos Special Oportunities Fundo De Investimento Imobiliario",
+   "cota": 50.74,
+   "dividendo": 15,
+   "dataDividendo": "2026-11-10",
+   "media12m": 11.2029,
+   "fonte": "Yahoo Finance"
+  },
+  "GCRA11": {
+   "nome": "Galapagos Recebiveis Do Agronegocio Fiagro Imobiliario",
+   "cota": 44.7,
+   "dividendo": 0.68,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.68,
+   "fonte": "Yahoo Finance"
+  },
+  "GCRI11": {
+   "nome": "Galapagos Recebiveis Imobiliarios Fundo De Investimento Imobiliario",
+   "cota": 60.89,
+   "dividendo": 0.85,
+   "dataDividendo": "2026-11-16",
+   "media12m": 0.8573,
+   "fonte": "Yahoo Finance"
+  },
+  "GFDL11": {
+   "nome": "Galapagos Feeder Desenvolvimento Logístico Fundo De Investimento Imobiliario Responsabilidade Ltd.",
+   "cota": 123.46,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
   "GGRC11": {
    "nome": "Ggr Covipe Renda Fundo Investimento Imobiliario",
    "cota": 8.08,
    "dividendo": 0.1,
    "dataDividendo": "2026-12-02",
    "media12m": 0.1,
+   "fonte": "Yahoo Finance"
+  },
+  "GLCR11": {
+   "nome": "Galapagos Credito Estruturado Prazo Determinado Fundo De Investimento Imobiliario Respon Ltd.",
+   "cota": 93.32,
+   "dividendo": 0.65,
+   "dataDividendo": "2026-11-17",
+   "media12m": 0.8682,
+   "fonte": "Yahoo Finance"
+  },
+  "GLPF11": {
+   "nome": "Galapagos Feeder Logistico Fundo De Investimento ImobiliãRio Responsabilidade Limitada",
+   "cota": 111.29,
+   "dividendo": 0.675,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.823,
+   "fonte": "Yahoo Finance"
+  },
+  "GRUL11": {
+   "nome": "Icatu Vanguarda Gru Logistico Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 7.74,
+   "dividendo": 0.08,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.08,
+   "fonte": "Yahoo Finance"
+  },
+  "GRWA11": {
+   "nome": "Greenwich Agro Fundo De Investimento Nas Cadeias Produtivas Agroindustriais - Fiagro - Imobiliario",
+   "cota": 7.55,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.1,
+   "fonte": "Yahoo Finance"
+  },
+  "GSFI11": {
+   "nome": "General Shopping E Outlets Do Brasil Fundo De Investimento Imobiliario FII",
+   "cota": 11,
+   "dividendo": 0.11,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.11,
+   "fonte": "Yahoo Finance"
+  },
+  "GTWR11": {
+   "nome": "Fundo Investimento Imobiliario Green Towers",
+   "cota": 75.82,
+   "dividendo": 0.9,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.9,
+   "fonte": "Yahoo Finance"
+  },
+  "GZIT11": {
+   "nome": "Gazit Malls Fundo De Investimento Imobiliario",
+   "cota": 32.73,
+   "dividendo": 0.36,
+   "dataDividendo": "2026-11-24",
+   "media12m": 0.4309,
+   "fonte": "Yahoo Finance"
+  },
+  "HAAA11": {
+   "nome": "Hedge Aaa Fundo De Investimento Imobiliario",
+   "cota": 53,
+   "dividendo": 0.08,
+   "dataDividendo": "2026-07-01",
+   "media12m": 0.08,
    "fonte": "Yahoo Finance"
   },
   "HABT11": {
@@ -105,6 +1241,30 @@
    "media12m": 0.9467,
    "fonte": "Yahoo Finance"
   },
+  "HBCR11": {
+   "nome": "Fundo De Investimento Imobiliario Hbc Renda Urbana",
+   "cota": 144,
+   "dividendo": 2,
+   "dataDividendo": "2026-11-17",
+   "media12m": 1.3618,
+   "fonte": "Yahoo Finance"
+  },
+  "HCHG11": {
+   "nome": "Hectare Recebiveis High Grade Fundo De Investimento Imobiliario  Fii",
+   "cota": 61.98,
+   "dividendo": 0.1001,
+   "dataDividendo": "2026-08-10",
+   "media12m": 0.6757,
+   "fonte": "Yahoo Finance"
+  },
+  "HCRI11": {
+   "nome": "Fundo de Investimento Imobiliário - FII Hospital da Criança",
+   "cota": 275.49,
+   "dividendo": 2.575,
+   "dataDividendo": "2026-11-13",
+   "media12m": 2.5937,
+   "fonte": "Yahoo Finance"
+  },
   "HCTR11": {
    "nome": "Fundo De Investimento Imobiliario Hectare Ce",
    "cota": 9.18,
@@ -113,12 +1273,36 @@
    "media12m": 0.2564,
    "fonte": "Yahoo Finance"
   },
+  "HDEL11": {
+   "nome": "Hedge Desenvolvimento Logistico Fundo De Investimento Imobiliario",
+   "cota": 3.3,
+   "dividendo": 76.5,
+   "dataDividendo": "2026-04-08",
+   "media12m": 45.9,
+   "fonte": "Yahoo Finance"
+  },
   "HFOF11": {
    "nome": "Hedge Top Fofii 3 Fundo Investimento Imobilirio",
    "cota": 5.68,
    "dividendo": 0.06,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0597,
+   "fonte": "Yahoo Finance"
+  },
+  "HGAG11": {
+   "nome": "High Fundo De Investimento Agro - Fiagro - Imobiliario",
+   "cota": 19.79,
+   "dividendo": 0.12,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.1282,
+   "fonte": "Yahoo Finance"
+  },
+  "HGBL11": {
+   "nome": "Hedge Brasil Logístico Industrial Fundo De Investimento Imobiliario De Responsabilidade Limitada",
+   "cota": 9,
+   "dividendo": 0.072,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.073,
    "fonte": "Yahoo Finance"
   },
   "HGBS11": {
@@ -135,6 +1319,14 @@
    "dividendo": 1,
    "dataDividendo": "2026-12-01",
    "media12m": 0.975,
+   "fonte": "Yahoo Finance"
+  },
+  "HGIC11": {
+   "nome": "Hgi Creditos Imobiliarios Fundo De Investimento",
+   "cota": 39.11,
+   "dividendo": 0.6,
+   "dataDividendo": "2026-11-09",
+   "media12m": 0.6414,
    "fonte": "Yahoo Finance"
   },
   "HGLG11": {
@@ -161,12 +1353,252 @@
    "media12m": 0.9913,
    "fonte": "Yahoo Finance"
   },
+  "HILG11": {
+   "nome": "Hire Log I Fundo De Investimento Imobiliario",
+   "cota": 186.81,
+   "dividendo": 95.4038,
+   "dataDividendo": "2026-11-19",
+   "media12m": 18.5288,
+   "fonte": "Yahoo Finance"
+  },
+  "HIRE11": {
+   "nome": "Hire Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 100.36,
+   "dividendo": 0.7,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.8867,
+   "fonte": "Yahoo Finance"
+  },
+  "HJCT11": {
+   "nome": "Hedge Jhsf Capital Prime Offices Fundo De Investimento Imobiliário De Responsabilidade Limitada",
+   "cota": 130,
+   "dividendo": 1.07,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.1833,
+   "fonte": "Yahoo Finance"
+  },
+  "HLOG11": {
+   "nome": "Hedge Logistica Fundo Investimento Imobiliario",
+   "cota": 9.09,
+   "dividendo": 0.072,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0796,
+   "fonte": "Yahoo Finance"
+  },
+  "HOFC11": {
+   "nome": "Hedge Office Income Fundo De Investimento Imobiliario",
+   "cota": 31.21,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "HOSI11": {
+   "nome": "Fundo De Investimento Imobiliario Housi",
+   "cota": 71,
+   "dividendo": 0.0331,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.328,
+   "fonte": "Yahoo Finance"
+  },
+  "HPDP11": {
+   "nome": "Hedge Real Estate I Fundo De Investimento Imobliario",
+   "cota": 89.35,
+   "dividendo": 0.61,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.6683,
+   "fonte": "Yahoo Finance"
+  },
+  "HRDF11": {
+   "nome": "Hedge Realty Development Fundo Investimento Imobiliario FII",
+   "cota": 2.8,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "HREC11": {
+   "nome": "Hedge Recebiveis Fundo De Investimento Imobiliario",
+   "cota": 8.24,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0908,
+   "fonte": "Yahoo Finance"
+  },
+  "HRES11": {
+   "nome": "Fii Hire Residencial I - Fundo De Investimento Imobiliario",
+   "cota": 145.45,
+   "dividendo": 14.01,
+   "dataDividendo": "2026-10-08",
+   "media12m": 11.7729,
+   "fonte": "Yahoo Finance"
+  },
+  "HSAF11": {
+   "nome": "Hsi Ativos Financeiros Fundos Investimentos Imoliarios",
+   "cota": 72.34,
+   "dividendo": 0.95,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.95,
+   "fonte": "Yahoo Finance"
+  },
+  "HSLG11": {
+   "nome": "Hsi Logistica Fundo De Investimento Imobiliario",
+   "cota": 76.45,
+   "dividendo": 0.65,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.72,
+   "fonte": "Yahoo Finance"
+  },
   "HSML11": {
    "nome": "Hsi Malls Fundo De Investimento Imobiliario",
    "cota": 77.95,
    "dividendo": 0.75,
    "dataDividendo": "2026-12-01",
    "media12m": 0.73,
+   "fonte": "Yahoo Finance"
+  },
+  "HTMX11": {
+   "nome": "FD Invest Imob Hotel Maxinvest",
+   "cota": 130.46,
+   "dividendo": 1.2,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.3333,
+   "fonte": "Yahoo Finance"
+  },
+  "HUCG11": {
+   "nome": "Fundo De Investimento Imobiliario Hospital Unimed Campina Grande",
+   "cota": 77,
+   "dividendo": 0.64,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.6628,
+   "fonte": "Yahoo Finance"
+  },
+  "HUSC11": {
+   "nome": "Fundo Investimento Imobiliario Hospital Unimed Sul Capixaba",
+   "cota": 99,
+   "dividendo": 1.16,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.645,
+   "fonte": "Yahoo Finance"
+  },
+  "HUSI11": {
+   "nome": "Husi Fundo De Investimento Imobiliario",
+   "cota": 1199.99,
+   "dividendo": 10.6689,
+   "dataDividendo": "2026-12-01",
+   "media12m": 9.5151,
+   "fonte": "Yahoo Finance"
+  },
+  "HYPI11": {
+   "nome": "Fii Hire Properties I – Fundo De Investimento Imobiliario",
+   "cota": 181.5,
+   "dividendo": 0.689,
+   "dataDividendo": "2026-01-14",
+   "media12m": 0.5359,
+   "fonte": "Yahoo Finance"
+  },
+  "IAAG11": {
+   "nome": "Inter Amerra - Fiagro - Imobiliario",
+   "cota": 6.36,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.1118,
+   "fonte": "Yahoo Finance"
+  },
+  "IAGR11": {
+   "nome": "Sfi Investimentos Do Agronegocio - Fiagro Imobiliario",
+   "cota": 3.67,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "IBBP11": {
+   "nome": "Invista Brazilian Business Park Fundo De Investimento Imobiliario",
+   "cota": 7.55,
+   "dividendo": 0.0841,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.0794,
+   "fonte": "Yahoo Finance"
+  },
+  "IBCR11": {
+   "nome": "Fundo De Investimento Imobiliario De Cri Integral Brei",
+   "cota": 32.39,
+   "dividendo": 0.35,
+   "dataDividendo": "2026-11-12",
+   "media12m": 0.5818,
+   "fonte": "Yahoo Finance"
+  },
+  "ICDI11": {
+   "nome": "Itau Credito Imobiliario Cdi Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 92.99,
+   "dividendo": 1.02,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.07,
+   "fonte": "Yahoo Finance"
+  },
+  "ICNE11": {
+   "nome": "Icone - Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 497.35,
+   "dividendo": 14.5726,
+   "dataDividendo": "2026-11-18",
+   "media12m": 29.4362,
+   "fonte": "Yahoo Finance"
+  },
+  "ICRI11": {
+   "nome": "Itau Credito Imobiliario Ipca Fundo De Investimento Imobiliario",
+   "cota": 81.72,
+   "dividendo": 1.05,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.0375,
+   "fonte": "Yahoo Finance"
+  },
+  "IDFI11": {
+   "nome": "Fundo De Investimento Imobiliario De Unidades Autonomas",
+   "cota": 2,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "IDGR11": {
+   "nome": "Fundo De Investimento Imobiliario De Unidades Autonomas II",
+   "cota": 1.5,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "IDUA11": {
+   "nome": "Fundo De Investimento Imobiliario De Unidades Autonomas IV",
+   "cota": 29.06,
+   "dividendo": 0.0914,
+   "dataDividendo": "2026-11-24",
+   "media12m": 0.4019,
+   "fonte": "Yahoo Finance"
+  },
+  "INHF11": {
+   "nome": "FII INHF    CI  ER",
+   "cota": 8.28,
+   "dividendo": 0.2,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.1475,
+   "fonte": "Yahoo Finance"
+  },
+  "INLG11": {
+   "nome": "Inter Logistico Fundo De Investimento Imobiliario - FII",
+   "cota": 57.73,
+   "dividendo": 0.6,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.6133,
+   "fonte": "Yahoo Finance"
+  },
+  "INRD11": {
+   "nome": "Inter Residence Fundo DE Investimento Imobiliario FII",
+   "cota": 72.65,
+   "dividendo": 12.4129,
+   "dataDividendo": "2026-10-19",
+   "media12m": 1.7648,
    "fonte": "Yahoo Finance"
   },
   "IRDM11": {
@@ -177,12 +1609,164 @@
    "media12m": 0,
    "fonte": "Yahoo Finance"
   },
+  "IRIM11": {
+   "nome": "Iridium Fundo De Investimento Imobiliario",
+   "cota": 59.98,
+   "dividendo": 0.75,
+   "dataDividendo": "2026-11-12",
+   "media12m": 0.8345,
+   "fonte": "Yahoo Finance"
+  },
+  "ISCJ11": {
+   "nome": "Invista SCJ Fundo De Investimento Imobiliario - FII",
+   "cota": 50.71,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "ITIP11": {
+   "nome": "Ifi D Inter Fundo De Investimento Imobiliario",
+   "cota": 54.2,
+   "dividendo": 3.9126,
+   "dataDividendo": "2026-10-16",
+   "media12m": 1.077,
+   "fonte": "Yahoo Finance"
+  },
+  "ITIT11": {
+   "nome": "Ifi E Inter Fundo De Investimento Imobiliario",
+   "cota": 56.92,
+   "dividendo": 0.6,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.6182,
+   "fonte": "Yahoo Finance"
+  },
+  "ITRI11": {
+   "nome": "Itau Total Return Fundo De Investimento Imobiliario",
+   "cota": 67.77,
+   "dividendo": 0.75,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.8583,
+   "fonte": "Yahoo Finance"
+  },
+  "IVBP11": {
+   "nome": "Invista Business Park Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 9.42,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "JASC11": {
+   "nome": "Jasc Renda Varejo Essencial Fundo De Investimento Imobiliario - FII",
+   "cota": 104.97,
+   "dividendo": 0.73,
+   "dataDividendo": "2026-11-17",
+   "media12m": 0.7191,
+   "fonte": "Yahoo Finance"
+  },
+  "JBFO11": {
+   "nome": "Jbfo Fof Fundo De Investimento Imobiliario",
+   "cota": 82.01,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "JCCJ11": {
+   "nome": "FOF JHSF Capital Fundo De Investimento Imobiliario",
+   "cota": 137.99,
+   "dividendo": 1.77,
+   "dataDividendo": "2026-11-16",
+   "media12m": 1.77,
+   "fonte": "Yahoo Finance"
+  },
+  "JCIN11": {
+   "nome": "Fof Jhsf Capital Institucional - Fundo De Investimento Imobiliario",
+   "cota": 148.9,
+   "dividendo": 8.6007,
+   "dataDividendo": "2026-02-13",
+   "media12m": 8.6007,
+   "fonte": "Yahoo Finance"
+  },
+  "JFLL11": {
+   "nome": "JFL Living Fundo De Investimento Imobiliario",
+   "cota": 43,
+   "dividendo": 0.15,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.2625,
+   "fonte": "Yahoo Finance"
+  },
+  "JGPX11": {
+   "nome": "Fundo De Investimento Nas Cadeias Produtivas Agroindustriais Jgp Credito Fiagro Imobiliario",
+   "cota": 54.19,
+   "dividendo": 1,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.954,
+   "fonte": "Yahoo Finance"
+  },
+  "JPPA11": {
+   "nome": "Jpp Capital Recebiveis Imobiliarios Fundo De Investimento Imobiliario",
+   "cota": 77.65,
+   "dividendo": 1.2,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.2,
+   "fonte": "Yahoo Finance"
+  },
+  "JSAF11": {
+   "nome": "Js Ativos Financeiros Fundo De Investimento Imobiliario",
+   "cota": 6.5,
+   "dividendo": 0.08,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.08,
+   "fonte": "Yahoo Finance"
+  },
+  "JSCR11": {
+   "nome": "Js Recebiveis Imobiliarios Fundo De Investimento Imobiliario",
+   "cota": 7.82,
+   "dividendo": 0.08,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0964,
+   "fonte": "Yahoo Finance"
+  },
   "JSRE11": {
    "nome": "JS Real Estate multigestão - FII fund",
    "cota": 58.25,
    "dividendo": 0.5,
    "dataDividendo": "2026-12-01",
    "media12m": 0.4883,
+   "fonte": "Yahoo Finance"
+  },
+  "KCRE11": {
+   "nome": "Kinea Creditas Fundo De Investimento Imobiliario - FII",
+   "cota": 7.84,
+   "dividendo": 0.08,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0942,
+   "fonte": "Yahoo Finance"
+  },
+  "KDOL11": {
+   "nome": "Kinea Agro Income Usd Fiagro-Imobiliario",
+   "cota": 86.51,
+   "dividendo": 0.51,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.4409,
+   "fonte": "Yahoo Finance"
+  },
+  "KEVE11": {
+   "nome": "Even II Kinea Fundo De Investimento Imobiliario",
+   "cota": 525,
+   "dividendo": 93.432,
+   "dataDividendo": "2026-12-01",
+   "media12m": 50.1078,
+   "fonte": "Yahoo Finance"
+  },
+  "KFEN11": {
+   "nome": "Kinea Fenix Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 829.99,
+   "dividendo": 10.12,
+   "dataDividendo": "2026-12-01",
+   "media12m": 9.9867,
    "fonte": "Yahoo Finance"
   },
   "KFOF11": {
@@ -201,12 +1785,36 @@
    "media12m": 0.1177,
    "fonte": "Yahoo Finance"
   },
+  "KIVO11": {
+   "nome": "Kilima Volkano Recebiveis Imobiliarios Fundo De Investimento Imobiliario",
+   "cota": 50.99,
+   "dividendo": 0.92,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.8983,
+   "fonte": "Yahoo Finance"
+  },
+  "KNCA11": {
+   "nome": "Kinea Credito Agro Fiagro-Imobiliario",
+   "cota": 84,
+   "dividendo": 1,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.0373,
+   "fonte": "Yahoo Finance"
+  },
   "KNCR11": {
    "nome": "Kinea Rendimentos Imobiliários Fundo de Investimento Imobiliário - FII",
    "cota": 102.26,
    "dividendo": 1,
    "dataDividendo": "2026-12-01",
    "media12m": 1.1311,
+   "fonte": "Yahoo Finance"
+  },
+  "KNHF11": {
+   "nome": "Kinea Hedge Fund Fundo De Investimento Imobiliario",
+   "cota": 85.54,
+   "dividendo": 1,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1,
    "fonte": "Yahoo Finance"
   },
   "KNHY11": {
@@ -225,6 +1833,22 @@
    "media12m": 0.8733,
    "fonte": "Yahoo Finance"
   },
+  "KNPR11": {
+   "nome": "Kinea Premium Properties Fundo De Investimento Imobiliario",
+   "cota": 25.6,
+   "dividendo": 28,
+   "dataDividendo": "2026-11-05",
+   "media12m": 34,
+   "fonte": "Yahoo Finance"
+  },
+  "KNRE11": {
+   "nome": "Kinea II Real Estate Equity Fundo de Investimento Imobiliário",
+   "cota": 0.22,
+   "dividendo": 0.0012,
+   "dataDividendo": "2026-01-02",
+   "media12m": 0.0012,
+   "fonte": "Yahoo Finance"
+  },
   "KNRI11": {
    "nome": "Kinea Renda Imobiliária Fundo de Investimento Imobiliário",
    "cota": 148.51,
@@ -241,12 +1865,156 @@
    "media12m": 0.0924,
    "fonte": "Yahoo Finance"
   },
+  "KNUQ11": {
+   "nome": "Kinea Unique Hy Cdi Fundo De Investimento Imobiliario",
+   "cota": 96.68,
+   "dividendo": 1.06,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.1818,
+   "fonte": "Yahoo Finance"
+  },
+  "KOPA11": {
+   "nome": "Kinea Oportunidades Agro I Fiagro - Responsabilidade Limitada",
+   "cota": 190.59,
+   "dividendo": 2.5,
+   "dataDividendo": "2026-11-17",
+   "media12m": 40.9864,
+   "fonte": "Yahoo Finance"
+  },
+  "KORE11": {
+   "nome": "Kinea Oportunidades Real Estate Fundo De Investimento Imobiliario",
+   "cota": 64.15,
+   "dividendo": 0.6,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.6542,
+   "fonte": "Yahoo Finance"
+  },
+  "LAFI11": {
+   "nome": "Lavoura I Fiagro Imobiliario",
+   "cota": 125,
+   "dividendo": 0.76,
+   "dataDividendo": "2026-07-07",
+   "media12m": 3.29,
+   "fonte": "Yahoo Finance"
+  },
+  "LASC11": {
+   "nome": "Legatus Shoppings Fundo De Investimento Imobiliario - FII",
+   "cota": 106.99,
+   "dividendo": 0.65,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.6658,
+   "fonte": "Yahoo Finance"
+  },
+  "LIFE11": {
+   "nome": "Life Capital Partners Fundo De Investimentos Imobiliarios",
+   "cota": 5.94,
+   "dividendo": 0.115,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.1179,
+   "fonte": "Yahoo Finance"
+  },
+  "LKDV11": {
+   "nome": "Fundo De Investimento Imobiliario Development V1",
+   "cota": 1104.12,
+   "dividendo": 82.3218,
+   "dataDividendo": "2026-02-05",
+   "media12m": 82.3218,
+   "fonte": "Yahoo Finance"
+  },
+  "LLAO11": {
+   "nome": "Bs2 Allinvestments Fundo De Investimento Imobiliario",
+   "cota": 57.2,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "LMAI11": {
+   "nome": "Domo Fundo de Investimento Imobiliário - FII",
+   "cota": 30.5,
+   "dividendo": 0.23,
+   "dataDividendo": "2026-11-03",
+   "media12m": 0.2409,
+   "fonte": "Yahoo Finance"
+  },
+  "LPLP11": {
+   "nome": "Lago Da Pedra Fii",
+   "cota": 227.4,
+   "dividendo": 3.3786,
+   "dataDividendo": "2026-11-09",
+   "media12m": 7.291,
+   "fonte": "Yahoo Finance"
+  },
+  "LRDI11": {
+   "nome": "Fundo De Investimento Imobiliario - Leblon Realty Desenvolvimento I",
+   "cota": 189,
+   "dividendo": 5.5909,
+   "dataDividendo": "2026-11-23",
+   "media12m": 11.2097,
+   "fonte": "Yahoo Finance"
+  },
+  "LSAG11": {
+   "nome": "LESTE FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS- FIAGRO - IMOBILIÁRIO",
+   "cota": 68,
+   "dividendo": 1.05,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.0458,
+   "fonte": "Yahoo Finance"
+  },
+  "LSOI11": {
+   "nome": "Lcp Special Opportunities I Fundo De Investimento Imobiliario Responsabilidade Ilimitada",
+   "cota": 18.86,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "LSOP11": {
+   "nome": "LCP Special Opportunities III Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 11.6,
+   "dividendo": 0.2673,
+   "dataDividendo": "2026-07-08",
+   "media12m": 0.1914,
+   "fonte": "Yahoo Finance"
+  },
+  "LSPA11": {
+   "nome": "Leste Riva Equity Preferencial I Fundo De Investimento Imobiliario",
+   "cota": 24.01,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "LTMT11": {
+   "nome": "Speciale Blue Real Asset Fundo De Investimento Imobiliario",
+   "cota": 93.78,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
   "LVBI11": {
    "nome": "Fundo De Investimento Imobiliario - VBI Logistico - Cota Fund",
    "cota": 102.44,
    "dividendo": 1,
    "dataDividendo": "2026-12-01",
    "media12m": 0.7833,
+   "fonte": "Yahoo Finance"
+  },
+  "MANA11": {
+   "nome": "Manati Capital Hedge Fund Fundo De Investimento Imobiliario",
+   "cota": 8.1,
+   "dividendo": 0.11,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.1146,
+   "fonte": "Yahoo Finance"
+  },
+  "MAXR11": {
+   "nome": "Fundo De Investimentos Imobiliarios - Max Ret",
+   "cota": 55.93,
+   "dividendo": 0.45,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.3465,
    "fonte": "Yahoo Finance"
   },
   "MCCI11": {
@@ -257,12 +2025,180 @@
    "media12m": 1,
    "fonte": "Yahoo Finance"
   },
+  "MCEM11": {
+   "nome": "Merito Cemiterios Fii - Fundo De Investimento Imobiliario",
+   "cota": 26.97,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "MCLO11": {
+   "nome": "Maua Capital Logistica Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 10.18,
+   "dividendo": 0.07,
+   "dataDividendo": "2026-11-06",
+   "media12m": 0.083,
+   "fonte": "Yahoo Finance"
+  },
+  "MCRE11": {
+   "nome": "Maua Capital Real Estate Fundo De Investimento Imobiliario",
+   "cota": 6.56,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-11-18",
+   "media12m": 0.1064,
+   "fonte": "Yahoo Finance"
+  },
+  "MFCR11": {
+   "nome": "Merito Recebiveis Imobiliarios Fii Fundo De Investimento",
+   "cota": 24.6,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "MFII11": {
+   "nome": "Mérito Desenvolvimento Imobiliário I FII - Fundo de Investimento Imobiliário",
+   "cota": 27.15,
+   "dividendo": 0.3,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.705,
+   "fonte": "Yahoo Finance"
+  },
+  "MGHT11": {
+   "nome": "Fundo De Investimento Imobiliario Mogno Hoteis",
+   "cota": 11.99,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "MIDW11": {
+   "nome": "Midway Mall Fundo De Investimento ImobiliaRio Responsabilidade Limitada",
+   "cota": 11,
+   "dividendo": 0.11,
+   "dataDividendo": "2026-11-17",
+   "media12m": 0.0795,
+   "fonte": "Yahoo Finance"
+  },
+  "MMPD11": {
+   "nome": "Fundo De Investimento Imobiliario Maua Capital MPD Desenvolvimento Residencial",
+   "cota": 67.92,
+   "dividendo": 0.1641,
+   "dataDividendo": "2026-11-23",
+   "media12m": 5.5827,
+   "fonte": "Yahoo Finance"
+  },
   "MXRF11": {
    "nome": "Maxi Renda Fundo De Investimento Imobiliaro - FII",
    "cota": 8.76,
    "dividendo": 0.095,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0987,
+   "fonte": "Yahoo Finance"
+  },
+  "NAUI11": {
+   "nome": "Ten Desenvolvimento Fundo De Investimento Imobiliario",
+   "cota": 984,
+   "dividendo": 38.6585,
+   "dataDividendo": "2026-07-27",
+   "media12m": 77.3171,
+   "fonte": "Yahoo Finance"
+  },
+  "NAVT11": {
+   "nome": "Navi Imobiliario Total Return Fundos DE Investimento Imobiliario",
+   "cota": 70,
+   "dividendo": 0.85,
+   "dataDividendo": "2026-09-15",
+   "media12m": 0.85,
+   "fonte": "Yahoo Finance"
+  },
+  "NCRI11": {
+   "nome": "Navi Credito Imobiliario - Fundo De Investimento Imobiliario",
+   "cota": 6.48,
+   "dividendo": 0.06,
+   "dataDividendo": "2026-11-09",
+   "media12m": 0.1,
+   "fonte": "Yahoo Finance"
+  },
+  "NEWL11": {
+   "nome": "Newport Logastica Fundo De Investimento Imobiliario",
+   "cota": 104.5,
+   "dividendo": 1,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.0067,
+   "fonte": "Yahoo Finance"
+  },
+  "NEWU11": {
+   "nome": "Renda de Escritorios Fundo de Investimento Imobiliario - Cotas Fundo",
+   "cota": 109,
+   "dividendo": 0.7,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.5466,
+   "fonte": "Yahoo Finance"
+  },
+  "NEXG11": {
+   "nome": "Nex Credito Agro Fundo De Investimento Nas Cadeias Produtivas Do Agronegocio - Fiagro Imobiliario",
+   "cota": 128.99,
+   "dividendo": 0.85,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.8682,
+   "fonte": "Yahoo Finance"
+  },
+  "NSLU11": {
+   "nome": "Hospital Nossa Senhora De Lourde Fund",
+   "cota": 182,
+   "dividendo": 1.81,
+   "dataDividendo": "2026-12-01",
+   "media12m": 3.2007,
+   "fonte": "Yahoo Finance"
+  },
+  "NVHO11": {
+   "nome": "Fundo De Investimento Imobiliario Novo Horizonte",
+   "cota": 12.07,
+   "dividendo": 0.0944,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0894,
+   "fonte": "Yahoo Finance"
+  },
+  "OBAL11": {
+   "nome": "Opportunity Balassiano Fundo De Investimento Imobiliario",
+   "cota": 1095,
+   "dividendo": 86.4061,
+   "dataDividendo": "2026-07-17",
+   "media12m": 89.9606,
+   "fonte": "Yahoo Finance"
+  },
+  "OCRE11": {
+   "nome": "Octo Fundo De Investimento Imobiliario",
+   "cota": 67,
+   "dividendo": 0.3011,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.3787,
+   "fonte": "Yahoo Finance"
+  },
+  "OIAG11": {
+   "nome": "Ourinvest Innovation - Fiagro Imobiliario",
+   "cota": 7.38,
+   "dividendo": 0.105,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.1159,
+   "fonte": "Yahoo Finance"
+  },
+  "ONDA11": {
+   "nome": "Onda Invest Multiestratégia Fundo de Investimento Imobiliário Responsabilidade Limitada",
+   "cota": 6.89,
+   "dividendo": 0.05,
+   "dataDividendo": "2026-11-17",
+   "media12m": 0.097,
+   "fonte": "Yahoo Finance"
+  },
+  "OUFF11": {
+   "nome": "Fundo De Investimento Imobiliario - Ourinvest CYRELA - Fii",
+   "cota": 61.1,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
    "fonte": "Yahoo Finance"
   },
   "OUJP11": {
@@ -273,12 +2209,164 @@
    "media12m": 1.2067,
    "fonte": "Yahoo Finance"
   },
+  "OURE11": {
+   "nome": "Fundo De Investimento Imobiliario - Ourinvest CYRELA - Fii",
+   "cota": 78.2,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "OXRL11": {
+   "nome": "Oxrl - Oxigenio 2 Fundo De Investimento Imobiliario – Responsabilidade Limitada",
+   "cota": 131.78,
+   "dividendo": 0.9943,
+   "dataDividendo": "2026-11-09",
+   "media12m": 0.863,
+   "fonte": "Yahoo Finance"
+  },
+  "PATA11": {
+   "nome": "Patagonia Capital Multiestrategia Fundo De Investimento Imobiliario",
+   "cota": 10.24,
+   "dividendo": 0.0558,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0786,
+   "fonte": "Yahoo Finance"
+  },
+  "PATC11": {
+   "nome": "Patria Edificios Corporativos Fundo Investimento Imobiliario Fii",
+   "cota": 34,
+   "dividendo": 0.09,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0667,
+   "fonte": "Yahoo Finance"
+  },
   "PATL11": {
    "nome": "Patria Logistica Fundo De Investimento Imobiliario",
    "cota": 64.15,
    "dividendo": 7.26,
    "dataDividendo": "2026-07-01",
    "media12m": 1.7067,
+   "fonte": "Yahoo Finance"
+  },
+  "PCIP11": {
+   "nome": "Fundo De Investimento Imobiliario VBI Credito",
+   "cota": 64.85,
+   "dividendo": 0.73,
+   "dataDividendo": "2026-11-11",
+   "media12m": 0.8536,
+   "fonte": "Yahoo Finance"
+  },
+  "PDBM11": {
+   "nome": "Pdb Malls Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 105,
+   "dividendo": 0.8824,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.167,
+   "fonte": "Yahoo Finance"
+  },
+  "PEMA11": {
+   "nome": "Performa Real Estate Fundo De Investimento Imobiliario",
+   "cota": 23.65,
+   "dividendo": 0.2663,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.43,
+   "fonte": "Yahoo Finance"
+  },
+  "PLAG11": {
+   "nome": "Vbi Agro - Fundo De Investimento Imobiliario",
+   "cota": 61.4,
+   "dividendo": 0.68,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.6317,
+   "fonte": "Yahoo Finance"
+  },
+  "PLCA11": {
+   "nome": "Plural Credito Agro - Fiagro - Imobiliario",
+   "cota": 68.96,
+   "dividendo": 1.05,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.0455,
+   "fonte": "Yahoo Finance"
+  },
+  "PLCR11": {
+   "nome": "Plural Recebiveis Imobiliarios Fundo De Investimento Imobiliario",
+   "cota": 79.1,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "PLRI11": {
+   "nome": "Polo Fundo de Investimento Imobiliario – FII Recebiveis Imobiliarios IMO - Cotas Fund",
+   "cota": 5.1,
+   "dividendo": 1.8667,
+   "dataDividendo": "2026-09-01",
+   "media12m": 0.9261,
+   "fonte": "Yahoo Finance"
+  },
+  "PLTB11": {
+   "nome": "FII PLTB    CI",
+   "cota": 1,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "PMFO11": {
+   "nome": "Daycoval Ans Fundo De Investimento Em Renda Fixa Credito Privado",
+   "cota": 78.42,
+   "dividendo": 0.88,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.8582,
+   "fonte": "Yahoo Finance"
+  },
+  "PMIS11": {
+   "nome": "Paramis Hedge Fund Fundo De Investimento Imobiliario - Fii",
+   "cota": 6.92,
+   "dividendo": 0.092,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0945,
+   "fonte": "Yahoo Finance"
+  },
+  "PMLL11": {
+   "nome": "Patria Malls Fundo De Investimento Imobiliario",
+   "cota": 97.17,
+   "dividendo": 1,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.9883,
+   "fonte": "Yahoo Finance"
+  },
+  "PMRL11": {
+   "nome": "Permuta Residencial Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 113.49,
+   "dividendo": 0.573,
+   "dataDividendo": "2026-01-14",
+   "media12m": 0.573,
+   "fonte": "Yahoo Finance"
+  },
+  "PNDL11": {
+   "nome": "Panorama Desenvolvimento Logistico - Fundo De Investimento Imobiliario",
+   "cota": 160,
+   "dividendo": 436.4937,
+   "dataDividendo": "2026-05-12",
+   "media12m": 456.1763,
+   "fonte": "Yahoo Finance"
+  },
+  "PNPR11": {
+   "nome": "Panorama Properties Fundo De Investimento Imobiliario",
+   "cota": 49.25,
+   "dividendo": 1.1482,
+   "dataDividendo": "2026-11-09",
+   "media12m": 9.4014,
+   "fonte": "Yahoo Finance"
+  },
+  "PNRC11": {
+   "nome": "Panorama Real Estate Credito Fundo De Investimento Imobiliario",
+   "cota": 28.13,
+   "dividendo": 5.47,
+   "dataDividendo": "2026-08-25",
+   "media12m": 4.7894,
    "fonte": "Yahoo Finance"
   },
   "PORD11": {
@@ -289,12 +2377,132 @@
    "media12m": 0.098,
    "fonte": "Yahoo Finance"
   },
+  "PQAG11": {
+   "nome": "Rb Capital Anhanguera Fundo De Investimento Imobiliario",
+   "cota": 53.99,
+   "dividendo": 0.51,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.4927,
+   "fonte": "Yahoo Finance"
+  },
+  "PQDP11": {
+   "nome": "Parque Dom Pedro Shopping Center Fund",
+   "cota": 2333.23,
+   "dividendo": 9.9,
+   "dataDividendo": "2026-12-01",
+   "media12m": 17.3938,
+   "fonte": "Yahoo Finance"
+  },
+  "PRSN11": {
+   "nome": "Personale I Fundo Invest Imobiliario",
+   "cota": 4.81,
+   "dividendo": 0.0864,
+   "dataDividendo": "2026-07-08",
+   "media12m": 0.0839,
+   "fonte": "Yahoo Finance"
+  },
+  "PRSV11": {
+   "nome": "Fundo de Investimento Imobiliário Presidente Vargas",
+   "cota": 25.12,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "PSEC11": {
+   "nome": "Patria Securities Fundo De Investimento Imobiliário - Responsabilidade Limitada",
+   "cota": 45.98,
+   "dividendo": 0.6,
+   "dataDividendo": "2026-11-11",
+   "media12m": 0.5875,
+   "fonte": "Yahoo Finance"
+  },
   "PVBI11": {
    "nome": "Fundo De Investimento ImobiliarRio Vbi Prime Properties",
    "cota": 61.02,
    "dividendo": 0.37,
    "dataDividendo": "2026-12-01",
    "media12m": 0.4025,
+   "fonte": "Yahoo Finance"
+  },
+  "RBDS11": {
+   "nome": "RB Capital Development Residential Real Estate Investment Fund II",
+   "cota": 1.8,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "RBFM11": {
+   "nome": "Rio Bravo Ifix Fundo De Fundos Investimento Imobiliario - FII",
+   "cota": 8.73,
+   "dividendo": 0.108,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.1158,
+   "fonte": "Yahoo Finance"
+  },
+  "RBFY11": {
+   "nome": "Rio Bravo For You Fundo De Investimento ImobiliaRio De Responsabilidade Limitada",
+   "cota": 72.98,
+   "dividendo": 0.32,
+   "dataDividendo": "2026-07-01",
+   "media12m": 0.21,
+   "fonte": "Yahoo Finance"
+  },
+  "RBHG11": {
+   "nome": "Rio Bravo Credito Imobiliario IV Fundo De Investimento Imobiliario - FII",
+   "cota": 52.71,
+   "dividendo": 0.75,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.7945,
+   "fonte": "Yahoo Finance"
+  },
+  "RBHY11": {
+   "nome": "Rio Bravo Credito Imobiliario High Yield Fundo De Investimento Imobiliario - FII",
+   "cota": 51.86,
+   "dividendo": 0.88,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.9964,
+   "fonte": "Yahoo Finance"
+  },
+  "RBIC11": {
+   "nome": "JPP Capital Recebíveis Imobiliários Fundo de Investimento Imobiliário",
+   "cota": 73.03,
+   "dividendo": 1.2,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.2083,
+   "fonte": "Yahoo Finance"
+  },
+  "RBIR11": {
+   "nome": "Rb Capital Desenvolvimento Residencial IV Fundo De Investimento Imobiliario - FII",
+   "cota": 62.11,
+   "dividendo": 5.8877,
+   "dataDividendo": "2026-11-03",
+   "media12m": 3.5549,
+   "fonte": "Yahoo Finance"
+  },
+  "RBLG11": {
+   "nome": "Rb Capital Logastico Fundo De Investimento Imobiliario Fund",
+   "cota": 16,
+   "dividendo": 0.11,
+   "dataDividendo": "2026-12-02",
+   "media12m": 0.2155,
+   "fonte": "Yahoo Finance"
+  },
+  "RBOP11": {
+   "nome": "Fundo De Investimento Imobiliário Mercantil Do Brasil-fii -Inicio",
+   "cota": 170.04,
+   "dividendo": 1.45,
+   "dataDividendo": "2026-12-01",
+   "media12m": 2.0269,
+   "fonte": "Yahoo Finance"
+  },
+  "RBRD11": {
+   "nome": "RB Capital Renda II Fundo de Investimento Imobiliário - FII",
+   "cota": 37.08,
+   "dividendo": 0.58,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.5642,
    "fonte": "Yahoo Finance"
   },
   "RBRF11": {
@@ -305,12 +2513,44 @@
    "media12m": 0,
    "fonte": "Yahoo Finance"
   },
+  "RBRI11": {
+   "nome": "Fundo De Investimento Imobiliario - FII RBR Desenvolvimento III",
+   "cota": 165,
+   "dividendo": 21.48,
+   "dataDividendo": "2026-11-03",
+   "media12m": 68.4199,
+   "fonte": "Yahoo Finance"
+  },
+  "RBRL11": {
+   "nome": "RBR Log FII",
+   "cota": 69.55,
+   "dividendo": 0.6,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.65,
+   "fonte": "Yahoo Finance"
+  },
   "RBRP11": {
    "nome": "Fundo Investimento Imobiliario Rbr Properties Fii",
    "cota": 48.6,
    "dividendo": 0.35,
    "dataDividendo": "2026-11-10",
    "media12m": 0.3818,
+   "fonte": "Yahoo Finance"
+  },
+  "RBRS11": {
+   "nome": "Rio Bravo Renda Residencial Fundo De Investimentos Imobiliario",
+   "cota": 46,
+   "dividendo": 0.2,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.1633,
+   "fonte": "Yahoo Finance"
+  },
+  "RBRX11": {
+   "nome": "Rbr Alpha Plus Multiestrategia Real Estate Fundo De Investimento Imobiliario",
+   "cota": 6.5,
+   "dividendo": 0.08,
+   "dataDividendo": "2026-11-17",
+   "media12m": 0.0891,
    "fonte": "Yahoo Finance"
   },
   "RBRY11": {
@@ -321,12 +2561,28 @@
    "media12m": 1.05,
    "fonte": "Yahoo Finance"
   },
+  "RBTS11": {
+   "nome": "Rb Capital Tfo Situs Fundo Investimento Imobiliario Fii",
+   "cota": 178.03,
+   "dividendo": 37.0986,
+   "dataDividendo": "2026-07-01",
+   "media12m": 22.2203,
+   "fonte": "Yahoo Finance"
+  },
   "RBVA11": {
    "nome": "Fundo Invest Imobiliario Agencias Caixa - FII Fund",
    "cota": 7.58,
    "dividendo": 0.09,
    "dataDividendo": "2026-12-01",
    "media12m": 0.09,
+   "fonte": "Yahoo Finance"
+  },
+  "RCFF11": {
+   "nome": "Rbr Desenvolvimento Comercial Feeder Fof Fundo De Investimento Imobiliario",
+   "cota": 75,
+   "dividendo": 0.1526,
+   "dataDividendo": "2026-11-16",
+   "media12m": 0.9419,
    "fonte": "Yahoo Finance"
   },
   "RCRB11": {
@@ -337,12 +2593,172 @@
    "media12m": 1.1567,
    "fonte": "Yahoo Finance"
   },
+  "RCRI11": {
+   "nome": "Real Investor Recebiveis Imobiliários Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 95.85,
+   "dividendo": 1.1,
+   "dataDividendo": "2026-11-16",
+   "media12m": 1.1545,
+   "fonte": "Yahoo Finance"
+  },
+  "RDIV11": {
+   "nome": "Fundo De Investimento Imobiliário - Fii Rbr Desenvolvimento Iv",
+   "cota": 86,
+   "dividendo": 0.75,
+   "dataDividendo": "2026-04-17",
+   "media12m": 0.622,
+   "fonte": "Yahoo Finance"
+  },
+  "RDLI11": {
+   "nome": "Rbr Desenvolvimento Logistico I - Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 14.5,
+   "dividendo": 15.3831,
+   "dataDividendo": "2026-10-06",
+   "media12m": 19.9947,
+   "fonte": "Yahoo Finance"
+  },
+  "RECD11": {
+   "nome": "REC Fundo De Cri Cotas Amortizaveis - Fundo De Investimento Imobiliario",
+   "cota": 6.15,
+   "dividendo": 0.1616,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.2077,
+   "fonte": "Yahoo Finance"
+  },
+  "RECM11": {
+   "nome": "Rec Multiestrategia Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 5.84,
+   "dividendo": 0.085,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.0995,
+   "fonte": "Yahoo Finance"
+  },
   "RECR11": {
    "nome": "Fundo Investimento Imobiliario Fii Ubs (Br) Recebveis Imobiliarios",
    "cota": 69.9,
    "dividendo": 0.7636,
    "dataDividendo": "2026-11-10",
    "media12m": 0.8964,
+   "fonte": "Yahoo Finance"
+  },
+  "RECT11": {
+   "nome": "Fundo De Investimento Imobiliario - FII UBS Office",
+   "cota": 32.49,
+   "dividendo": 0.45,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.45,
+   "fonte": "Yahoo Finance"
+  },
+  "RECX11": {
+   "nome": "Rec Fundo De Fundos - Fii Fundo De Investimento Imobiliario",
+   "cota": 67.99,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "REIT11": {
+   "nome": "REIT Rivera Fundo Invest Imobiliario Cotas",
+   "cota": 51.01,
+   "dividendo": 10,
+   "dataDividendo": "2026-10-01",
+   "media12m": 9.3175,
+   "fonte": "Yahoo Finance"
+  },
+  "RELG11": {
+   "nome": "Fundo De Investimento Imobiliario Rec Logistaca",
+   "cota": 69.95,
+   "dividendo": 11.7515,
+   "dataDividendo": "2026-09-04",
+   "media12m": 2.1689,
+   "fonte": "Yahoo Finance"
+  },
+  "REME11": {
+   "nome": "Rb Multiestrategia Imobiliaria Fundo De Investimento Imobiliario - Responsabilidade Limitada",
+   "cota": 86.96,
+   "dividendo": 4.58,
+   "dataDividendo": "2026-12-01",
+   "media12m": 5.4383,
+   "fonte": "Yahoo Finance"
+  },
+  "RENV11": {
+   "nome": "Cpv Energia Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 5.78,
+   "dividendo": 0.08,
+   "dataDividendo": "2026-11-06",
+   "media12m": 0.08,
+   "fonte": "Yahoo Finance"
+  },
+  "RFOF11": {
+   "nome": "Fundo De Investimento Imobiliario RB Capital I Fundo De Fundos",
+   "cota": 64.49,
+   "dividendo": 3.84,
+   "dataDividendo": "2026-05-21",
+   "media12m": 1.1817,
+   "fonte": "Yahoo Finance"
+  },
+  "RINV11": {
+   "nome": "Real Investor Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 97.8,
+   "dividendo": 1.1,
+   "dataDividendo": "2026-11-16",
+   "media12m": 1.1345,
+   "fonte": "Yahoo Finance"
+  },
+  "RMBS11": {
+   "nome": "Rec Master Fundo De Cri Cotas Amortizaveis Fundo De Investimento Imobiliario - Responsabilidade Ltd",
+   "cota": 6.99,
+   "dividendo": 0.0945,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.1049,
+   "fonte": "Yahoo Finance"
+  },
+  "RNGO11": {
+   "nome": "Fundo de Investimento Imobiliário Rio Negro",
+   "cota": 54.2,
+   "dividendo": 0.52,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.4867,
+   "fonte": "Yahoo Finance"
+  },
+  "ROOF11": {
+   "nome": "Fundo De Investimento Imobiliario Rooftop I",
+   "cota": 247.97,
+   "dividendo": 54.197,
+   "dataDividendo": "2026-09-23",
+   "media12m": 31.9375,
+   "fonte": "Yahoo Finance"
+  },
+  "RRES11": {
+   "nome": "Fundo De Investimento Imobiliario Riviera Residencial Responsabilidade Limitada",
+   "cota": 10.25,
+   "dividendo": 0.17,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.1689,
+   "fonte": "Yahoo Finance"
+  },
+  "RSPD11": {
+   "nome": "RB Capital Desenvolvimento Residencial III Fundo De Investimento Imobillario - FII",
+   "cota": 673.7,
+   "dividendo": 40.2655,
+   "dataDividendo": "2026-11-03",
+   "media12m": 49.2368,
+   "fonte": "Yahoo Finance"
+  },
+  "RURA11": {
+   "nome": "Itau Asset Rural Fiagro - Imobiliario",
+   "cota": 7.3,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.108,
+   "fonte": "Yahoo Finance"
+  },
+  "RZAG11": {
+   "nome": "Fundo De Investimento Nas Cadeias Produtivas Agroindustriais Riza Agro - Fiagro - Imobiliario",
+   "cota": 7.69,
+   "dividendo": 0.125,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.125,
    "fonte": "Yahoo Finance"
   },
   "RZAK11": {
@@ -353,12 +2769,140 @@
    "media12m": 1.0682,
    "fonte": "Yahoo Finance"
   },
+  "RZAT11": {
+   "nome": "Riza Arctium Real Estate Fundo De Investimento Imobiliario",
+   "cota": 77.8,
+   "dividendo": 1,
+   "dataDividendo": "2026-11-17",
+   "media12m": 1.2182,
+   "fonte": "Yahoo Finance"
+  },
+  "RZEO11": {
+   "nome": "Riza Eos Fundo De Investimento Nas Cadeias Produtivas Agroindustriais Fiagro Imobiliario",
+   "cota": 125,
+   "dividendo": 20.62,
+   "dataDividendo": "2026-08-17",
+   "media12m": 11.1267,
+   "fonte": "Yahoo Finance"
+  },
+  "RZLC11": {
+   "nome": "Riza Lecci Fundo De Investimento Imobiliario Responsabilidade",
+   "cota": 1012.16,
+   "dividendo": 11.5776,
+   "dataDividendo": "2026-11-06",
+   "media12m": 12.0728,
+   "fonte": "Yahoo Finance"
+  },
   "RZTR11": {
    "nome": "Fundo De Investimento Imobiliario Riza Terrax",
    "cota": 68.02,
    "dividendo": 0.85,
    "dataDividendo": "2026-12-01",
    "media12m": 0.9333,
+   "fonte": "Yahoo Finance"
+  },
+  "RZZI11": {
+   "nome": "Raizz Desenvolvimento Ii Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 1300,
+   "dividendo": 9.2,
+   "dataDividendo": "2026-11-16",
+   "media12m": 7.1166,
+   "fonte": "Yahoo Finance"
+  },
+  "RZZR11": {
+   "nome": "Raizz Renda Logistica Fundo de Investimento Imobiliario",
+   "cota": 128.97,
+   "dividendo": 1.237,
+   "dataDividendo": "2026-11-13",
+   "media12m": 1.2312,
+   "fonte": "Yahoo Finance"
+  },
+  "RZZV11": {
+   "nome": "Raizz Desenvolvimento I Fundo De Investimento Imobiliario – FII",
+   "cota": 1050,
+   "dividendo": 8.3,
+   "dataDividendo": "2026-11-16",
+   "media12m": 7.9464,
+   "fonte": "Yahoo Finance"
+  },
+  "SAIC11": {
+   "nome": "Fundo Investimento Imobiliario FII",
+   "cota": 34.04,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "SAPI11": {
+   "nome": "Santander Títulos Imobiliarios Fundo De Investimento Imobiliario",
+   "cota": 7.67,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.1165,
+   "fonte": "Yahoo Finance"
+  },
+  "SARE11": {
+   "nome": "Santander Renda De Alugueis Fundo Investimento Imobiliarios",
+   "cota": 4.75,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "SCPF11": {
+   "nome": "Scp Fundo De Investimento NPV",
+   "cota": 2.65,
+   "dividendo": 0.04,
+   "dataDividendo": "2026-07-07",
+   "media12m": 0.029,
+   "fonte": "Yahoo Finance"
+  },
+  "SEED11": {
+   "nome": "Hedge Seed Fundo De Investimeto Imobiliario",
+   "cota": 100.53,
+   "dividendo": 1.04,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.9717,
+   "fonte": "Yahoo Finance"
+  },
+  "SEQR11": {
+   "nome": "Sequoia III Renda Imobiliaria - Fundo De Investimento Imobiliaria",
+   "cota": 55.6,
+   "dividendo": 0.6003,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.5867,
+   "fonte": "Yahoo Finance"
+  },
+  "SHPH11": {
+   "nome": "FDO INV Imob Shopping Patio Higienopolis",
+   "cota": 922.99,
+   "dividendo": 4.5,
+   "dataDividendo": "2026-12-01",
+   "media12m": 5.375,
+   "fonte": "Yahoo Finance"
+  },
+  "SHPP11": {
+   "nome": "Shopping Patio Paulista Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 10.87,
+   "dividendo": 0.06,
+   "dataDividendo": "2026-11-17",
+   "media12m": 0.0539,
+   "fonte": "Yahoo Finance"
+  },
+  "SJAU11": {
+   "nome": "Sj Au Logistica Fundo De Investimento Imobiliario",
+   "cota": 0.81,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "SMRE11": {
+   "nome": "Fundo De Investimento Imobiliario Smart Real Estate - FII Responsabilidade Limitada",
+   "cota": 55.04,
+   "dividendo": 1,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.0132,
    "fonte": "Yahoo Finance"
   },
   "SNAG11": {
@@ -377,12 +2921,196 @@
    "media12m": 1,
    "fonte": "Yahoo Finance"
   },
+  "SNEL11": {
+   "nome": "Fundo De Investimento Imobiliario Suno Energias Limpas",
+   "cota": 6.95,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-11-16",
+   "media12m": 0.1,
+   "fonte": "Yahoo Finance"
+  },
+  "SNFF11": {
+   "nome": "Suno Fundo De Fundos De Investimento Imobiliario",
+   "cota": 74,
+   "dividendo": 3.0237,
+   "dataDividendo": "2026-11-19",
+   "media12m": 1.3247,
+   "fonte": "Yahoo Finance"
+  },
+  "SNFZ11": {
+   "nome": "Suno Fazendas Fiagro - Imobiliario",
+   "cota": 9.05,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-11-16",
+   "media12m": 0.1,
+   "fonte": "Yahoo Finance"
+  },
+  "SNME11": {
+   "nome": "Suno Multiestrategia Fundo De Investimento Imobiliario",
+   "cota": 8.77,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-11-16",
+   "media12m": 0.12,
+   "fonte": "Yahoo Finance"
+  },
+  "SOFF11": {
+   "nome": "Fundo De Investimento Imobiliario Sofia",
+   "cota": 94.2,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "SOLR11": {
+   "nome": "Solarium FII Fundo De Investimento Imobiliario",
+   "cota": 1051.35,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "SPDE11": {
+   "nome": "Whg Finvest Sp Realty Fundo De Investimento Imobiliario",
+   "cota": 1266.67,
+   "dividendo": 78.95,
+   "dataDividendo": "2026-12-01",
+   "media12m": 44.8775,
+   "fonte": "Yahoo Finance"
+  },
+  "SPMO11": {
+   "nome": "Supremo Fundo De Investimento Imobiliario",
+   "cota": 120,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "SPTW11": {
+   "nome": "Sp Downtown Fundo de Investimento Imobiliário - FII",
+   "cota": 21.87,
+   "dividendo": 0.45,
+   "dataDividendo": "2026-10-01",
+   "media12m": 0.505,
+   "fonte": "Yahoo Finance"
+  },
+  "SPXS11": {
+   "nome": "Fundo De Investimento Imobiliario - Spx Syn Multiestrategia",
+   "cota": 7.27,
+   "dividendo": 0.102,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.0979,
+   "fonte": "Yahoo Finance"
+  },
+  "STRX11": {
+   "nome": "Starx Fundo Invest Imobiliario FII",
+   "cota": 141.96,
+   "dividendo": 0.8,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.8,
+   "fonte": "Yahoo Finance"
+  },
+  "STRY11": {
+   "nome": "Hedge Strategy Fundo De Investimento Imobiliario De Responsabilidade Limitada",
+   "cota": 95.9,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "TCIN11": {
+   "nome": "Fundo De Investimento Imobiliario Tourmalet V Edificio Cidade Nova",
+   "cota": 145.92,
+   "dividendo": 2.67,
+   "dataDividendo": "2026-11-10",
+   "media12m": 2.67,
+   "fonte": "Yahoo Finance"
+  },
+  "TELM11": {
+   "nome": "Tellus Multiestrategia Fundo De Investimento Imobiliario",
+   "cota": 9.7,
+   "dividendo": 0.09,
+   "dataDividendo": "2026-11-13",
+   "media12m": 0.1397,
+   "fonte": "Yahoo Finance"
+  },
+  "TEPP11": {
+   "nome": "SDI Properties Fundo De Investimento Imobiliario",
+   "cota": 6.6,
+   "dividendo": 0.068,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0959,
+   "fonte": "Yahoo Finance"
+  },
   "TGAR11": {
    "nome": "Fundo Investimento Imobiliario TG Ativo Real",
    "cota": 29.8,
    "dividendo": 0.48,
    "dataDividendo": "2026-12-01",
    "media12m": 0.6975,
+   "fonte": "Yahoo Finance"
+  },
+  "TJKB11": {
+   "nome": "Tjk Renda Imobiliaria Fundo De Investimento Imobiliario",
+   "cota": 254.1,
+   "dividendo": 2.9,
+   "dataDividendo": "2026-11-18",
+   "media12m": 2.8364,
+   "fonte": "Yahoo Finance"
+  },
+  "TMPS11": {
+   "nome": "Itau Tempus Fundo De Investimento Imobiliario",
+   "cota": 62.57,
+   "dividendo": 0.62,
+   "dataDividendo": "2026-12-01",
+   "media12m": 2.2008,
+   "fonte": "Yahoo Finance"
+  },
+  "TOPP11": {
+   "nome": "Rbr Top Offices Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 61,
+   "dividendo": 0.45,
+   "dataDividendo": "2026-11-16",
+   "media12m": 0.7436,
+   "fonte": "Yahoo Finance"
+  },
+  "TORD11": {
+   "nome": "Tordesilhas Ei Fundo De Investimento Imobiliario",
+   "cota": 0.92,
+   "dividendo": 0.007,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.0061,
+   "fonte": "Yahoo Finance"
+  },
+  "TRBL11": {
+   "nome": "SDI Logística Rio - Fundo de Investimento Imobiliário - FII",
+   "cota": 42.8,
+   "dividendo": 0.44,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.78,
+   "fonte": "Yahoo Finance"
+  },
+  "TRCO11": {
+   "nome": "Fundo De Investimento Imobiliario Torre Rio Claro Offices - Responsabilidade Limitada",
+   "cota": 10.2,
+   "dividendo": 0.0123,
+   "dataDividendo": "2026-01-13",
+   "media12m": 0.0123,
+   "fonte": "Yahoo Finance"
+  },
+  "TRNT11": {
+   "nome": "Fundo de Investimento Imobiliário - FII Torre Norte",
+   "cota": 120,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "TRXB11": {
+   "nome": "Trx Real Estate II Fundo De Investimento Imobiliario - Fii",
+   "cota": 196.14,
+   "dividendo": 1,
+   "dataDividendo": "2026-12-01",
+   "media12m": 2.325,
    "fonte": "Yahoo Finance"
   },
   "TRXF11": {
@@ -393,12 +3121,44 @@
    "media12m": 0.9833,
    "fonte": "Yahoo Finance"
   },
+  "TRXY11": {
+   "nome": "TRX Hedge Fund Fundo De Investimento Imobiliario - Responsabilidade Limitada",
+   "cota": 6.46,
+   "dividendo": 0.11,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.1131,
+   "fonte": "Yahoo Finance"
+  },
+  "TSER11": {
+   "nome": "Tishman Speyer Renda Corporativa Fundo De Investimento Imobiliario",
+   "cota": 108,
+   "dividendo": 1.6698,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.4634,
+   "fonte": "Yahoo Finance"
+  },
+  "TSNC11": {
+   "nome": "Transinc Fundo",
+   "cota": 58.9,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
   "TVRI11": {
    "nome": "BB Progressivo II Fundo de Investimento Imobiliário - FII",
    "cota": 81.6,
    "dividendo": 1.05,
    "dataDividendo": "2026-12-01",
    "media12m": 1.05,
+   "fonte": "Yahoo Finance"
+  },
+  "URHF11": {
+   "nome": "Urca Hedge Fund Estrategia Imobiliaria Fundo De Investimento Imobiliario – Responsabilidade Ltd.",
+   "cota": 60.56,
+   "dividendo": 1,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.0033,
    "fonte": "Yahoo Finance"
   },
   "URPR11": {
@@ -409,12 +3169,68 @@
    "media12m": 0.3158,
    "fonte": "Yahoo Finance"
   },
+  "VCRA11": {
+   "nome": "Vectis Datagro Crédito Agronegócio - Fi Nas Cadeias Produtivas Do Agronegócio Resp Limitada",
+   "cota": 45.94,
+   "dividendo": 0.85,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.9064,
+   "fonte": "Yahoo Finance"
+  },
+  "VCRI11": {
+   "nome": "Vinci Credit Securities Fundo De Investimento Imobiliario",
+   "cota": 6.45,
+   "dividendo": 0.09,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0921,
+   "fonte": "Yahoo Finance"
+  },
+  "VCRR11": {
+   "nome": "Vectis Renda Residencial Fundo De Investimento Imobiliario",
+   "cota": 52,
+   "dividendo": 0.44,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.4392,
+   "fonte": "Yahoo Finance"
+  },
+  "VERE11": {
+   "nome": "Vc6 Fundo Invest Imobiliario FII",
+   "cota": 445.76,
+   "dividendo": 3,
+   "dataDividendo": "2026-12-01",
+   "media12m": 4.064,
+   "fonte": "Yahoo Finance"
+  },
   "VGHF11": {
    "nome": "Valora Hedge Fund Fundo De Investimento Imobiliario - Fii",
    "cota": 4,
    "dividendo": 0.055,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0646,
+   "fonte": "Yahoo Finance"
+  },
+  "VGIA11": {
+   "nome": "Valora Cra Fundo De Investimento In Agroindustrial Production Chains - Fiagro-Imobiliário",
+   "cota": 8.31,
+   "dividendo": 0.12,
+   "dataDividendo": "2026-11-13",
+   "media12m": 0.1318,
+   "fonte": "Yahoo Finance"
+  },
+  "VGII11": {
+   "nome": "Valora Cri Infra II Fundo De Investimento Imobiliario De Responsabilidade Limitada",
+   "cota": 64.06,
+   "dividendo": 5.8,
+   "dataDividendo": "2026-07-28",
+   "media12m": 2.4429,
+   "fonte": "Yahoo Finance"
+  },
+  "VGIP11": {
+   "nome": "Valora Cri Indice De Preco Fundo De Investimento Imobiliario",
+   "cota": 63.73,
+   "dividendo": 0.55,
+   "dataDividendo": "2026-11-13",
+   "media12m": 0.8427,
    "fonte": "Yahoo Finance"
   },
   "VGIR11": {
@@ -425,12 +3241,52 @@
    "media12m": 0.1245,
    "fonte": "Yahoo Finance"
   },
+  "VGRH11": {
+   "nome": "FII VGRH    CI  ER",
+   "cota": 99.5,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "VGRI11": {
+   "nome": "Valora Renda Imobiliaria Fundo De Investimento Imobiliario - Responsabilidade Limitada",
+   "cota": 5.1,
+   "dividendo": 0.075,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0862,
+   "fonte": "Yahoo Finance"
+  },
+  "VHFA11": {
+   "nome": "Valora Hedge Fund Agro - Fiagro-Imobiliario",
+   "cota": 9.92,
+   "dividendo": 0.11,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.2127,
+   "fonte": "Yahoo Finance"
+  },
+  "VIFI11": {
+   "nome": "Vinci Instrumentos Financeiros Fundo De Investimento Imobiliario",
+   "cota": 7.46,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
   "VILG11": {
    "nome": "Vinci Logistica Fundo Investimento Imobiliario FII",
    "cota": 89.42,
    "dividendo": 0.81,
    "dataDividendo": "2026-12-01",
    "media12m": 0.8108,
+   "fonte": "Yahoo Finance"
+  },
+  "VIML11": {
+   "nome": "Vinci Malls II Fundo de Investimento Imobiliário Responsabilidade Limitada",
+   "cota": 51.97,
+   "dividendo": 0.2852,
+   "dataDividendo": "2026-11-23",
+   "media12m": 0.3919,
    "fonte": "Yahoo Finance"
   },
   "VINO11": {
@@ -449,12 +3305,60 @@
    "media12m": 0.8375,
    "fonte": "Yahoo Finance"
   },
+  "VIUR11": {
+   "nome": "Vinci Imoveis Urbanos Fundo De Investimento Imobiliario",
+   "cota": 2.38,
+   "dividendo": 0.2629,
+   "dataDividendo": "2026-04-09",
+   "media12m": 0.1862,
+   "fonte": "Yahoo Finance"
+  },
+  "VJFD11": {
+   "nome": "JFDCAM Fii-JFDM Fundstd Van F",
+   "cota": 135,
+   "dividendo": 0.88,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.9717,
+   "fonte": "Yahoo Finance"
+  },
+  "VOTS11": {
+   "nome": "Votorantim Securities Master Fundo Investimento Imobiliario Fii",
+   "cota": 86.4,
+   "dividendo": 1.2,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.1608,
+   "fonte": "Yahoo Finance"
+  },
+  "VPSI11": {
+   "nome": "VERITAS FUNDO DE INVESTIMENTO FINANCEIRO MULTIMERCADO",
+   "cota": 21.85,
+   "dividendo": 0.2727,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.2723,
+   "fonte": "Yahoo Finance"
+  },
   "VRTA11": {
    "nome": "Fator Veritá Fundo de Investimento Imobiliário - FII",
    "cota": 63.9,
    "dividendo": 0.85,
    "dataDividendo": "2026-12-01",
    "media12m": 0.85,
+   "fonte": "Yahoo Finance"
+  },
+  "VRTM11": {
+   "nome": "Fator Verita Multiestrategia Fundo De Investimento Imobiliario",
+   "cota": 5.17,
+   "dividendo": 0.08,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.0892,
+   "fonte": "Yahoo Finance"
+  },
+  "VSHO11": {
+   "nome": "FII Votorantim shopping",
+   "cota": 73.58,
+   "dividendo": 1.5,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.9192,
    "fonte": "Yahoo Finance"
   },
   "VSLH11": {
@@ -465,12 +3369,124 @@
    "media12m": 0.0257,
    "fonte": "Yahoo Finance"
   },
+  "VTLT11": {
+   "nome": "Fundo Investimento Imobiliario Votorantim Logistica",
+   "cota": 88.98,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "VTOT11": {
+   "nome": "Navi Imobiliario Total Return Fundos De Investimento Imobiliario",
+   "cota": 60.88,
+   "dividendo": 0.85,
+   "dataDividendo": "2026-11-16",
+   "media12m": 0.85,
+   "fonte": "Yahoo Finance"
+  },
+  "VTPL11": {
+   "nome": "Fundo De Investimento Imobiliário Votorantim Plus",
+   "cota": 65.9,
+   "dividendo": 0.5,
+   "dataDividendo": "2026-11-12",
+   "media12m": 0.5422,
+   "fonte": "Yahoo Finance"
+  },
+  "VVCR11": {
+   "nome": "V2 Recebíveis Imobiliários Fundo de Investimento Imobiliário",
+   "cota": 8.39,
+   "dividendo": 0.08,
+   "dataDividendo": "2026-11-19",
+   "media12m": 0.1025,
+   "fonte": "Yahoo Finance"
+  },
+  "VVDI11": {
+   "nome": "V2 Recebiveis Cdi Fundo De Investimento Imobiliario Responsabilidade Limitada",
+   "cota": 10,
+   "dividendo": 0.11,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.1098,
+   "fonte": "Yahoo Finance"
+  },
+  "VVMR11": {
+   "nome": "Fundo De Investimento ImobiliaRio Multi Renda Urbana",
+   "cota": 78.13,
+   "dividendo": 5.8,
+   "dataDividendo": "2026-11-06",
+   "media12m": 3.12,
+   "fonte": "Yahoo Finance"
+  },
+  "VVRI11": {
+   "nome": "V2 Renda Imobiliaria Fundo De Investimento Imobiliario - FII",
+   "cota": 7.94,
+   "dividendo": 0.035,
+   "dataDividendo": "2026-11-19",
+   "media12m": 0.028,
+   "fonte": "Yahoo Finance"
+  },
+  "VXXV11": {
+   "nome": "VX XVI - Fundo De Investimento Imobiliario",
+   "cota": 825,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "WHGR11": {
+   "nome": "Whg Real Estate Fundo De Investimento Imobiliario – Fii",
+   "cota": 7.9,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.1,
+   "fonte": "Yahoo Finance"
+  },
+  "WPLZ11": {
+   "nome": "Fundo Investec IMB Shopping West Plaza Fund",
+   "cota": 44.01,
+   "dividendo": 0.37,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.37,
+   "fonte": "Yahoo Finance"
+  },
+  "WTSP11": {
+   "nome": "Fundo De Investimento Imobiliario Ourinvest Re I",
+   "cota": 60,
+   "dividendo": 0.8,
+   "dataDividendo": "2026-11-17",
+   "media12m": 0.5273,
+   "fonte": "Yahoo Finance"
+  },
+  "XLPR11": {
+   "nome": "RB Capital Recebaveis Imobiliarios Fundo De Investimento Imobiliario FII",
+   "cota": 74,
+   "dividendo": 0.3897,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.5782,
+   "fonte": "Yahoo Finance"
+  },
+  "XPCA11": {
+   "nome": "Xp Credito Agricola - Fundo De Investimento Nas Cadeias Produtivas - Fiagro - Imobiliario",
+   "cota": 6.64,
+   "dividendo": 0.09,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.1033,
+   "fonte": "Yahoo Finance"
+  },
   "XPCI11": {
    "nome": "Xp Credito Imobiliario ae Fundo De Investimento Imobiliario",
    "cota": 73.95,
    "dividendo": 0.85,
    "dataDividendo": "2026-12-01",
    "media12m": 0.88,
+   "fonte": "Yahoo Finance"
+  },
+  "XPCM11": {
+   "nome": "XP Corporate Macaé Fundo de Investimento Imobiliário - FII",
+   "cota": 6.65,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
    "fonte": "Yahoo Finance"
   },
   "XPIN11": {
@@ -497,12 +3513,52 @@
    "media12m": 0.9118,
    "fonte": "Yahoo Finance"
   },
+  "XPSF11": {
+   "nome": "XP Selection Fundo De Fundos De Investimento Imobiliario - FII",
+   "cota": 5.9,
+   "dividendo": 0.07,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.07,
+   "fonte": "Yahoo Finance"
+  },
+  "YUFI11": {
+   "nome": "Yuca Fundo De Investimento Imobiliario",
+   "cota": 15,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "fonte": "Yahoo Finance"
+  },
+  "ZAGH11": {
+   "nome": "Zagros Multiestrategia Fundo De Investimento Imobiliario",
+   "cota": 6,
+   "dividendo": 0.05,
+   "dataDividendo": "2026-11-10",
+   "media12m": 0.0517,
+   "fonte": "Yahoo Finance"
+  },
+  "ZAVC11": {
+   "nome": "Zavit Credito Imobiliario - Fundo De Investimento Imobiliario",
+   "cota": 9.01,
+   "dividendo": 0.13,
+   "dataDividendo": "2026-12-01",
+   "media12m": 0.1267,
+   "fonte": "Yahoo Finance"
+  },
   "ZAVI11": {
    "nome": "Zavit Real Estate Fund Fundo De Investimento Imobiliario",
    "cota": 8.91,
    "dividendo": 0.11,
    "dataDividendo": "2026-12-01",
    "media12m": 0.1158,
+   "fonte": "Yahoo Finance"
+  },
+  "ZIFI11": {
+   "nome": "Zion Capital Fundo De Investimento Imobiliario-Fii",
+   "cota": 749.99,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
    "fonte": "Yahoo Finance"
   }
  }
