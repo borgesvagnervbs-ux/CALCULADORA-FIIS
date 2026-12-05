@@ -238,7 +238,7 @@
             }
             const d = cacheArquivo.fiis && cacheArquivo.fiis[ticker];
             if (!d || !d.cota) return null;
-            return { ...d, fonte: 'Yahoo Finance', atualizadoEm: cacheArquivo.atualizadoEm };
+            return { ...d, fonte: d.fonte || 'Yahoo Finance', atualizadoEm: cacheArquivo.atualizadoEm };
         }
 
         const PROXIES = [
