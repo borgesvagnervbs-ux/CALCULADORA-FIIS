@@ -1,4 +1,5 @@
-// Atualiza data/fiis.json com cotação e dividendos dos FIIs listados em scripts/tickers.txt.
+// Atualiza data/fiis.json com cotação e dividendos de todos os FIIs negociados
+// (lista do Fundamentus, mais scripts/tickers.txt caso ela esteja fora do ar).
 // Roda no GitHub Actions (Node 20+). Fonte: Yahoo Finance (com cookie/crumb).
 import { readFile, writeFile } from "node:fs/promises";
 
@@ -31,7 +32,7 @@ async function yahoo(ticker) {
   for (const host of ["query2", "query1"]) {
     const url = `https://${host}.finance.yahoo.com/v8/finance/chart/${ticker}.SA?range=1y&interval=1mo&events=div${crumb ? "&crumb=" + encodeURIComponent(crumb) : ""}`;
     const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json", ...(cookie && { Cookie: cookie }) } });
-    if (!res.ok) { console.warn(`${ticker} Yahoo ${host}: HTTP ${res.status}`); continue; }
+    if (!res.ok) { if (res.status !== 404) console.warn(`${ticker} Yahoo ${host}: HTTP ${res.status}`); continue; }
     const r = (await res.json())?.chart?.result?.[0];
     if (!r?.meta?.regularMarketPrice) continue;
     const divs = Object.values(r.events?.dividends || {})
@@ -66,20 +67,40 @@ async function buscar(ticker) {
   return null;
 }
 
+// ---------- Lista de FIIs negociados (Fundamentus) ----------
+// Só os códigos importam: o nome vem do Yahoo.
+async function listaFIIs() {
+  const res = await fetch("https://www.fundamentus.com.br/fii_resultado.php", { headers: { "User-Agent": UA, Accept: "text/html" } });
+  if (!res.ok) throw new Error(`Fundamentus HTTP ${res.status}`);
+  const html = await res.text();
+  return [...new Set([...html.matchAll(/detalhes\.php\?papel=([A-Z]{4}11)/g)].map((m) => m[1]))];
+}
+
 // ---------- Execução ----------
+let listados = [];
+try {
+  listados = await listaFIIs();
+  console.log(`Fundamentus: ${listados.length} FIIs listados.`);
+} catch (e) {
+  console.warn("Lista de FIIs indisponível; usando só scripts/tickers.txt:", e.message);
+}
+const todos = [...new Set([...tickers, ...listados])].sort();
 const caminho = new URL("../data/fiis.json", import.meta.url);
 let anterior = { fiis: {} };
 try { anterior = JSON.parse(await readFile(caminho, "utf8")); } catch {}
 
 const fiis = { ...anterior.fiis };
 const porFonte = {};
-for (const t of tickers) {
+for (const t of todos) {
   const d = await buscar(t);
-  if (d) { fiis[t] = d; porFonte[d.fonte] = (porFonte[d.fonte] || 0) + 1; }
-  await sleep(700);
+  if (d) {
+    fiis[t] = d;
+    porFonte[d.fonte] = (porFonte[d.fonte] || 0) + 1;
+  }
+  await sleep(400);
 }
 const ok = Object.values(porFonte).reduce((a, b) => a + b, 0);
-console.log(`Atualizados ${ok} de ${tickers.length} FIIs.`, porFonte);
+console.log(`Atualizados ${ok} de ${todos.length} FIIs.`, porFonte);
 if (ok === 0) { console.error("Nenhum FII atualizado; mantendo o arquivo anterior."); process.exit(1); }
 
 const ordenado = Object.fromEntries(Object.keys(fiis).sort().map((k) => [k, fiis[k]]));
