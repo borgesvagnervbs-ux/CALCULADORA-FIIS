@@ -1,5 +1,5 @@
 // Atualiza data/fiis.json com cotação e dividendos dos FIIs listados em scripts/tickers.txt.
-// Roda no GitHub Actions (Node 20+). Fontes: Yahoo Finance (com cookie/crumb) e StatusInvest como reserva.
+// Roda no GitHub Actions (Node 20+). Fonte: Yahoo Finance (com cookie/crumb).
 import { readFile, writeFile } from "node:fs/promises";
 
 const tickers = (await readFile(new URL("./tickers.txt", import.meta.url), "utf8"))
@@ -7,7 +7,6 @@ const tickers = (await readFile(new URL("./tickers.txt", import.meta.url), "utf8
 
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const num = (v) => (typeof v === "number" ? v : Number(String(v ?? "").replace(/\./g, "").replace(",", ".")));
 
 // ---------- Yahoo Finance ----------
 let yahooSessao = null; // { cookie, crumb }
@@ -42,33 +41,6 @@ async function yahoo(ticker) {
   return null;
 }
 
-// ---------- StatusInvest (reserva) ----------
-const SI_HEADERS = { "User-Agent": UA, Accept: "application/json, text/plain, */*", "X-Requested-With": "XMLHttpRequest" };
-async function statusInvest(ticker) {
-  const busca = await fetch(`https://statusinvest.com.br/home/mainsearchquery?q=${ticker}`, { headers: SI_HEADERS });
-  if (!busca.ok) { console.warn(`${ticker} StatusInvest busca: HTTP ${busca.status}`); return null; }
-  const lista = await busca.json();
-  const item = (Array.isArray(lista) ? lista : []).find((i) => String(i.code).toUpperCase() === ticker);
-  const cota = num(item?.price);
-  if (!cota) return null;
-
-  const prov = await fetch(`https://statusinvest.com.br/fii/companytickerprovents?ticker=${ticker}&chartProventsType=2`, { headers: SI_HEADERS });
-  let divs = [];
-  if (prov.ok) {
-    const j = await prov.json();
-    const umAno = Date.now() - 366 * 86400000;
-    divs = (j.assetEarningsModels || [])
-      .map((d) => {
-        const [dia, mes, ano] = String(d.pd || d.ed || "").split("/");
-        return { data: ano ? `${ano}-${mes}-${dia}` : null, valor: num(d.v) };
-      })
-      .filter((d) => d.data && new Date(d.data).getTime() >= umAno && d.data <= new Date().toISOString().slice(0, 10));
-  } else {
-    console.warn(`${ticker} StatusInvest proventos: HTTP ${prov.status}`);
-  }
-  return montar(item.nameFormated || ticker, cota, divs, "StatusInvest");
-}
-
 function montar(nome, cota, divs, fonte) {
   const lista = divs.filter((d) => d.valor > 0).sort((a, b) => a.data.localeCompare(b.data));
   const ultimo = lista.at(-1);
@@ -83,7 +55,7 @@ function montar(nome, cota, divs, fonte) {
 }
 
 async function buscar(ticker) {
-  for (const fonte of [yahoo, statusInvest]) {
+  for (const fonte of [yahoo]) {
     try {
       const d = await fonte(ticker);
       if (d?.cota) return d;
