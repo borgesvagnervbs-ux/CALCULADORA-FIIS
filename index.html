@@ -1,324 +1,453 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Calculadora de FIIs</title>
-  <style>
-    :root { --azul: #0b5cad; --azul-escuro: #084785; --verde: #1e8e3e; --cinza: #f4f6fa; --borda: #d5dbe5; --texto: #1f2937; --suave: #5b6676; }
-    * { box-sizing: border-box; }
-    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: var(--cinza); color: var(--texto); margin: 0; padding: 20px; }
-    .container { background: #fff; padding: 28px; border-radius: 12px; box-shadow: 0 4px 14px rgba(0,0,0,.08); max-width: 640px; margin: 0 auto; }
-    h1 { text-align: center; color: var(--azul); margin: 0 0 6px; font-size: 1.6rem; }
-    .sub { text-align: center; color: var(--suave); margin: 0 0 22px; font-size: .95rem; }
-    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .full { grid-column: 1 / -1; }
-    label { display: block; margin-bottom: 5px; font-weight: 600; font-size: .92rem; }
-    input[type=text], input[type=number] { width: 100%; padding: 10px; border: 1px solid var(--borda); border-radius: 6px; font-size: 1rem; }
-    input:focus { outline: 2px solid #9cc3ef; border-color: var(--azul); }
-    .ticker-row { display: flex; gap: 8px; }
-    .ticker-row input { text-transform: uppercase; }
-    button { padding: 11px 14px; background: var(--azul); color: #fff; border: 0; border-radius: 6px; font-size: 1rem; cursor: pointer; }
-    button:hover { background: var(--azul-escuro); }
-    button:disabled { opacity: .6; cursor: wait; }
-    button.sec { background: #e8eef7; color: var(--azul); }
-    button.sec:hover { background: #d6e2f3; }
-    .ticker-row button { white-space: nowrap; }
-    .hint { font-size: .8rem; color: var(--suave); margin-top: 4px; }
-    .status { margin: 10px 0 0; font-size: .9rem; min-height: 1.2em; }
-    .status.ok { color: var(--verde); }
-    .status.erro { color: #c0392b; }
-    .check { display: flex; align-items: center; gap: 8px; font-weight: 500; }
-    .botoes { display: flex; gap: 10px; margin-top: 20px; }
-    .botoes button { flex: 1; }
-    .resultado { margin-top: 22px; }
-    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .card { background: var(--cinza); border-radius: 8px; padding: 12px 14px; }
-    .card .rot { font-size: .8rem; color: var(--suave); }
-    .card .val { font-size: 1.25rem; font-weight: 700; margin-top: 2px; }
-    .card.destaque { background: #e7f4ea; }
-    .card.destaque .val { color: var(--verde); }
-    .nota { font-size: .8rem; color: var(--suave); margin-top: 12px; line-height: 1.4; }
-    .erro-box { color: #c0392b; text-align: center; }
-    .tabela-wrap { overflow-x: auto; margin-top: 16px; }
-    table { width: 100%; border-collapse: collapse; font-size: .8rem; }
-    th, td { border: 1px solid var(--borda); padding: 6px; text-align: right; }
-    th { background: var(--azul); color: #fff; text-align: center; position: sticky; top: 0; }
-    td:first-child { text-align: center; }
-    tr:nth-child(even) td { background: #f7f9fc; }
-    @media (max-width: 520px) { .grid, .cards { grid-template-columns: 1fr; } .container { padding: 18px; } }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Investimento em FII</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #0056b3;
+            margin-bottom: 20px;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        button {
+            flex: 1;
+            padding: 12px;
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        .resultado {
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #e9ecef;
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        .resultado h3 {
+            margin-top: 0;
+            color: #007bff;
+        }
+
+        .resultado p {
+            margin: 5px 0;
+            line-height: 1.5;
+        }
+
+        .error {
+            color: #dc3545;
+            text-align: center;
+        }
+
+        .busca-row { display: flex; gap: 8px; }
+        .busca-row input { text-transform: uppercase; }
+        .busca-row button { flex: 0 0 auto; padding: 10px 14px; font-size: 14px; }
+        button:disabled { opacity: .6; cursor: wait; }
+        .status { font-size: 13px; margin-top: 6px; min-height: 1em; color: #555; }
+        .status.ok { color: #1e7e34; }
+        .status.erro { color: #dc3545; }
+        .dica { font-size: 12px; color: #666; margin-top: 4px; }
+        .tabela-wrap { overflow-x: auto; }
+
+        .tabela-detalhada {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .tabela-detalhada th,
+        .tabela-detalhada td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        .tabela-detalhada th {
+            background-color: #0056b3;
+            color: white;
+            text-align: center;
+        }
+
+        .tabela-detalhada tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+    </style>
 </head>
 <body>
-  <div class="container">
-    <h1>Calculadora de FIIs</h1>
-    <p class="sub">Simule patrimônio e renda mensal com a cotação e o dividendo atuais do fundo.</p>
+    <div class="container">
+        <h2>Simulador de Investimento em FII</h2>
+        <form id="simulador-form" novalidate>
+            <div class="input-group">
+                <label for="nomeFundo">Código do Fundo (ex: MXRF11):</label>
+                <div class="busca-row">
+                    <input type="text" id="nomeFundo" name="nomeFundo" maxlength="8" autocomplete="off" required>
+                    <button type="button" id="btn-buscar">Buscar cotação</button>
+                </div>
+                <div id="status-busca" class="status"></div>
+            </div>
+            <div class="input-group">
+                <label for="valorCota">Valor da Cota (R$):</label>
+                <input type="text" id="valorCota" name="valorCota" inputmode="numeric" required>
+                <div class="dica" id="dica-cota"></div>
+            </div>
+            <div class="input-group">
+                <label for="tempoInvestimento">Tempo de Investimento (meses):</label>
+                <input type="number" id="tempoInvestimento" name="tempoInvestimento" min="1" max="600" required>
+            </div>
+            <div class="input-group">
+                <label for="aporteInicial">Aporte Inicial (R$):</label>
+                <input type="text" id="aporteInicial" name="aporteInicial" inputmode="numeric" required>
+            </div>
+            <div class="input-group">
+                <label for="aporteMensal">Aporte Mensal (R$):</label>
+                <input type="text" id="aporteMensal" name="aporteMensal" inputmode="numeric" required>
+            </div>
+            <div class="input-group">
+                <label for="dividendoMensal">Dividendo Mensal por Cota (R$):</label>
+                <input type="text" id="dividendoMensal" name="dividendoMensal" inputmode="numeric" required>
+                <div class="dica" id="dica-dividendo"></div>
+            </div>
+            <div class="button-group">
+                <button type="submit" id="btn-simulacao-resumida">Simulação Resumida</button>
+                <button type="button" id="btn-simulacao-detalhada">Simulação Detalhada</button>
+            </div>
+        </form>
+        <div id="resultado" class="resultado"></div>
+    </div>
 
-    <form id="form" novalidate>
-      <div class="grid">
-        <div class="full">
-          <label for="ticker">Código do FII</label>
-          <div class="ticker-row">
-            <input type="text" id="ticker" placeholder="Ex: MXRF11" maxlength="8" autocomplete="off" required />
-            <button type="button" id="btnBuscar">Buscar dados</button>
-          </div>
-          <div id="status" class="status"></div>
-        </div>
+    <script>
+        // ================= Utilidades =================
+        const $ = (id) => document.getElementById(id);
+        const moeda = (n) => n.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-        <div>
-          <label for="valorCota">Cotação atual (R$)</label>
-          <input type="text" id="valorCota" inputmode="numeric" placeholder="R$ 0,00" />
-          <div class="hint" id="hintCota">Preenchida automaticamente.</div>
-        </div>
-        <div>
-          <label for="dividendo">Dividendo mensal por cota (R$)</label>
-          <input type="text" id="dividendo" inputmode="numeric" placeholder="R$ 0,00" />
-          <div class="hint" id="hintDiv">Último dividendo pago.</div>
-        </div>
-
-        <div>
-          <label for="aporteInicial">Valor inicial (R$)</label>
-          <input type="text" id="aporteInicial" inputmode="numeric" placeholder="R$ 0,00" />
-        </div>
-        <div>
-          <label for="aporteMensal">Aporte mensal (R$)</label>
-          <input type="text" id="aporteMensal" inputmode="numeric" placeholder="R$ 0,00" />
-        </div>
-
-        <div>
-          <label for="tempo">Tempo</label>
-          <input type="number" id="tempo" min="1" max="600" step="1" placeholder="Ex: 10" />
-        </div>
-        <div>
-          <label for="unidade">&nbsp;</label>
-          <div class="ticker-row">
-            <button type="button" class="sec" id="uAnos" aria-pressed="true">Anos</button>
-            <button type="button" class="sec" id="uMeses" aria-pressed="false">Meses</button>
-          </div>
-        </div>
-
-        <div class="full">
-          <label class="check"><input type="checkbox" id="reinvestir" checked /> Reinvestir os dividendos todo mês</label>
-        </div>
-      </div>
-
-      <div class="botoes">
-        <button type="submit" id="btnSimular">Calcular</button>
-        <button type="button" class="sec" id="btnDetalhe">Ver mês a mês</button>
-      </div>
-    </form>
-
-    <div id="resultado" class="resultado"></div>
-  </div>
-
-  <script>
-    // Endereço da API de cotações. No Firebase Hosting usa /api/fii/ (mesmo domínio).
-    // Em outro lugar (ex.: GitHub Pages), coloque aqui o endereço da sua Cloud Function, ex.:
-    // "https://southamerica-east1-SEU-PROJETO.cloudfunctions.net/api/fii/"
-    const API_EXTERNA = "";
-
-    const $ = (id) => document.getElementById(id);
-    const brl = (n) => n.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
-    const num = (n, d = 0) => n.toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d });
-    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-
-    // ===== Campos de moeda =====
-    const camposMoeda = ["valorCota", "dividendo", "aporteInicial", "aporteMensal"];
-    function mascarar(input) {
-      const dig = input.value.replace(/\D/g, "");
-      input.value = dig ? brl(parseInt(dig, 10) / 100) : "";
-    }
-    function lerMoeda(id) {
-      const dig = $(id).value.replace(/\D/g, "");
-      return dig ? parseInt(dig, 10) / 100 : 0;
-    }
-    function escreverMoeda(id, valor) {
-      $(id).value = valor > 0 ? brl(Math.round(valor * 100) / 100) : "";
-    }
-    camposMoeda.forEach((id) => $(id).addEventListener("input", () => mascarar($(id))));
-
-    // ===== Unidade de tempo =====
-    let unidade = "anos";
-    function setUnidade(u) {
-      unidade = u;
-      $("uAnos").setAttribute("aria-pressed", u === "anos");
-      $("uMeses").setAttribute("aria-pressed", u === "meses");
-      $("uAnos").style.cssText = u === "anos" ? "background:#0b5cad;color:#fff" : "";
-      $("uMeses").style.cssText = u === "meses" ? "background:#0b5cad;color:#fff" : "";
-    }
-    $("uAnos").onclick = () => setUnidade("anos");
-    $("uMeses").onclick = () => setUnidade("meses");
-    setUnidade("anos");
-
-    // ===== Busca automática de cotação e dividendo =====
-    let dadosFII = null;
-
-    function urlsApi(ticker) {
-      const urls = [];
-      if (location.protocol.startsWith("http") && !location.hostname.endsWith("github.io")) urls.push("/api/fii/");
-      if (API_EXTERNA) urls.push(API_EXTERNA.replace(/\/?$/, "/"));
-      return [...new Set(urls)].map((u) => u + encodeURIComponent(ticker));
-    }
-
-    async function buscarJson(url, ms = 20000) {
-      const ctrl = new AbortController();
-      const t = setTimeout(() => ctrl.abort(), ms);
-      try {
-        const r = await fetch(url, { signal: ctrl.signal });
-        const ct = r.headers.get("content-type") || "";
-        if (!ct.includes("json")) throw new Error("resposta não é JSON");
-        const j = await r.json();
-        if (!r.ok || !j.ok) throw new Error(j.error || `HTTP ${r.status}`);
-        return j;
-      } finally {
-        clearTimeout(t);
-      }
-    }
-
-    function setStatus(msg, tipo = "") {
-      $("status").textContent = msg;
-      $("status").className = "status " + tipo;
-    }
-
-    async function buscarDados() {
-      const ticker = $("ticker").value.trim().toUpperCase();
-      $("ticker").value = ticker;
-      if (!/^[A-Z]{4}\d{1,2}[A-Z]?$/.test(ticker)) {
-        setStatus("Digite um código válido, por exemplo MXRF11.", "erro");
-        return null;
-      }
-      if (dadosFII && dadosFII.ticker === ticker) return dadosFII;
-
-      const urls = urlsApi(ticker);
-      if (!urls.length) {
-        setStatus("A busca automática ainda não está configurada neste endereço. Digite a cotação e o dividendo manualmente.", "erro");
-        return null;
-      }
-
-      $("btnBuscar").disabled = true;
-      setStatus(`Buscando cotação e dividendos de ${ticker}...`);
-      let ultimoErro = null;
-      try {
-        for (const url of urls) {
-          try {
-            const d = await buscarJson(url);
-            dadosFII = d;
-            escreverMoeda("valorCota", d.valorCota);
-            escreverMoeda("dividendo", d.ultimoDividendo);
-            $("hintCota").textContent = `${d.fonteCota || "API"} · ${new Date(d.atualizadoEm).toLocaleString("pt-BR")}`;
-            $("hintDiv").textContent = d.ultimoDividendo
-              ? `Último pago em ${new Date(d.dataUltimoDividendo + "T12:00").toLocaleDateString("pt-BR")} · média 12 meses: ${brl(d.mediaDividendos12m)}`
-              : "Dividendo não encontrado: digite manualmente.";
-            setStatus(`${d.nome} (${d.ticker}) atualizado.`, "ok");
-            return d;
-          } catch (e) {
-            ultimoErro = e;
-            console.warn("Falha em", url, e);
-          }
+        function formatarMoeda(input) {
+            let value = input.value.replace(/\D/g, '');
+            if (value === '') {
+                input.value = '';
+                return;
+            }
+            input.value = 'R$ ' + moeda(parseInt(value, 10) / 100);
         }
-        setStatus(`Não consegui buscar os dados (${ultimoErro?.message || "erro"}). Confira o código ou digite os valores manualmente.`, "erro");
-        return null;
-      } finally {
-        $("btnBuscar").disabled = false;
-      }
-    }
 
-    $("btnBuscar").onclick = buscarDados;
-    $("ticker").addEventListener("input", () => { dadosFII = null; });
-    $("ticker").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); buscarDados(); } });
+        function lerMoeda(id) {
+            const dig = $(id).value.replace(/\D/g, '');
+            return dig ? parseInt(dig, 10) / 100 : NaN;
+        }
 
-    // ===== Simulação =====
-    // Compra cotas inteiras; o troco fica guardado e é usado no mês seguinte.
-    // Supõe cotação e dividendo constantes durante todo o período.
-    function simular({ preco, dividendo, inicial, mensal, meses, reinvestir }) {
-      let cotas = Math.floor(inicial / preco);
-      let caixa = inicial - cotas * preco;
-      let investido = inicial;
-      let dividendosTotal = 0;
-      const linhas = [];
+        function escreverMoeda(id, valor) {
+            $(id).value = valor > 0 ? 'R$ ' + moeda(Math.round(valor * 100) / 100) : '';
+        }
 
-      for (let mes = 1; mes <= meses; mes++) {
-        const divMes = cotas * dividendo;
-        dividendosTotal += divMes;
-        investido += mensal;
-        caixa += mensal + (reinvestir ? divMes : 0);
-        const novas = Math.floor((caixa + 1e-9) / preco);
-        cotas += novas;
-        caixa = Math.max(0, caixa - novas * preco);
-        linhas.push({ mes, aporte: mensal, divMes, novas, cotas, patrimonio: cotas * preco + caixa, dividendosTotal });
-      }
+        const currencyInputs = ['valorCota', 'aporteInicial', 'aporteMensal', 'dividendoMensal'];
+        currencyInputs.forEach(id => {
+            const input = $(id);
+            input.addEventListener('input', () => formatarMoeda(input));
+        });
 
-      return {
-        cotas, caixa, investido, dividendosTotal,
-        patrimonio: cotas * preco + caixa,
-        rendaMensal: cotas * dividendo,
-        linhas,
-      };
-    }
+        // ================= Busca automática (sem brapi) =================
+        // 1) data/fiis.json: arquivo atualizado pelo GitHub Actions 4x por dia (Yahoo Finance).
+        // 2) Yahoo Finance ao vivo, por proxies públicos de CORS (para fundos fora da lista).
+        // 3) Se nada funcionar, o usuário digita os valores.
+        let cacheArquivo = null;
+        let ultimoTickerBuscado = null;
 
-    function lerFormulario() {
-      const t = parseInt($("tempo").value, 10);
-      return {
-        ticker: $("ticker").value.trim().toUpperCase(),
-        preco: lerMoeda("valorCota"),
-        dividendo: lerMoeda("dividendo"),
-        inicial: lerMoeda("aporteInicial"),
-        mensal: lerMoeda("aporteMensal"),
-        meses: unidade === "anos" ? t * 12 : t,
-        reinvestir: $("reinvestir").checked,
-      };
-    }
+        function setStatus(msg, tipo = '') {
+            const el = $('status-busca');
+            el.textContent = msg;
+            el.className = 'status ' + tipo;
+        }
 
-    function validar(d) {
-      if (!(d.preco > 0)) return "Informe a cotação (clique em Buscar dados ou digite).";
-      if (!(d.meses >= 1 && d.meses <= 600)) return "Informe um tempo entre 1 mês e 50 anos.";
-      if (d.inicial <= 0 && d.mensal <= 0) return "Informe o valor inicial e/ou o aporte mensal.";
-      if (d.inicial < d.preco && d.mensal <= 0) return "O valor inicial não compra nem uma cota.";
-      return null;
-    }
+        async function fetchComTempo(url, ms) {
+            const ctrl = new AbortController();
+            const t = setTimeout(() => ctrl.abort(), ms);
+            try {
+                const r = await fetch(url, { signal: ctrl.signal, cache: 'no-store' });
+                if (!r.ok) throw new Error('HTTP ' + r.status);
+                return await r.json();
+            } finally {
+                clearTimeout(t);
+            }
+        }
 
-    function erro(msg) {
-      $("resultado").innerHTML = `<p class="erro-box">${esc(msg)}</p>`;
-    }
+        async function buscarNoArquivo(ticker) {
+            if (!cacheArquivo) {
+                try {
+                    cacheArquivo = await fetchComTempo('data/fiis.json?t=' + Date.now(), 8000);
+                } catch (e) {
+                    console.warn('data/fiis.json indisponível:', e);
+                    cacheArquivo = { fiis: {} };
+                }
+            }
+            const d = cacheArquivo.fiis && cacheArquivo.fiis[ticker];
+            if (!d || !d.cota) return null;
+            return { ...d, fonte: 'Yahoo Finance', atualizadoEm: cacheArquivo.atualizadoEm };
+        }
 
-    async function calcular(detalhado) {
-      // Se o usuário digitou o código e ainda não buscou, busca antes de calcular.
-      if (!lerMoeda("valorCota") && $("ticker").value.trim()) await buscarDados();
-      const d = lerFormulario();
-      const msg = validar(d);
-      if (msg) return erro(msg);
+        const PROXIES = [
+            (u) => 'https://api.allorigins.win/raw?url=' + encodeURIComponent(u),
+            (u) => 'https://api.codetabs.com/v1/proxy/?quest=' + encodeURIComponent(u),
+        ];
 
-      const r = simular(d);
-      const nome = d.ticker ? (dadosFII && dadosFII.ticker === d.ticker ? `${dadosFII.nome} (${d.ticker})` : d.ticker) : "o fundo";
-      const periodo = d.meses % 12 === 0 ? `${d.meses / 12} ano(s)` : `${d.meses} meses`;
-      const dyMes = d.dividendo / d.preco;
+        async function buscarAoVivo(ticker) {
+            const yahoo = `https://query1.finance.yahoo.com/v8/finance/chart/${ticker}.SA?range=1y&interval=1mo&events=div`;
+            for (const proxy of PROXIES) {
+                try {
+                    const j = await fetchComTempo(proxy(yahoo), 9000);
+                    const r = j && j.chart && j.chart.result && j.chart.result[0];
+                    if (!r || !r.meta || !r.meta.regularMarketPrice) continue;
+                    const divs = Object.values((r.events && r.events.dividends) || {})
+                        .map(d => ({ data: new Date(d.date * 1000).toISOString().slice(0, 10), valor: Number(d.amount) }))
+                        .filter(d => d.valor > 0)
+                        .sort((a, b) => a.data.localeCompare(b.data));
+                    const ultimo = divs[divs.length - 1];
+                    return {
+                        nome: r.meta.longName || r.meta.shortName || ticker,
+                        cota: r.meta.regularMarketPrice,
+                        dividendo: ultimo ? ultimo.valor : 0,
+                        dataDividendo: ultimo ? ultimo.data : null,
+                        media12m: divs.length ? divs.reduce((s, d) => s + d.valor, 0) / divs.length : 0,
+                        fonte: 'Yahoo Finance (ao vivo)',
+                        atualizadoEm: new Date().toISOString()
+                    };
+                } catch (e) {
+                    console.warn('Proxy falhou:', e);
+                }
+            }
+            return null;
+        }
 
-      let html = `
-        <h3 style="margin:0 0 12px">Resultado para ${esc(nome)} em ${periodo}</h3>
-        <div class="cards">
-          <div class="card destaque"><div class="rot">Patrimônio ao final</div><div class="val">${brl(r.patrimonio)}</div></div>
-          <div class="card destaque"><div class="rot">Dividendos por mês ao final</div><div class="val">${brl(r.rendaMensal)}</div></div>
-          <div class="card"><div class="rot">Total investido do seu bolso</div><div class="val">${brl(r.investido)}</div></div>
-          <div class="card"><div class="rot">Dividendos recebidos no período</div><div class="val">${brl(r.dividendosTotal)}</div></div>
-          <div class="card"><div class="rot">Cotas ao final</div><div class="val">${num(r.cotas)}</div></div>
-          <div class="card"><div class="rot">Dividend yield mensal / anual</div><div class="val">${num(dyMes * 100, 2)}% / ${num(dyMes * 1200, 2)}%</div></div>
-        </div>
-        ${!d.reinvestir ? `<p class="nota">Sem reinvestimento: os dividendos foram recebidos, mas não compraram novas cotas, e não entram no patrimônio.</p>` : ""}
-        ${r.caixa >= 0.01 ? `<p class="nota">Inclui ${brl(r.caixa)} de troco guardado que ainda não compra uma cota.</p>` : ""}`;
+        async function buscarCotacao() {
+            const ticker = $('nomeFundo').value.trim().toUpperCase();
+            $('nomeFundo').value = ticker;
+            if (!/^[A-Z]{4}\d{1,2}[A-Z]?$/.test(ticker)) {
+                setStatus('Digite um código válido, por exemplo MXRF11.', 'erro');
+                return false;
+            }
 
-      if (detalhado) {
-        html += `<div class="tabela-wrap"><table>
-          <thead><tr><th>Mês</th><th>Dividendos no mês</th><th>Cotas compradas</th><th>Total de cotas</th><th>Patrimônio</th><th>Dividendos acumulados</th></tr></thead><tbody>
-          ${r.linhas.map((l) => `<tr><td>${l.mes}</td><td>${brl(l.divMes)}</td><td>${num(l.novas)}</td><td>${num(l.cotas)}</td><td>${brl(l.patrimonio)}</td><td>${brl(l.dividendosTotal)}</td></tr>`).join("")}
-          </tbody></table></div>`;
-      }
+            $('btn-buscar').disabled = true;
+            setStatus(`Buscando cotação e dividendo de ${ticker}...`);
+            try {
+                let d = await buscarNoArquivo(ticker);
+                const antigo = !d || !d.atualizadoEm || (Date.now() - new Date(d.atualizadoEm)) > 4 * 86400000;
+                if (antigo) d = (await buscarAoVivo(ticker)) || d;
 
-      html += `<p class="nota">Simulação com cotação de ${brl(d.preco)} e dividendo de ${brl(d.dividendo)} por cota, mantidos constantes. Compra apenas cotas inteiras. Não considera valorização, inflação, taxas ou variação dos dividendos. Não é recomendação de investimento.</p>`;
-      $("resultado").innerHTML = html;
-    }
+                if (!d) {
+                    setStatus(`Não encontrei os dados de ${ticker} agora. Digite a cotação e o dividendo manualmente.`, 'erro');
+                    return false;
+                }
 
-    $("form").addEventListener("submit", (e) => { e.preventDefault(); calcular(false); });
-    $("btnDetalhe").onclick = () => calcular(true);
-  </script>
+                escreverMoeda('valorCota', d.cota);
+                escreverMoeda('dividendoMensal', d.dividendo);
+                const quando = d.atualizadoEm ? new Date(d.atualizadoEm).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' }) : '';
+                $('dica-cota').textContent = `Fonte: ${d.fonte}${quando ? ' · ' + quando : ''}`;
+                $('dica-dividendo').textContent = d.dividendo
+                    ? `Último pago em ${new Date(d.dataDividendo + 'T12:00').toLocaleDateString('pt-BR')} · média dos últimos 12 meses: R$ ${moeda(d.media12m)}`
+                    : 'Dividendo não encontrado: digite manualmente.';
+                setStatus(`${d.nome} (${ticker}) carregado. Você pode ajustar os valores.`, 'ok');
+                ultimoTickerBuscado = ticker;
+                return true;
+            } finally {
+                $('btn-buscar').disabled = false;
+            }
+        }
+
+        $('btn-buscar').addEventListener('click', buscarCotacao);
+        $('nomeFundo').addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') { e.preventDefault(); buscarCotacao(); }
+        });
+        $('nomeFundo').addEventListener('change', () => {
+            const t = $('nomeFundo').value.trim().toUpperCase();
+            if (t && t !== ultimoTickerBuscado) buscarCotacao();
+        });
+
+        // ================= Simulação =================
+        // Compra só cotas inteiras. O troco fica guardado e entra na compra do mês seguinte.
+        // Cotação e dividendo ficam constantes durante todo o período.
+        function simular(dados, detalhado = false) {
+            const { nomeFundo, valorCota, tempoInvestimento, aporteInicial, aporteMensal, dividendoMensal } = dados;
+
+            let totalCotas = Math.floor((aporteInicial + 1e-9) / valorCota);
+            let caixa = aporteInicial - totalCotas * valorCota;
+            let dividendoAcumulado = 0;
+            let totalInvestido = aporteInicial;
+            const resultadosMensais = [];
+
+            for (let mes = 1; mes <= tempoInvestimento; mes++) {
+                // Dividendos do mês com as cotas que já tinha
+                const dividendoDoMes = totalCotas * dividendoMensal;
+                dividendoAcumulado += dividendoDoMes;
+                totalInvestido += aporteMensal;
+
+                // Reinveste: aporte + dividendos + troco do mês anterior
+                caixa += aporteMensal + dividendoDoMes;
+                const novasCotas = Math.floor((caixa + 1e-9) / valorCota);
+                totalCotas += novasCotas;
+                caixa = Math.max(0, caixa - novasCotas * valorCota);
+
+                if (detalhado) {
+                    resultadosMensais.push({
+                        mes,
+                        cotas: totalCotas,
+                        patrimonio: totalCotas * valorCota + caixa,
+                        dividendosAcumulados: dividendoAcumulado,
+                        dividendoMensal: dividendoDoMes
+                    });
+                }
+            }
+
+            return {
+                nomeFundo,
+                totalCotas,
+                totalInvestido,
+                caixa,
+                patrimonioAcumulado: totalCotas * valorCota + caixa,
+                dividendoAcumulado,
+                dividendoMensalAtual: totalCotas * dividendoMensal,
+                resultadosMensais
+            };
+        }
+
+        function exibirResultadoResumido(r) {
+            $('resultado').innerHTML = `
+                <h3>Resultados para ${esc(r.nomeFundo)}</h3>
+                <p><strong>Total de Cotas:</strong> ${r.totalCotas.toLocaleString('pt-BR')}</p>
+                <p><strong>Total Investido (do seu bolso):</strong> R$ ${moeda(r.totalInvestido)}</p>
+                <p><strong>Patrimônio Acumulado:</strong> R$ ${moeda(r.patrimonioAcumulado)}</p>
+                <p><strong>Dividendos Acumulados:</strong> R$ ${moeda(r.dividendoAcumulado)}</p>
+                <p><strong>Dividendo Mensal ao Final:</strong> R$ ${moeda(r.dividendoMensalAtual)}</p>
+                ${r.caixa >= 0.01 ? `<p style="font-size:12px;color:#666">Inclui R$ ${moeda(r.caixa)} de troco que ainda não compra uma cota.</p>` : ''}
+            `;
+        }
+
+        function exibirTabelaDetalhada(r) {
+            let tabelaHTML = `
+                <h3>Simulação Detalhada para ${esc(r.nomeFundo)}</h3>
+                <div class="tabela-wrap">
+                <table class="tabela-detalhada">
+                    <thead>
+                        <tr>
+                            <th>Mês</th>
+                            <th>Total de Cotas</th>
+                            <th>Patrimônio Acumulado (R$)</th>
+                            <th>Dividendos Acumulados (R$)</th>
+                            <th>Dividendo Mensal (R$)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+            `;
+            r.resultadosMensais.forEach(item => {
+                tabelaHTML += `
+                    <tr>
+                        <td>${item.mes}</td>
+                        <td>${item.cotas.toLocaleString('pt-BR')}</td>
+                        <td>${moeda(item.patrimonio)}</td>
+                        <td>${moeda(item.dividendosAcumulados)}</td>
+                        <td>${moeda(item.dividendoMensal)}</td>
+                    </tr>
+                `;
+            });
+            tabelaHTML += `
+                    </tbody>
+                </table>
+                </div>
+                <div style="margin-top: 15px; padding: 15px; background-color: #d4edda; border-radius: 4px;">
+                    <p style="margin: 0;"><strong>Dividendo Mensal Projetado (próximo mês):</strong> R$ ${moeda(r.dividendoMensalAtual)}</p>
+                </div>
+            `;
+            $('resultado').innerHTML = tabelaHTML;
+        }
+
+        function pegarDadosDoFormulario() {
+            return {
+                nomeFundo: $('nomeFundo').value.trim().toUpperCase(),
+                valorCota: lerMoeda('valorCota'),
+                tempoInvestimento: parseInt($('tempoInvestimento').value, 10),
+                aporteInicial: lerMoeda('aporteInicial') || 0,
+                aporteMensal: lerMoeda('aporteMensal') || 0,
+                dividendoMensal: lerMoeda('dividendoMensal') || 0
+            };
+        }
+
+        function validarDados(dados) {
+            const { valorCota, tempoInvestimento, aporteInicial, aporteMensal } = dados;
+            const erro = (msg) => { $('resultado').innerHTML = `<p class="error">${msg}</p>`; return false; };
+            if (!(valorCota > 0)) return erro('O valor da cota deve ser maior que zero. Clique em "Buscar cotação" ou digite o valor.');
+            if (!(tempoInvestimento >= 1 && tempoInvestimento <= 600)) return erro('Informe um tempo entre 1 e 600 meses.');
+            if (aporteInicial <= 0 && aporteMensal <= 0) return erro('Informe o aporte inicial e/ou o aporte mensal.');
+            return true;
+        }
+
+        async function executar(detalhado) {
+            if (!(lerMoeda('valorCota') > 0) && $('nomeFundo').value.trim()) await buscarCotacao();
+            const dados = pegarDadosDoFormulario();
+            if (!validarDados(dados)) return;
+            const resultado = simular(dados, detalhado);
+            detalhado ? exibirTabelaDetalhada(resultado) : exibirResultadoResumido(resultado);
+        }
+
+        $('simulador-form').addEventListener('submit', (event) => {
+            event.preventDefault();
+            executar(false);
+        });
+        $('btn-simulacao-detalhada').addEventListener('click', () => executar(true));
+    </script>
 </body>
 </html>
