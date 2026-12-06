@@ -23,7 +23,7 @@
             border-radius: 8px;
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
             width: 100%;
-            max-width: 500px;
+            max-width: 680px;
         }
 
         h2 {
@@ -111,6 +111,10 @@
         .status.erro { color: #dc3545; }
         .dica { font-size: 12px; color: #666; margin-top: 4px; }
         .tabela-wrap { overflow-x: auto; }
+        .opcoes-div { display: flex; gap: 16px; flex-wrap: wrap; margin: 6px 0 2px; font-size: 14px; }
+        .opcoes-div input { width: auto; margin: 0; }
+        .opcoes-div label { display: flex; align-items: center; gap: 6px; font-weight: normal; margin: 0; cursor: pointer; }
+        .dy { font-size: 13px; margin-top: 6px; color: #0056b3; font-weight: bold; min-height: 1em; }
 
         .tabela-detalhada {
             width: 100%;
@@ -170,8 +174,13 @@
             </div>
             <div class="input-group">
                 <label for="dividendoMensal">Dividendo Mensal por Cota (R$):</label>
-                <input type="text" id="dividendoMensal" name="dividendoMensal" inputmode="numeric" required>
+                <div class="opcoes-div" role="radiogroup" aria-label="Base do dividendo">
+                    <label><input type="radio" name="baseDividendo" value="media" checked> Média dos últimos 12 meses</label>
+                    <label><input type="radio" name="baseDividendo" value="ultimo"> Último dividendo</label>
+                </div>
+                <input type="text" id="dividendoMensal" name="dividendoMensal" inputmode="numeric" placeholder="R$ 0,0000" required>
                 <div class="dica" id="dica-dividendo"></div>
+                <div class="dy" id="dy-anual"></div>
             </div>
             <div class="button-group">
                 <button type="submit" id="btn-simulacao-resumida">Simulação Resumida</button>
@@ -187,22 +196,28 @@
         const moeda = (n) => n.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
         const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
+        // O dividendo por cota usa 4 casas decimais (ex.: R$ 0,0850); os demais valores, 2.
+        const casas = (id) => (id === 'dividendoMensal' ? 4 : 2);
+        const moedaN = (n, c) => n.toLocaleString('pt-BR', { minimumFractionDigits: c, maximumFractionDigits: c });
+
         function formatarMoeda(input) {
             let value = input.value.replace(/\D/g, '');
             if (value === '') {
                 input.value = '';
                 return;
             }
-            input.value = 'R$ ' + moeda(parseInt(value, 10) / 100);
+            const c = casas(input.id);
+            input.value = 'R$ ' + moedaN(parseInt(value, 10) / 10 ** c, c);
         }
 
         function lerMoeda(id) {
             const dig = $(id).value.replace(/\D/g, '');
-            return dig ? parseInt(dig, 10) / 100 : NaN;
+            return dig ? parseInt(dig, 10) / 10 ** casas(id) : NaN;
         }
 
         function escreverMoeda(id, valor) {
-            $(id).value = valor > 0 ? 'R$ ' + moeda(Math.round(valor * 100) / 100) : '';
+            const c = casas(id);
+            $(id).value = valor > 0 ? 'R$ ' + moedaN(Math.round(valor * 10 ** c) / 10 ** c, c) : '';
         }
 
         const currencyInputs = ['valorCota', 'aporteInicial', 'aporteMensal', 'dividendoMensal'];
@@ -315,18 +330,43 @@
                 }
 
                 escreverMoeda('valorCota', d.cota);
-                escreverMoeda('dividendoMensal', d.dividendo);
+                dadosFundo = d;
+                aplicarBaseDividendo();
                 const quando = d.atualizadoEm ? new Date(d.atualizadoEm).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' }) : '';
                 $('dica-cota').textContent = `Fonte: ${d.fonte}${quando ? ' · ' + quando : ''}`;
-                $('dica-dividendo').textContent = d.dividendo
-                    ? `Último pago em ${new Date(d.dataDividendo + 'T12:00').toLocaleDateString('pt-BR')} · média dos últimos 12 meses: R$ ${moeda(d.media12m)}`
-                    : 'Dividendo não encontrado: digite manualmente.';
                 setStatus(`${d.nome} (${ticker}) carregado. Você pode ajustar os valores.`, 'ok');
                 ultimoTickerBuscado = ticker;
                 return true;
             } finally {
             }
         }
+
+        // ================= Base do dividendo: média 12 meses ou último =================
+        let dadosFundo = null;
+        const baseDividendo = () => document.querySelector('input[name="baseDividendo"]:checked').value;
+
+        function aplicarBaseDividendo() {
+            const d = dadosFundo;
+            if (!d) return atualizarDY();
+            const media = d.media12m || d.dividendo || 0;
+            const valor = baseDividendo() === 'media' ? media : (d.dividendo || 0);
+            escreverMoeda('dividendoMensal', valor);
+            const dataUlt = d.dataDividendo ? new Date(d.dataDividendo + 'T12:00').toLocaleDateString('pt-BR') : '';
+            $('dica-dividendo').textContent = d.dividendo
+                ? `Média 12 meses: R$ ${moedaN(media, 4)} · Último: R$ ${moedaN(d.dividendo, 4)}${dataUlt ? ' (pago em ' + dataUlt + ')' : ''}`
+                : 'Dividendo não encontrado: digite manualmente.';
+            atualizarDY();
+        }
+
+        function atualizarDY() {
+            const cota = lerMoeda('valorCota'), div = lerMoeda('dividendoMensal');
+            $('dy-anual').textContent = cota > 0 && div > 0
+                ? `DY anual estimado: ${(div * 12 / cota * 100).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}% (${(div / cota * 100).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}% ao mês)`
+                : '';
+        }
+
+        document.querySelectorAll('input[name="baseDividendo"]').forEach(r => r.addEventListener('change', aplicarBaseDividendo));
+        ['valorCota', 'dividendoMensal'].forEach(id => $(id).addEventListener('input', atualizarDY));
 
         // ================= Sugestões enquanto digita =================
         // A lista vem de data/fiis.json (todos os FIIs negociados, com cotação), sem banco de dados.
@@ -401,7 +441,7 @@
             buscarCotacao();
         }
 
-        $('nomeFundo').addEventListener('input', () => { ultimoTickerBuscado = null; mostrarSugestoes(); });
+        $('nomeFundo').addEventListener('input', () => { ultimoTickerBuscado = null; dadosFundo = null; mostrarSugestoes(); });
         $('nomeFundo').addEventListener('focus', () => { if ($('nomeFundo').value.trim() && !ultimoTickerBuscado) mostrarSugestoes(); });
         $('nomeFundo').addEventListener('blur', () => setTimeout(() => {
             fecharSugestoes();
@@ -491,6 +531,7 @@
                 <p><strong>Patrimônio Acumulado:</strong> R$ ${moeda(r.patrimonioAcumulado)}</p>
                 <p><strong>Dividendos Acumulados:</strong> R$ ${moeda(r.dividendoAcumulado)}</p>
                 <p><strong>Dividendo Mensal ao Final:</strong> R$ ${moeda(r.dividendoMensalAtual)}</p>
+                <p style="font-size:13px;color:#555">Base: ${r.base} · dividendo de R$ ${moedaN(r.dividendoPorCota, 4)} por cota · DY anual ${r.dyAnual}</p>
                 ${r.caixa >= 0.01 ? `<p style="font-size:12px;color:#666">Inclui R$ ${moeda(r.caixa)} de troco que ainda não compra uma cota.</p>` : ''}
             `;
         }
@@ -532,6 +573,7 @@
                 </div>
                 <div style="margin-top: 15px; padding: 15px; background-color: #d4edda; border-radius: 4px;">
                     <p style="margin: 0;"><strong>Dividendo Mensal Projetado (próximo mês):</strong> R$ ${moeda(r.dividendoMensalAtual)}</p>
+                    <p style="margin: 6px 0 0; font-size: 13px; color: #555;">Base: ${r.base} · dividendo de R$ ${moedaN(r.dividendoPorCota, 4)} por cota · DY anual ${r.dyAnual}</p>
                 </div>
             `;
             $('resultado').innerHTML = tabelaHTML;
@@ -562,6 +604,10 @@
             const dados = pegarDadosDoFormulario();
             if (!validarDados(dados)) return;
             const resultado = simular(dados, detalhado);
+            const editado = dadosFundo && Math.abs(dados.dividendoMensal - (baseDividendo() === 'media' ? (dadosFundo.media12m || dadosFundo.dividendo) : dadosFundo.dividendo)) >= 0.00005;
+            resultado.base = !dadosFundo || editado ? 'valor digitado' : (baseDividendo() === 'media' ? 'média dos últimos 12 meses' : 'último dividendo');
+            resultado.dividendoPorCota = dados.dividendoMensal;
+            resultado.dyAnual = (dados.dividendoMensal * 12 / dados.valorCota * 100).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + '%';
             detalhado ? exibirTabelaDetalhada(resultado) : exibirResultadoResumido(resultado);
         }
 
