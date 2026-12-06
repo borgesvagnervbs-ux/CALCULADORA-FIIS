@@ -118,3 +118,11 @@ if (ok === 0) { console.error("Nenhum FII atualizado; mantendo o arquivo anterio
 
 const ordenado = Object.fromEntries(Object.keys(fiis).sort().map((k) => [k, fiis[k]]));
 await writeFile(caminho, JSON.stringify({ atualizadoEm: new Date().toISOString(), fiis: ordenado }, null, 1) + "\n");
+
+// Diagnóstico: fundos com DY anual (média 1 ano) acima de 25%, que podem ter dados distorcidos
+const altos = Object.entries(ordenado)
+  .map(([t, d]) => [t, d.cota ? (d.media12m * 12) / d.cota : 0, d])
+  .filter(([, dy]) => dy > 0.25)
+  .sort((a, b) => b[1] - a[1]);
+console.log(`DY 1 ano acima de 25%: ${altos.length} fundos`);
+for (const [t, dy, d] of altos.slice(0, 40)) console.log(`  ${t} DY ${(dy * 100).toFixed(0)}% cota ${d.cota} ult ${d.dividendo} m1 ${d.media12m} m3 ${d.media3a} m5 ${d.media5a}`);
