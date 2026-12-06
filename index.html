@@ -175,7 +175,9 @@
             <div class="input-group">
                 <label for="dividendoMensal">Dividendo Mensal por Cota (R$):</label>
                 <div class="opcoes-div" role="radiogroup" aria-label="Base do dividendo">
-                    <label><input type="radio" name="baseDividendo" value="media" checked> Média dos últimos 12 meses</label>
+                    <label><input type="radio" name="baseDividendo" value="1" checked> Média 1 ano</label>
+                    <label><input type="radio" name="baseDividendo" value="3"> Média 3 anos</label>
+                    <label><input type="radio" name="baseDividendo" value="5"> Média 5 anos</label>
                     <label><input type="radio" name="baseDividendo" value="ultimo"> Último dividendo</label>
                 </div>
                 <input type="text" id="dividendoMensal" name="dividendoMensal" inputmode="numeric" placeholder="R$ 0,0000" required>
@@ -276,23 +278,37 @@
         ];
 
         async function buscarAoVivo(ticker) {
-            const yahoo = `https://query1.finance.yahoo.com/v8/finance/chart/${ticker}.SA?range=1y&interval=1mo&events=div`;
+            const yahoo = `https://query1.finance.yahoo.com/v8/finance/chart/${ticker}.SA?range=5y&interval=1mo&events=div`;
             for (const proxy of PROXIES) {
                 try {
                     const j = await fetchComTempo(proxy(yahoo), 9000);
                     const r = j && j.chart && j.chart.result && j.chart.result[0];
                     if (!r || !r.meta || !r.meta.regularMarketPrice) continue;
+                    const cotaAtual = r.meta.regularMarketPrice;
+                    // Ignora pagamentos acima de 8% da cota (amortizações)
                     const divs = Object.values((r.events && r.events.dividends) || {})
                         .map(d => ({ data: new Date(d.date * 1000).toISOString().slice(0, 10), valor: Number(d.amount) }))
-                        .filter(d => d.valor > 0)
+                        .filter(d => d.valor > 0 && d.valor <= 0.08 * cotaAtual)
                         .sort((a, b) => a.data.localeCompare(b.data));
                     const ultimo = divs[divs.length - 1];
+                    const inicio = r.meta.firstTradeDate ? r.meta.firstTradeDate * 1000 : (divs[0] ? new Date(divs[0].data).getTime() : null);
+                    const historicoMeses = inicio ? Math.max(1, Math.round((Date.now() - inicio) / (30.44 * 86400000))) : null;
+                    // Soma dos pagamentos do período / meses do período (ou do histórico, se menor)
+                    const mediaAnos = (anos) => {
+                        const corte = new Date(); corte.setFullYear(corte.getFullYear() - anos);
+                        const j = divs.filter(d => d.data > corte.toISOString().slice(0, 10));
+                        const meses = Math.max(1, Math.min(anos * 12, historicoMeses || anos * 12));
+                        return j.length ? j.reduce((s, d) => s + d.valor, 0) / meses : 0;
+                    };
                     return {
                         nome: r.meta.longName || r.meta.shortName || ticker,
                         cota: r.meta.regularMarketPrice,
                         dividendo: ultimo ? ultimo.valor : 0,
                         dataDividendo: ultimo ? ultimo.data : null,
-                        media12m: divs.length ? divs.reduce((s, d) => s + d.valor, 0) / divs.length : 0,
+                        media12m: mediaAnos(1),
+                        media3a: mediaAnos(3),
+                        media5a: mediaAnos(5),
+                        historicoMeses,
                         fonte: 'Yahoo Finance (ao vivo)',
                         atualizadoEm: new Date().toISOString()
                     };
@@ -341,25 +357,52 @@
             }
         }
 
-        // ================= Base do dividendo: média 12 meses ou último =================
+        // ================= Base do dividendo: média de 1, 3 ou 5 anos, ou último =================
         let dadosFundo = null;
         const baseDividendo = () => document.querySelector('input[name="baseDividendo"]:checked').value;
+        const CAMPO_MEDIA = { '1': 'media12m', '3': 'media3a', '5': 'media5a' };
+        const NOME_BASE = { '1': 'média de 1 ano', '3': 'média de 3 anos', '5': 'média de 5 anos', 'ultimo': 'último dividendo' };
+
+        // Valor do dividendo para a base escolhida (com reserva se o dado ainda não existir)
+        function valorDaBase(d, base) {
+            if (base === 'ultimo') return d.dividendo || 0;
+            return d[CAMPO_MEDIA[base]] || d.media12m || d.dividendo || 0;
+        }
 
         function aplicarBaseDividendo() {
             const d = dadosFundo;
             if (!d) return atualizarDY();
-            const media = d.media12m || d.dividendo || 0;
-            const valor = baseDividendo() === 'media' ? media : (d.dividendo || 0);
-            escreverMoeda('dividendoMensal', valor);
+            const base = baseDividendo();
+            escreverMoeda('dividendoMensal', valorDaBase(d, base));
+            if (!d.dividendo) {
+                $('dica-dividendo').textContent = 'Dividendo não encontrado: digite manualmente.';
+                return atualizarDY();
+            }
             const dataUlt = d.dataDividendo ? new Date(d.dataDividendo + 'T12:00').toLocaleDateString('pt-BR') : '';
-            $('dica-dividendo').textContent = d.dividendo
-                ? `Média 12 meses: R$ ${moedaN(media, 4)} · Último: R$ ${moedaN(d.dividendo, 4)}${dataUlt ? ' (pago em ' + dataUlt + ')' : ''}`
-                : 'Dividendo não encontrado: digite manualmente.';
+            const partes = ['1', '3', '5'].map(a => `${a} ano${a === '1' ? '' : 's'}: ${d[CAMPO_MEDIA[a]] ? 'R$ ' + moedaN(d[CAMPO_MEDIA[a]], 4) : '—'}`);
+            partes.push(`Último: R$ ${moedaN(d.dividendo, 4)}${dataUlt ? ' (' + dataUlt + ')' : ''}`);
+            let dica = 'Médias · ' + partes.join(' · ');
+            if (base !== 'ultimo') {
+                const anos = +base;
+                if (base !== '1' && !d[CAMPO_MEDIA[base]]) {
+                    dica += ` ⚠ A média de ${anos} anos ainda não está disponível para este fundo; usando a de 1 ano.`;
+                } else if (d.historicoMeses != null && d.historicoMeses < anos * 12 - 1) {
+                    const h = d.historicoMeses >= 12 ? `${Math.floor(d.historicoMeses / 12)} ano(s) e ${d.historicoMeses % 12} mês(es)` : `${d.historicoMeses} mês(es)`;
+                    dica += ` ⚠ Este fundo tem só ${h} de histórico: a média de ${anos} ano${anos === 1 ? '' : 's'} usa esse período.`;
+                }
+            }
+            $('dica-dividendo').textContent = dica;
             atualizarDY();
         }
 
         function atualizarDY() {
             const cota = lerMoeda('valorCota'), div = lerMoeda('dividendoMensal');
+            const dy = cota > 0 ? div * 12 / cota : 0;
+            $('dy-anual').title = '';
+            if (dy > 0.3) {
+                $('dy-anual').textContent = `DY anual estimado: ${(dy * 100).toLocaleString('pt-BR', { maximumFractionDigits: 1 })}% ⚠ valor fora do comum: confira o dividendo, porque o histórico deste fundo pode ter pagamentos irregulares.`;
+                return;
+            }
             $('dy-anual').textContent = cota > 0 && div > 0
                 ? `DY anual estimado: ${(div * 12 / cota * 100).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}% (${(div / cota * 100).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}% ao mês)`
                 : '';
@@ -604,8 +647,8 @@
             const dados = pegarDadosDoFormulario();
             if (!validarDados(dados)) return;
             const resultado = simular(dados, detalhado);
-            const editado = dadosFundo && Math.abs(dados.dividendoMensal - (baseDividendo() === 'media' ? (dadosFundo.media12m || dadosFundo.dividendo) : dadosFundo.dividendo)) >= 0.00005;
-            resultado.base = !dadosFundo || editado ? 'valor digitado' : (baseDividendo() === 'media' ? 'média dos últimos 12 meses' : 'último dividendo');
+            const editado = dadosFundo && Math.abs(dados.dividendoMensal - valorDaBase(dadosFundo, baseDividendo())) >= 0.00005;
+            resultado.base = !dadosFundo || editado ? 'valor digitado' : NOME_BASE[baseDividendo()];
             resultado.dividendoPorCota = dados.dividendoMensal;
             resultado.dyAnual = (dados.dividendoMensal * 12 / dados.valorCota * 100).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + '%';
             detalhado ? exibirTabelaDetalhada(resultado) : exibirResultadoResumido(resultado);
