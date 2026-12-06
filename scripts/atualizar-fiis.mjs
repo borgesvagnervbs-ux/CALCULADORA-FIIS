@@ -30,27 +30,40 @@ async function yahoo(ticker) {
   yahooSessao ??= await abrirSessaoYahoo();
   const { cookie, crumb } = yahooSessao;
   for (const host of ["query2", "query1"]) {
-    const url = `https://${host}.finance.yahoo.com/v8/finance/chart/${ticker}.SA?range=1y&interval=1mo&events=div${crumb ? "&crumb=" + encodeURIComponent(crumb) : ""}`;
+    const url = `https://${host}.finance.yahoo.com/v8/finance/chart/${ticker}.SA?range=5y&interval=1mo&events=div${crumb ? "&crumb=" + encodeURIComponent(crumb) : ""}`;
     const res = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json", ...(cookie && { Cookie: cookie }) } });
     if (!res.ok) { if (res.status !== 404) console.warn(`${ticker} Yahoo ${host}: HTTP ${res.status}`); continue; }
     const r = (await res.json())?.chart?.result?.[0];
     if (!r?.meta?.regularMarketPrice) continue;
     const divs = Object.values(r.events?.dividends || {})
       .map((d) => ({ data: new Date(d.date * 1000).toISOString().slice(0, 10), valor: Number(d.amount) }));
-    return montar(r.meta.longName || r.meta.shortName || ticker, r.meta.regularMarketPrice, divs, "Yahoo Finance");
+    return montar(r.meta.longName || r.meta.shortName || ticker, r.meta.regularMarketPrice, divs, "Yahoo Finance", r.meta.firstTradeDate);
   }
   return null;
 }
 
-function montar(nome, cota, divs, fonte) {
+// Média por pagamento dos dividendos pagos nos últimos N anos.
+// Se o fundo tem menos histórico, usa o que existe (historicoMeses avisa na tela).
+function media(lista, anos) {
+  const corte = new Date();
+  corte.setFullYear(corte.getFullYear() - anos);
+  const janela = lista.filter((d) => d.data >= corte.toISOString().slice(0, 10));
+  return janela.length ? +(janela.reduce((s, d) => s + d.valor, 0) / janela.length).toFixed(4) : 0;
+}
+
+function montar(nome, cota, divs, fonte, primeiroPregao) {
   const lista = divs.filter((d) => d.valor > 0).sort((a, b) => a.data.localeCompare(b.data));
   const ultimo = lista.at(-1);
+  const inicio = primeiroPregao ? new Date(primeiroPregao * 1000) : lista[0] ? new Date(lista[0].data) : null;
   return {
     nome,
     cota: +Number(cota).toFixed(2),
     dividendo: ultimo ? +ultimo.valor.toFixed(4) : 0,
     dataDividendo: ultimo ? ultimo.data : null,
-    media12m: lista.length ? +(lista.reduce((s, d) => s + d.valor, 0) / lista.length).toFixed(4) : 0,
+    media12m: media(lista, 1),
+    media3a: media(lista, 3),
+    media5a: media(lista, 5),
+    historicoMeses: inicio ? Math.max(0, Math.round((Date.now() - inicio) / (30.44 * 86400000))) : null,
     fonte,
   };
 }
