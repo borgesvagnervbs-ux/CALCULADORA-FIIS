@@ -1,12 +1,15 @@
 {
- "atualizadoEm": "2026-12-05T23:51:48.257Z",
+ "atualizadoEm": "2026-12-06T00:48:48.670Z",
  "fiis": {
   "AAZQ11": {
    "nome": "Az Quest Sole Fundo De Investimento Nas Cadeias Produtivas Do Agronegocio - Fiagro - Imobiliario",
    "cota": 5.29,
    "dividendo": 0.05,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.1875,
+   "media12m": 0.0635,
+   "media3a": 0.0927,
+   "media5a": 0.0997,
+   "historicoMeses": 47,
    "fonte": "Yahoo Finance"
   },
   "ABCP11": {
@@ -15,6 +18,9 @@
    "dividendo": 0.55,
    "dataDividendo": "2026-12-01",
    "media12m": 0.5833,
+   "media3a": 0.5958,
+   "media5a": 0.538,
+   "historicoMeses": 195,
    "fonte": "Yahoo Finance"
   },
   "ADSH11": {
@@ -22,7 +28,10 @@
    "cota": 10.9,
    "dividendo": 0.03,
    "dataDividendo": "2026-11-17",
-   "media12m": 0.0367,
+   "media12m": 0.0275,
+   "media3a": 0.0275,
+   "media5a": 0.0275,
+   "historicoMeses": 8,
    "fonte": "Yahoo Finance"
   },
   "AERO11": {
@@ -31,6 +40,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 10,
    "fonte": "Yahoo Finance"
   },
   "AFHF11": {
@@ -38,7 +50,10 @@
    "cota": 9.99,
    "dividendo": 0.12,
    "dataDividendo": "2026-11-17",
-   "media12m": 0.1323,
+   "media12m": 0.1321,
+   "media3a": 0.1232,
+   "media5a": 0.1232,
+   "historicoMeses": 17,
    "fonte": "Yahoo Finance"
   },
   "AFHI11": {
@@ -46,7 +61,10 @@
    "cota": 93.54,
    "dividendo": 0.97,
    "dataDividendo": "2026-11-17",
-   "media12m": 0.9988,
+   "media12m": 0.9997,
+   "media3a": 0.9812,
+   "media5a": 0.9812,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "AGRX11": {
@@ -55,6 +73,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": null,
    "fonte": "Yahoo Finance"
   },
   "AIEC11": {
@@ -62,7 +83,10 @@
    "cota": 71.95,
    "dividendo": 0.38,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.3582,
+   "media12m": 0.3283,
+   "media3a": 0.4675,
+   "media5a": 0.5468,
+   "historicoMeses": 57,
    "fonte": "Yahoo Finance"
   },
   "AJFI11": {
@@ -70,7 +94,10 @@
    "cota": 8.27,
    "dividendo": 0.062,
    "dataDividendo": "2026-11-17",
-   "media12m": 0.0553,
+   "media12m": 0.0546,
+   "media3a": 0.0619,
+   "media5a": 0.0603,
+   "historicoMeses": 37,
    "fonte": "Yahoo Finance"
   },
   "ALMI11": {
@@ -79,6 +106,9 @@
    "dividendo": 8.3312,
    "dataDividendo": "2026-12-01",
    "media12m": 4.1024,
+   "media3a": 3.2118,
+   "media5a": 1.9271,
+   "historicoMeses": 247,
    "fonte": "Yahoo Finance"
   },
   "ALZC11": {
@@ -86,15 +116,21 @@
    "cota": 6.44,
    "dividendo": 0.09,
    "dataDividendo": "2026-11-18",
-   "media12m": 0.0988,
+   "media12m": 0.0989,
+   "media3a": 0.1027,
+   "media5a": 0.1026,
+   "historicoMeses": 40,
    "fonte": "Yahoo Finance"
   },
   "ALZM11": {
    "nome": "Alianza Multiestrategia Fundo De Investimento Imobiliario",
    "cota": 6.4,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.08,
+   "dataDividendo": "2025-01-16",
    "media12m": 0,
+   "media3a": 0.0022,
+   "media5a": 0.0022,
+   "historicoMeses": 36,
    "fonte": "Yahoo Finance"
   },
   "ALZR11": {
@@ -103,14 +139,20 @@
    "dividendo": 0.085,
    "dataDividendo": "2026-11-18",
    "media12m": 0.0839,
+   "media3a": 0.0807,
+   "media5a": 0.0805,
+   "historicoMeses": 107,
    "fonte": "Yahoo Finance"
   },
   "ALZT11": {
    "nome": "Alianza Títulos Imobiliários Fundo De Investimento Imobiliário",
    "cota": 33,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.4,
+   "dataDividendo": "2024-12-02",
    "media12m": 0,
+   "media3a": 0.0111,
+   "media5a": 0.0067,
+   "historicoMeses": 83,
    "fonte": "Yahoo Finance"
   },
   "ANCR11": {
@@ -118,7 +160,10 @@
    "cota": 199.44,
    "dividendo": 0.5578,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.999,
+   "media12m": 0.1665,
+   "media3a": 0.2311,
+   "media5a": 0.1892,
+   "historicoMeses": 147,
    "fonte": "Yahoo Finance"
   },
   "APTO11": {
@@ -126,7 +171,10 @@
    "cota": 5.9,
    "dividendo": 0.135,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.085,
+   "media12m": 0.0779,
+   "media3a": 0.0861,
+   "media5a": 0.0932,
+   "historicoMeses": 57,
    "fonte": "Yahoo Finance"
   },
   "APXM11": {
@@ -134,7 +182,10 @@
    "cota": 48,
    "dividendo": 0.2852,
    "dataDividendo": "2026-11-23",
-   "media12m": 0.2905,
+   "media12m": 0.2324,
+   "media3a": 0.2324,
+   "media5a": 0.2324,
+   "historicoMeses": 5,
    "fonte": "Yahoo Finance"
   },
   "AQPA11": {
@@ -143,6 +194,9 @@
    "dividendo": 0.0085,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0068,
+   "media3a": 0.0068,
+   "media5a": 0.0068,
+   "historicoMeses": 4,
    "fonte": "Yahoo Finance"
   },
   "AROA11": {
@@ -151,6 +205,9 @@
    "dividendo": 0.0076,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0075,
+   "media3a": 0.0068,
+   "media5a": 0.0068,
+   "historicoMeses": 36,
    "fonte": "Yahoo Finance"
   },
   "ARRI11": {
@@ -159,6 +216,9 @@
    "dividendo": 0.05,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0683,
+   "media3a": 0.083,
+   "media5a": 0.0875,
+   "historicoMeses": 85,
    "fonte": "Yahoo Finance"
   },
   "ARTE11": {
@@ -167,6 +227,9 @@
    "dividendo": 0.12,
    "dataDividendo": "2026-11-11",
    "media12m": 0.1125,
+   "media3a": 0.1125,
+   "media5a": 0.1125,
+   "historicoMeses": 8,
    "fonte": "Yahoo Finance"
   },
   "ARXD11": {
@@ -175,6 +238,9 @@
    "dividendo": 0.09,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0917,
+   "media3a": 0.093,
+   "media5a": 0.0953,
+   "historicoMeses": 43,
    "fonte": "Yahoo Finance"
   },
   "ASRF11": {
@@ -183,6 +249,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 40,
    "fonte": "Yahoo Finance"
   },
   "ATSA11": {
@@ -191,6 +260,9 @@
    "dividendo": 0.2,
    "dataDividendo": "2026-12-01",
    "media12m": 0.31,
+   "media3a": 0.2072,
+   "media5a": 0.1302,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "AUMT11": {
@@ -199,6 +271,9 @@
    "dividendo": 1.1339,
    "dataDividendo": "2026-12-01",
    "media12m": 1.1339,
+   "media3a": 1.1339,
+   "media5a": 1.1339,
+   "historicoMeses": 1,
    "fonte": "Yahoo Finance"
   },
   "AURB11": {
@@ -206,7 +281,10 @@
    "cota": 87.68,
    "dividendo": 0.4,
    "dataDividendo": "2026-11-16",
-   "media12m": 0.4736,
+   "media12m": 0.5069,
+   "media3a": 0.2185,
+   "media5a": 0.2185,
+   "historicoMeses": 35,
    "fonte": "Yahoo Finance"
   },
   "AVUR11": {
@@ -215,6 +293,9 @@
    "dividendo": 3.4,
    "dataDividendo": "2026-12-01",
    "media12m": 2.4777,
+   "media3a": 2.4777,
+   "media5a": 2.4777,
+   "historicoMeses": 9,
    "fonte": "Yahoo Finance"
   },
   "AZPL11": {
@@ -223,6 +304,9 @@
    "dividendo": 0.075,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0762,
+   "media3a": 0.0772,
+   "media5a": 0.0772,
+   "historicoMeses": 27,
    "fonte": "Yahoo Finance"
   },
   "BARI11": {
@@ -231,14 +315,20 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 13,
    "fonte": "Yahoo Finance"
   },
   "BBFI11": {
    "nome": "BB Fundo De Investimento Imobiliario Progressivo",
    "cota": 629,
-   "dividendo": 55.8944,
-   "dataDividendo": "2026-02-10",
-   "media12m": 55.8944,
+   "dividendo": 0.1437,
+   "dataDividendo": "2024-03-01",
+   "media12m": 0,
+   "media3a": 0.4354,
+   "media5a": 5.0769,
+   "historicoMeses": 195,
    "fonte": "Yahoo Finance"
   },
   "BBFO11": {
@@ -247,6 +337,9 @@
    "dividendo": 0.67,
    "dataDividendo": "2026-12-01",
    "media12m": 0.8783,
+   "media3a": 0.7726,
+   "media5a": 0.7726,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "BBGO11": {
@@ -255,6 +348,9 @@
    "dividendo": 0.8,
    "dataDividendo": "2026-12-01",
    "media12m": 0.8433,
+   "media3a": 0.8428,
+   "media5a": 0.8441,
+   "historicoMeses": 58,
    "fonte": "Yahoo Finance"
   },
   "BBIG11": {
@@ -263,6 +359,9 @@
    "dividendo": 0.04,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0533,
+   "media3a": 0.071,
+   "media5a": 0.071,
+   "historicoMeses": 31,
    "fonte": "Yahoo Finance"
   },
   "BBRC11": {
@@ -271,6 +370,9 @@
    "dividendo": 1.05,
    "dataDividendo": "2026-12-01",
    "media12m": 1.2292,
+   "media3a": 1.13,
+   "media5a": 1.0413,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "BCIA11": {
@@ -279,6 +381,9 @@
    "dividendo": 0.86,
    "dataDividendo": "2026-12-01",
    "media12m": 0.8692,
+   "media3a": 0.8611,
+   "media5a": 0.7882,
+   "historicoMeses": 110,
    "fonte": "Yahoo Finance"
   },
   "BCRI11": {
@@ -287,6 +392,9 @@
    "dividendo": 0.63,
    "dataDividendo": "2026-12-01",
    "media12m": 0.7458,
+   "media3a": 0.7867,
+   "media5a": 0.7983,
+   "historicoMeses": 110,
    "fonte": "Yahoo Finance"
   },
   "BFCC11": {
@@ -295,6 +403,9 @@
    "dividendo": 0.7348,
    "dataDividendo": "2026-12-01",
    "media12m": 0.7217,
+   "media3a": 0.7217,
+   "media5a": 0.7217,
+   "historicoMeses": 11,
    "fonte": "Yahoo Finance"
   },
   "BGRB11": {
@@ -302,7 +413,10 @@
    "cota": 120,
    "dividendo": 0.35,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.5495,
+   "media12m": 0.5037,
+   "media3a": 0.4555,
+   "media5a": 0.4555,
+   "historicoMeses": 23,
    "fonte": "Yahoo Finance"
   },
   "BICE11": {
@@ -310,7 +424,10 @@
    "cota": 365,
    "dividendo": 0.4,
    "dataDividendo": "2026-12-01",
-   "media12m": 30.3917,
+   "media12m": 3.8292,
+   "media3a": 5.1709,
+   "media5a": 5.1709,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "BIME11": {
@@ -318,7 +435,10 @@
    "cota": 4.37,
    "dividendo": 0.06,
    "dataDividendo": "2026-11-09",
-   "media12m": 0.0645,
+   "media12m": 0.0592,
+   "media3a": 0.0748,
+   "media5a": 0.0798,
+   "historicoMeses": 58,
    "fonte": "Yahoo Finance"
   },
   "BIPD11": {
@@ -326,7 +446,10 @@
    "cota": 989.33,
    "dividendo": 2.85,
    "dataDividendo": "2026-08-07",
-   "media12m": 8.14,
+   "media12m": 2.035,
+   "media3a": 4.3283,
+   "media5a": 3.9954,
+   "historicoMeses": 39,
    "fonte": "Yahoo Finance"
   },
   "BIPE11": {
@@ -334,7 +457,10 @@
    "cota": 1000,
    "dividendo": 29.78,
    "dataDividendo": "2026-09-09",
-   "media12m": 29.78,
+   "media12m": 2.4817,
+   "media3a": 1.1912,
+   "media5a": 1.1912,
+   "historicoMeses": 25,
    "fonte": "Yahoo Finance"
   },
   "BLCA11": {
@@ -342,7 +468,10 @@
    "cota": 85.47,
    "dividendo": 0.55,
    "dataDividendo": "2026-11-11",
-   "media12m": 0.93,
+   "media12m": 0.8167,
+   "media3a": 0.7319,
+   "media5a": 0.6347,
+   "historicoMeses": 58,
    "fonte": "Yahoo Finance"
   },
   "BLMG11": {
@@ -350,7 +479,10 @@
    "cota": 26.61,
    "dividendo": 0.39,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.3951,
+   "media12m": 0.3955,
+   "media3a": 0.4075,
+   "media5a": 0.4075,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "BLMO11": {
@@ -359,22 +491,31 @@
    "dividendo": 0.35,
    "dataDividendo": "2026-12-01",
    "media12m": 0.455,
+   "media3a": 0.4876,
+   "media5a": 0.4876,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "BLOG11": {
    "nome": "Bluecap Log Fundo De Investimento Imobiliario",
    "cota": 7.8,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.02,
+   "dataDividendo": "2025-08-14",
    "media12m": 0,
+   "media3a": 0.0186,
+   "media5a": 0.0186,
+   "historicoMeses": 26,
    "fonte": "Yahoo Finance"
   },
   "BLUR11": {
    "nome": "Fundo De Investimento Imobiliario - Blue Recebiveis Imobiliarios",
    "cota": 76.03,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.53,
+   "dataDividendo": "2025-05-13",
    "media12m": 0,
+   "media3a": 0.0147,
+   "media5a": 0.0095,
+   "historicoMeses": 56,
    "fonte": "Yahoo Finance"
   },
   "BMLC11": {
@@ -382,7 +523,10 @@
    "cota": 100.02,
    "dividendo": 0.8,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.75,
+   "media12m": 0.7475,
+   "media3a": 0.7261,
+   "media5a": 0.7317,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "BNFS11": {
@@ -390,7 +534,10 @@
    "cota": 30.5,
    "dividendo": 0.4,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.5,
+   "media12m": 0.4583,
+   "media3a": 0.9014,
+   "media5a": 1.0469,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "BPML11": {
@@ -398,7 +545,10 @@
    "cota": 85.5,
    "dividendo": 0.92,
    "dataDividendo": "2026-11-18",
-   "media12m": 0.92,
+   "media12m": 0.8433,
+   "media3a": 1.0133,
+   "media5a": 0.6537,
+   "historicoMeses": 85,
    "fonte": "Yahoo Finance"
   },
   "BRCO11": {
@@ -407,6 +557,9 @@
    "dividendo": 0.91,
    "dataDividendo": "2026-12-01",
    "media12m": 0.9233,
+   "media3a": 0.8961,
+   "media5a": 0.8036,
+   "historicoMeses": 84,
    "fonte": "Yahoo Finance"
   },
   "BRCR11": {
@@ -415,6 +568,9 @@
    "dividendo": 0.41,
    "dataDividendo": "2026-11-10",
    "media12m": 0.41,
+   "media3a": 0.4289,
+   "media5a": 0.4088,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "BRIP11": {
@@ -422,7 +578,10 @@
    "cota": 600,
    "dividendo": 25.53,
    "dataDividendo": "2026-08-10",
-   "media12m": 37.1325,
+   "media12m": 7.9292,
+   "media3a": 14.9339,
+   "media5a": 10.3866,
+   "historicoMeses": 56,
    "fonte": "Yahoo Finance"
   },
   "BROF11": {
@@ -430,7 +589,10 @@
    "cota": 56.34,
    "dividendo": 0.57,
    "dataDividendo": "2026-11-19",
-   "media12m": 0.5645,
+   "media12m": 0.5617,
+   "media3a": 0.5349,
+   "media5a": 0.5299,
+   "historicoMeses": 44,
    "fonte": "Yahoo Finance"
   },
   "BTAL11": {
@@ -438,7 +600,10 @@
    "cota": 77.88,
    "dividendo": 1,
    "dataDividendo": "2026-11-23",
-   "media12m": 0.9955,
+   "media12m": 0.9917,
+   "media3a": 0.8935,
+   "media5a": 0.8935,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "BTCI11": {
@@ -446,7 +611,10 @@
    "cota": 8.02,
    "dividendo": 0.085,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.0968,
+   "media12m": 0.0967,
+   "media3a": 0.0951,
+   "media5a": 0.0941,
+   "historicoMeses": 95,
    "fonte": "Yahoo Finance"
   },
   "BTHF11": {
@@ -454,7 +622,10 @@
    "cota": 8.02,
    "dividendo": 0.101,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.1015,
+   "media12m": 0.1007,
+   "media3a": 0.097,
+   "media5a": 0.097,
+   "historicoMeses": 23,
    "fonte": "Yahoo Finance"
   },
   "BTHI11": {
@@ -462,7 +633,10 @@
    "cota": 43.49,
    "dividendo": 0.45,
    "dataDividendo": "2026-11-06",
-   "media12m": 0.4114,
+   "media12m": 0.3771,
+   "media3a": 0.3676,
+   "media5a": 0.3606,
+   "historicoMeses": 39,
    "fonte": "Yahoo Finance"
   },
   "BTLG11": {
@@ -470,7 +644,10 @@
    "cota": 96.95,
    "dividendo": 0.81,
    "dataDividendo": "2026-11-16",
-   "media12m": 0.8057,
+   "media12m": 0.8042,
+   "media3a": 0.787,
+   "media5a": 0.718,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "BTML11": {
@@ -478,7 +655,10 @@
    "cota": 111.28,
    "dividendo": 1.13,
    "dataDividendo": "2026-12-01",
-   "media12m": 1.1673,
+   "media12m": 1.07,
+   "media3a": 0.9497,
+   "media5a": 0.8008,
+   "historicoMeses": 49,
    "fonte": "Yahoo Finance"
   },
   "BTRA11": {
@@ -486,7 +666,10 @@
    "cota": 60.61,
    "dividendo": 1,
    "dataDividendo": "2026-11-24",
-   "media12m": 0.9273,
+   "media12m": 0.8833,
+   "media3a": 0.5126,
+   "media5a": 0.5126,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "BTRU11": {
@@ -494,7 +677,10 @@
    "cota": 85.5,
    "dividendo": 0.85,
    "dataDividendo": "2026-11-23",
-   "media12m": 0.8625,
+   "media12m": 0.575,
+   "media3a": 0.7529,
+   "media5a": 0.7529,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "BTSG11": {
@@ -503,6 +689,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 9,
    "fonte": "Yahoo Finance"
   },
   "BTSI11": {
@@ -510,7 +699,10 @@
    "cota": 109.15,
    "dividendo": 0.83,
    "dataDividendo": "2026-11-24",
-   "media12m": 0.8264,
+   "media12m": 0.825,
+   "media3a": 0.7414,
+   "media5a": 0.7393,
+   "historicoMeses": 40,
    "fonte": "Yahoo Finance"
   },
   "BTWR11": {
@@ -519,6 +711,9 @@
    "dividendo": 0.6,
    "dataDividendo": "2026-12-01",
    "media12m": 0.693,
+   "media3a": 0.6631,
+   "media5a": 0.6631,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "BTYU11": {
@@ -526,7 +721,10 @@
    "cota": 535,
    "dividendo": 5,
    "dataDividendo": "2026-10-15",
-   "media12m": 7.8345,
+   "media12m": 7.4746,
+   "media3a": 9.9226,
+   "media5a": 9.9226,
+   "historicoMeses": 29,
    "fonte": "Yahoo Finance"
   },
   "BVAR11": {
@@ -534,7 +732,10 @@
    "cota": 1144.33,
    "dividendo": 5,
    "dataDividendo": "2026-11-16",
-   "media12m": 16.5223,
+   "media12m": 11.7258,
+   "media3a": 9.1766,
+   "media5a": 9.1766,
+   "historicoMeses": 35,
    "fonte": "Yahoo Finance"
   },
   "CACR11": {
@@ -542,7 +743,10 @@
    "cota": 9.03,
    "dividendo": 0.04,
    "dataDividendo": "2026-09-01",
-   "media12m": 0.9129,
+   "media12m": 0.0225,
+   "media3a": 0.0079,
+   "media5a": 0.0079,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "CARE11": {
@@ -551,6 +755,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "CBOP11": {
@@ -559,6 +766,9 @@
    "dividendo": 0.2,
    "dataDividendo": "2026-12-01",
    "media12m": 0.205,
+   "media3a": 0.1339,
+   "media5a": 0.2035,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "CCME11": {
@@ -566,15 +776,21 @@
    "cota": 8.76,
    "dividendo": 0.086,
    "dataDividendo": "2026-11-11",
-   "media12m": 0.0865,
+   "media12m": 0.0863,
+   "media3a": 0.0846,
+   "media5a": 0.0831,
+   "historicoMeses": 46,
    "fonte": "Yahoo Finance"
   },
   "CCVA11": {
    "nome": "Canuma Capital Renda Varejo Fundo De Investimento Imobiliario Responsabilidade Limitada",
    "cota": 100.07,
-   "dividendo": 16.7003,
-   "dataDividendo": "2026-11-09",
-   "media12m": 2.6175,
+   "dividendo": 0.67,
+   "dataDividendo": "2026-07-14",
+   "media12m": 0.395,
+   "media3a": 0.4757,
+   "media5a": 0.4757,
+   "historicoMeses": 26,
    "fonte": "Yahoo Finance"
   },
   "CEOC11": {
@@ -582,15 +798,21 @@
    "cota": 40.99,
    "dividendo": 0.53,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.471,
+   "media12m": 0.4726,
+   "media3a": 0.4596,
+   "media5a": 0.4463,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "CFII11": {
    "nome": "CF3 Fundo De Investimento Imobiliario",
    "cota": 365,
-   "dividendo": 85,
-   "dataDividendo": "2026-10-08",
-   "media12m": 77.725,
+   "dividendo": 27.5,
+   "dataDividendo": "2026-07-08",
+   "media12m": 2.8125,
+   "media3a": 2.1057,
+   "media5a": 2.1057,
+   "historicoMeses": 35,
    "fonte": "Yahoo Finance"
   },
   "CJCT11": {
@@ -599,6 +821,9 @@
    "dividendo": 0.24,
    "dataDividendo": "2026-12-01",
    "media12m": 0.2732,
+   "media3a": 0.1972,
+   "media5a": 0.1972,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "CLIN11": {
@@ -606,7 +831,10 @@
    "cota": 83.18,
    "dividendo": 0.9,
    "dataDividendo": "2026-11-11",
-   "media12m": 1,
+   "media12m": 0.9967,
+   "media3a": 1.0094,
+   "media5a": 0.9822,
+   "historicoMeses": 37,
    "fonte": "Yahoo Finance"
   },
   "CNES11": {
@@ -614,15 +842,21 @@
    "cota": 1.47,
    "dividendo": 0.0074,
    "dataDividendo": "2026-06-23",
-   "media12m": 0.0099,
+   "media12m": 0.005,
+   "media3a": 0.0067,
+   "media5a": 0.0069,
+   "historicoMeses": 184,
    "fonte": "Yahoo Finance"
   },
   "CPFF11": {
    "nome": "Capitania Reit FOF - Fundo De Investimento Imobiliario",
    "cota": 69.9,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 4.9881,
+   "dataDividendo": "2025-06-18",
    "media12m": 0,
+   "media3a": 0.1386,
+   "media5a": 0.0831,
+   "historicoMeses": 83,
    "fonte": "Yahoo Finance"
   },
   "CPLG11": {
@@ -630,7 +864,10 @@
    "cota": 10.97,
    "dividendo": 0.13,
    "dataDividendo": "2026-11-17",
-   "media12m": 0.1324,
+   "media12m": 0.1374,
+   "media3a": 0.0947,
+   "media5a": 0.0947,
+   "historicoMeses": 30,
    "fonte": "Yahoo Finance"
   },
   "CPOF11": {
@@ -638,7 +875,10 @@
    "cota": 120,
    "dividendo": 2,
    "dataDividendo": "2026-11-18",
-   "media12m": 1.2166,
+   "media12m": 0.6332,
+   "media3a": 0.6588,
+   "media5a": 0.5785,
+   "historicoMeses": 41,
    "fonte": "Yahoo Finance"
   },
   "CPSH11": {
@@ -646,7 +886,10 @@
    "cota": 9.53,
    "dividendo": 0.11,
    "dataDividendo": "2026-11-17",
-   "media12m": 0.11,
+   "media12m": 0.1133,
+   "media3a": 0.1024,
+   "media5a": 0.0995,
+   "historicoMeses": 41,
    "fonte": "Yahoo Finance"
   },
   "CPTR11": {
@@ -655,6 +898,9 @@
    "dividendo": 0.1,
    "dataDividendo": "2026-11-13",
    "media12m": 0.11,
+   "media3a": 0.093,
+   "media5a": 0.0665,
+   "historicoMeses": 53,
    "fonte": "Yahoo Finance"
   },
   "CPTS11": {
@@ -663,6 +909,9 @@
    "dividendo": 0.09,
    "dataDividendo": "2026-11-17",
    "media12m": 0.09,
+   "media3a": 0.0822,
+   "media5a": 0.076,
+   "historicoMeses": 110,
    "fonte": "Yahoo Finance"
   },
   "CPUR11": {
@@ -670,7 +919,10 @@
    "cota": 10.33,
    "dividendo": 0.065,
    "dataDividendo": "2026-11-17",
-   "media12m": 0.0918,
+   "media12m": 0.0924,
+   "media3a": 0.0823,
+   "media5a": 0.0823,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "CRAA11": {
@@ -678,7 +930,10 @@
    "cota": 85.98,
    "dividendo": 0.95,
    "dataDividendo": "2026-11-10",
-   "media12m": 1.1455,
+   "media12m": 1.15,
+   "media3a": 1.1442,
+   "media5a": 1.1603,
+   "historicoMeses": 44,
    "fonte": "Yahoo Finance"
   },
   "CRFF11": {
@@ -687,6 +942,9 @@
    "dividendo": 0.65,
    "dataDividendo": "2026-12-02",
    "media12m": 0.6467,
+   "media3a": 0.6247,
+   "media5a": 0.5788,
+   "historicoMeses": 87,
    "fonte": "Yahoo Finance"
   },
   "CTXT11": {
@@ -695,6 +953,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "CXAG11": {
@@ -703,6 +964,9 @@
    "dividendo": 0.75,
    "dataDividendo": "2026-12-01",
    "media12m": 0.7842,
+   "media3a": 0.7414,
+   "media5a": 0.7344,
+   "historicoMeses": 57,
    "fonte": "Yahoo Finance"
   },
   "CXCE11": {
@@ -711,6 +975,9 @@
    "dividendo": 0.4994,
    "dataDividendo": "2026-12-01",
    "media12m": 0.4786,
+   "media3a": 0.4495,
+   "media5a": 0.3961,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "CXCI11": {
@@ -718,7 +985,10 @@
    "cota": 62.27,
    "dividendo": 0.75,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.7636,
+   "media12m": 0.7667,
+   "media3a": 0.7428,
+   "media5a": 0.7568,
+   "historicoMeses": 56,
    "fonte": "Yahoo Finance"
   },
   "CXCO11": {
@@ -727,6 +997,9 @@
    "dividendo": 0.75,
    "dataDividendo": "2026-12-01",
    "media12m": 0.7633,
+   "media3a": 0.7141,
+   "media5a": 0.7141,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "CXRI11": {
@@ -735,6 +1008,9 @@
    "dividendo": 0.65,
    "dataDividendo": "2026-12-02",
    "media12m": 0.635,
+   "media3a": 0.6042,
+   "media5a": 0.56,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "CXTL11": {
@@ -742,15 +1018,21 @@
    "cota": 345,
    "dividendo": 2.3116,
    "dataDividendo": "2026-09-01",
-   "media12m": 0.9099,
+   "media12m": 0.6825,
+   "media3a": 1.3011,
+   "media5a": 2.4816,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "CYLD11": {
    "nome": "Cyrela Desenvolvimento Logistico Fundo De Investimento Imobiliario",
    "cota": 120,
-   "dividendo": 9.8986,
-   "dataDividendo": "2026-11-18",
-   "media12m": 13.1987,
+   "dividendo": 0.7654,
+   "dataDividendo": "2026-10-19",
+   "media12m": 0.6723,
+   "media3a": 0.2521,
+   "media5a": 0.2521,
+   "historicoMeses": 32,
    "fonte": "Yahoo Finance"
   },
   "DAMA11": {
@@ -758,7 +1040,10 @@
    "cota": 4.32,
    "dividendo": 0.0563,
    "dataDividendo": "2026-07-08",
-   "media12m": 0.0687,
+   "media12m": 0.0465,
+   "media3a": 0.0623,
+   "media5a": 0.0623,
+   "historicoMeses": 28,
    "fonte": "Yahoo Finance"
   },
   "DAMT11": {
@@ -766,7 +1051,10 @@
    "cota": 11.74,
    "dividendo": 0.7109,
    "dataDividendo": "2026-08-03",
-   "media12m": 0.6467,
+   "media12m": 0.1078,
+   "media3a": 0.0498,
+   "media5a": 0.0498,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "DAYM11": {
@@ -774,7 +1062,10 @@
    "cota": 3.98,
    "dividendo": 0.037,
    "dataDividendo": "2026-11-17",
-   "media12m": 0.0368,
+   "media12m": 0.0367,
+   "media3a": 0.016,
+   "media5a": 0.0173,
+   "historicoMeses": 51,
    "fonte": "Yahoo Finance"
   },
   "DCRA11": {
@@ -782,7 +1073,10 @@
    "cota": 5.98,
    "dividendo": 0.09,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.0945,
+   "media12m": 0.0942,
+   "media3a": 0.0972,
+   "media5a": 0.1031,
+   "historicoMeses": 58,
    "fonte": "Yahoo Finance"
   },
   "DEVA11": {
@@ -790,7 +1084,10 @@
    "cota": 14.12,
    "dividendo": 0.26,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.3055,
+   "media12m": 0.3167,
+   "media3a": 0.3906,
+   "media5a": 0.3906,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "DOVL11": {
@@ -798,7 +1095,10 @@
    "cota": 583.04,
    "dividendo": 6.6144,
    "dataDividendo": "2026-11-13",
-   "media12m": 6.7902,
+   "media12m": 6.7079,
+   "media3a": 6.7131,
+   "media5a": 6.0538,
+   "historicoMeses": 145,
    "fonte": "Yahoo Finance"
   },
   "DPRO11": {
@@ -807,14 +1107,20 @@
    "dividendo": 0.06,
    "dataDividendo": "2026-11-10",
    "media12m": 0.06,
+   "media3a": 0.0552,
+   "media5a": 0.0586,
+   "historicoMeses": 47,
    "fonte": "Yahoo Finance"
   },
   "DRIT11": {
    "nome": "Multigestao Renda Comercial Fundo De Investimento Imobiliario - FII",
    "cota": 8.68,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.052,
+   "dataDividendo": "2025-05-09",
    "media12m": 0,
+   "media3a": 0.0459,
+   "media5a": 0.0464,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "DVFF11": {
@@ -822,7 +1128,10 @@
    "cota": 5,
    "dividendo": 0.065,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.0905,
+   "media12m": 0.0883,
+   "media3a": 0.0711,
+   "media5a": 0.0701,
+   "historicoMeses": 57,
    "fonte": "Yahoo Finance"
   },
   "DVLP11": {
@@ -830,7 +1139,10 @@
    "cota": 140.86,
    "dividendo": 4.02,
    "dataDividendo": "2026-08-12",
-   "media12m": 4.02,
+   "media12m": 0.335,
+   "media3a": 0.1489,
+   "media5a": 0.1489,
+   "historicoMeses": 27,
    "fonte": "Yahoo Finance"
   },
   "DVLT11": {
@@ -838,7 +1150,10 @@
    "cota": 104.28,
    "dividendo": 0.52,
    "dataDividendo": "2026-08-12",
-   "media12m": 0.52,
+   "media12m": 0.0433,
+   "media3a": 0.0236,
+   "media5a": 0.0236,
+   "historicoMeses": 22,
    "fonte": "Yahoo Finance"
   },
   "EBTA11": {
@@ -847,6 +1162,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": null,
    "fonte": "Yahoo Finance"
   },
   "EDFO11": {
@@ -855,6 +1173,9 @@
    "dividendo": 0.8038,
    "dataDividendo": "2026-12-01",
    "media12m": 0.8228,
+   "media3a": 1.1558,
+   "media5a": 1.2356,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "EDGA11": {
@@ -862,7 +1183,10 @@
    "cota": 12.8,
    "dividendo": 0.06,
    "dataDividendo": "2026-11-24",
-   "media12m": 0.0722,
+   "media12m": 0.0662,
+   "media3a": 0.0646,
+   "media5a": 0.0792,
+   "historicoMeses": 171,
    "fonte": "Yahoo Finance"
   },
   "EDGE11": {
@@ -870,7 +1194,10 @@
    "cota": 700.06,
    "dividendo": 36.6,
    "dataDividendo": "2026-10-01",
-   "media12m": 64.39,
+   "media12m": 3.05,
+   "media3a": 1.9263,
+   "media5a": 1.9263,
+   "historicoMeses": 19,
    "fonte": "Yahoo Finance"
   },
   "EGAF11": {
@@ -879,6 +1206,9 @@
    "dividendo": 1.13,
    "dataDividendo": "2026-12-03",
    "media12m": 1.3283,
+   "media3a": 1.3189,
+   "media5a": 1.3641,
+   "historicoMeses": 58,
    "fonte": "Yahoo Finance"
   },
   "EIRA11": {
@@ -886,7 +1216,10 @@
    "cota": 104.6,
    "dividendo": 1.12,
    "dataDividendo": "2026-11-10",
-   "media12m": 1.1884,
+   "media12m": 1.0894,
+   "media3a": 1.0628,
+   "media5a": 1.0628,
+   "historicoMeses": 19,
    "fonte": "Yahoo Finance"
   },
   "EMET11": {
@@ -894,7 +1227,10 @@
    "cota": 9.11,
    "dividendo": 0.1,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.1064,
+   "media12m": 0.1092,
+   "media3a": 0.0654,
+   "media5a": 0.0654,
+   "historicoMeses": 27,
    "fonte": "Yahoo Finance"
   },
   "EQIR11": {
@@ -903,6 +1239,9 @@
    "dividendo": 0.1,
    "dataDividendo": "2026-11-23",
    "media12m": 0.1001,
+   "media3a": 0.0952,
+   "media5a": 0.0952,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "ERCR11": {
@@ -910,7 +1249,10 @@
    "cota": 5008.34,
    "dividendo": 229.5914,
    "dataDividendo": "2026-11-18",
-   "media12m": 256.2209,
+   "media12m": 89.3801,
+   "media3a": 89.3801,
+   "media5a": 89.3801,
+   "historicoMeses": 6,
    "fonte": "Yahoo Finance"
   },
   "ERPA11": {
@@ -918,7 +1260,10 @@
    "cota": 132.55,
    "dividendo": 0.94,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.9355,
+   "media12m": 0.935,
+   "media3a": 0.8659,
+   "media5a": 0.8659,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "EURO11": {
@@ -926,7 +1271,10 @@
    "cota": 301.8,
    "dividendo": 2.25,
    "dataDividendo": "2026-12-01",
-   "media12m": 2.2027,
+   "media12m": 2.0192,
+   "media3a": 1.8992,
+   "media5a": 1.7818,
+   "historicoMeses": 195,
    "fonte": "Yahoo Finance"
   },
   "EXES11": {
@@ -935,6 +1283,9 @@
    "dividendo": 0.13,
    "dataDividendo": "2026-11-23",
    "media12m": 0.13,
+   "media3a": 0.1147,
+   "media5a": 0.1021,
+   "historicoMeses": 53,
    "fonte": "Yahoo Finance"
   },
   "FAED11": {
@@ -942,15 +1293,21 @@
    "cota": 152.99,
    "dividendo": 1.72,
    "dataDividendo": "2026-11-10",
-   "media12m": 1.7322,
+   "media12m": 1.7262,
+   "media3a": 1.6385,
+   "media5a": 1.4944,
+   "historicoMeses": 202,
    "fonte": "Yahoo Finance"
   },
   "FAMB11": {
    "nome": "Fundo de Investimento Imobiliario Edificio Almirante Barroso",
    "cota": 700,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 45.4267,
+   "dataDividendo": "2025-02-03",
    "media12m": 0,
+   "media3a": 1.2619,
+   "media5a": 0.7571,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "FATN11": {
@@ -958,7 +1315,10 @@
    "cota": 77.65,
    "dividendo": 0.8,
    "dataDividendo": "2026-11-09",
-   "media12m": 0.8,
+   "media12m": 0.7333,
+   "media3a": 0.8194,
+   "media5a": 0.8128,
+   "historicoMeses": 57,
    "fonte": "Yahoo Finance"
   },
   "FCFL11": {
@@ -966,7 +1326,10 @@
    "cota": 117.01,
    "dividendo": 0.945,
    "dataDividendo": "2026-11-18",
-   "media12m": 0.9266,
+   "media12m": 0.9261,
+   "media3a": 0.8876,
+   "media5a": 0.8037,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "FGAA11": {
@@ -974,7 +1337,10 @@
    "cota": 8.02,
    "dividendo": 0.11,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.1132,
+   "media12m": 0.1138,
+   "media3a": 0.1179,
+   "media5a": 0.1176,
+   "historicoMeses": 46,
    "fonte": "Yahoo Finance"
   },
   "FIGS11": {
@@ -983,6 +1349,9 @@
    "dividendo": 0.48,
    "dataDividendo": "2026-12-01",
    "media12m": 0.4817,
+   "media3a": 0.4583,
+   "media5a": 0.4212,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "FIIB11": {
@@ -991,6 +1360,9 @@
    "dividendo": 3.6,
    "dataDividendo": "2026-12-01",
    "media12m": 3.0392,
+   "media3a": 3.4492,
+   "media5a": 3.2328,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "FIIP11": {
@@ -999,6 +1371,9 @@
    "dividendo": 1.44,
    "dataDividendo": "2026-12-01",
    "media12m": 1.415,
+   "media3a": 1.4161,
+   "media5a": 1.2592,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "FISC11": {
@@ -1006,7 +1381,10 @@
    "cota": 68.5,
    "dividendo": 0.64,
    "dataDividendo": "2026-11-09",
-   "media12m": 0.6018,
+   "media12m": 0.5517,
+   "media3a": 0.4864,
+   "media5a": 0.3718,
+   "historicoMeses": 95,
    "fonte": "Yahoo Finance"
   },
   "FIXX11": {
@@ -1015,6 +1393,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 10,
    "fonte": "Yahoo Finance"
   },
   "FLCR11": {
@@ -1022,7 +1403,10 @@
    "cota": 89.41,
    "dividendo": 1.05,
    "dataDividendo": "2026-11-10",
-   "media12m": 1.0955,
+   "media12m": 1.0875,
+   "media3a": 1.0265,
+   "media5a": 1.0265,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "FLMA11": {
@@ -1030,7 +1414,10 @@
    "cota": 152.69,
    "dividendo": 1.11,
    "dataDividendo": "2026-11-09",
-   "media12m": 1.18,
+   "media12m": 1.0817,
+   "media3a": 1.0581,
+   "media5a": 0.9007,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "FLRP11": {
@@ -1039,14 +1426,20 @@
    "dividendo": 0.15,
    "dataDividendo": "2026-12-01",
    "media12m": 0.15,
+   "media3a": 0.1462,
+   "media5a": 0.1315,
+   "historicoMeses": 205,
    "fonte": "Yahoo Finance"
   },
   "FMOF11": {
    "nome": "Fundos de Investimento Imobiliário Memorial Office Of Cotas",
    "cota": 19,
-   "dividendo": 5,
-   "dataDividendo": "2026-11-03",
-   "media12m": 6.4125,
+   "dividendo": 0.1,
+   "dataDividendo": "2026-07-01",
+   "media12m": 0.0083,
+   "media3a": 0.1539,
+   "media5a": 0.1023,
+   "historicoMeses": 210,
    "fonte": "Yahoo Finance"
   },
   "FPAB11": {
@@ -1054,15 +1447,21 @@
    "cota": 218,
    "dividendo": 2.1,
    "dataDividendo": "2026-11-11",
-   "media12m": 2.073,
+   "media12m": 2.0336,
+   "media3a": 1.4015,
+   "media5a": 1.4086,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "FPNG11": {
    "nome": "Fundo Investimento Imobiliario Pedra Negra Renda Imobiliaria",
    "cota": 339.99,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 4.83,
+   "dataDividendo": "2025-06-16",
    "media12m": 0,
+   "media3a": 0.1841,
+   "media5a": 0.324,
+   "historicoMeses": 59,
    "fonte": "Yahoo Finance"
   },
   "FTCA11": {
@@ -1071,6 +1470,9 @@
    "dividendo": 0.067,
    "dataDividendo": "2026-11-19",
    "media12m": 0.0882,
+   "media3a": 0.0882,
+   "media5a": 0.0882,
+   "historicoMeses": 6,
    "fonte": "Yahoo Finance"
   },
   "FTCE11": {
@@ -1078,7 +1480,10 @@
    "cota": 2914.9,
    "dividendo": 47.4346,
    "dataDividendo": "2026-07-17",
-   "media12m": 40.0017,
+   "media12m": 6.667,
+   "media3a": 6.8398,
+   "media5a": 7.7898,
+   "historicoMeses": 134,
    "fonte": "Yahoo Finance"
   },
   "FVPQ11": {
@@ -1086,7 +1491,10 @@
    "cota": 40.42,
    "dividendo": 0.25,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.3864,
+   "media12m": 0.3542,
+   "media3a": 0.4697,
+   "media5a": 0.6003,
+   "historicoMeses": 142,
    "fonte": "Yahoo Finance"
   },
   "FYTO11": {
@@ -1094,7 +1502,10 @@
    "cota": 7.23,
    "dividendo": 0.1,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.0999,
+   "media12m": 0.1008,
+   "media3a": 0.1011,
+   "media5a": 0.0981,
+   "historicoMeses": 147,
    "fonte": "Yahoo Finance"
   },
   "FZDA11": {
@@ -1102,7 +1513,10 @@
    "cota": 106.5,
    "dividendo": 0.2696,
    "dataDividendo": "2026-12-01",
-   "media12m": 1.8738,
+   "media12m": 0.4685,
+   "media3a": 0.323,
+   "media5a": 0.228,
+   "historicoMeses": 51,
    "fonte": "Yahoo Finance"
   },
   "FZDB11": {
@@ -1111,6 +1525,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": null,
    "fonte": "Yahoo Finance"
   },
   "GAME11": {
@@ -1118,7 +1535,10 @@
    "cota": 8.2,
    "dividendo": 0.1,
    "dataDividendo": "2026-11-12",
-   "media12m": 0.0995,
+   "media12m": 0.0992,
+   "media3a": 0.0893,
+   "media5a": 0.0893,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "GARE11": {
@@ -1127,14 +1547,20 @@
    "dividendo": 0.083,
    "dataDividendo": "2026-12-01",
    "media12m": 0.083,
+   "media3a": 0.0822,
+   "media5a": 0.0822,
+   "historicoMeses": 33,
    "fonte": "Yahoo Finance"
   },
   "GCOI11": {
    "nome": "Galapagos Special Oportunities Fundo De Investimento Imobiliario",
    "cota": 50.74,
-   "dividendo": 15,
-   "dataDividendo": "2026-11-10",
-   "media12m": 11.2029,
+   "dividendo": 2.05,
+   "dataDividendo": "2026-07-08",
+   "media12m": 0.4218,
+   "media3a": 0.1406,
+   "media5a": 0.1365,
+   "historicoMeses": 43,
    "fonte": "Yahoo Finance"
   },
   "GCRA11": {
@@ -1143,6 +1569,9 @@
    "dividendo": 0.68,
    "dataDividendo": "2026-11-10",
    "media12m": 0.68,
+   "media3a": 0.7033,
+   "media5a": 0.7033,
+   "historicoMeses": 36,
    "fonte": "Yahoo Finance"
   },
   "GCRI11": {
@@ -1150,15 +1579,21 @@
    "cota": 60.89,
    "dividendo": 0.85,
    "dataDividendo": "2026-11-16",
-   "media12m": 0.8573,
+   "media12m": 0.8525,
+   "media3a": 0.8447,
+   "media5a": 0.9188,
+   "historicoMeses": 57,
    "fonte": "Yahoo Finance"
   },
   "GFDL11": {
    "nome": "Galapagos Feeder Desenvolvimento Logístico Fundo De Investimento Imobiliario Responsabilidade Ltd.",
    "cota": 123.46,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.16,
+   "dataDividendo": "2025-07-15",
    "media12m": 0,
+   "media3a": 0.0089,
+   "media5a": 0.0089,
+   "historicoMeses": 18,
    "fonte": "Yahoo Finance"
   },
   "GGRC11": {
@@ -1167,6 +1602,9 @@
    "dividendo": 0.1,
    "dataDividendo": "2026-12-02",
    "media12m": 0.1,
+   "media3a": 0.0947,
+   "media5a": 0.0887,
+   "historicoMeses": 110,
    "fonte": "Yahoo Finance"
   },
   "GLCR11": {
@@ -1174,7 +1612,10 @@
    "cota": 93.32,
    "dividendo": 0.65,
    "dataDividendo": "2026-11-17",
-   "media12m": 0.8682,
+   "media12m": 0.8708,
+   "media3a": 0.8642,
+   "media5a": 0.8642,
+   "historicoMeses": 19,
    "fonte": "Yahoo Finance"
   },
   "GLPF11": {
@@ -1182,7 +1623,10 @@
    "cota": 111.29,
    "dividendo": 0.675,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.823,
+   "media12m": 0.7538,
+   "media3a": 0.7685,
+   "media5a": 0.7685,
+   "historicoMeses": 22,
    "fonte": "Yahoo Finance"
   },
   "GRUL11": {
@@ -1191,6 +1635,9 @@
    "dividendo": 0.08,
    "dataDividendo": "2026-12-01",
    "media12m": 0.08,
+   "media3a": 0.0919,
+   "media5a": 0.0919,
+   "historicoMeses": 26,
    "fonte": "Yahoo Finance"
   },
   "GRWA11": {
@@ -1198,7 +1645,10 @@
    "cota": 7.55,
    "dividendo": 0.1,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.1,
+   "media12m": 0.0908,
+   "media3a": 0.0961,
+   "media5a": 0.0998,
+   "historicoMeses": 45,
    "fonte": "Yahoo Finance"
   },
   "GSFI11": {
@@ -1206,7 +1656,10 @@
    "cota": 11,
    "dividendo": 0.11,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.11,
+   "media12m": 0.0275,
+   "media3a": 0.0092,
+   "media5a": 0.0055,
+   "historicoMeses": 91,
    "fonte": "Yahoo Finance"
   },
   "GTWR11": {
@@ -1215,6 +1668,9 @@
    "dividendo": 0.9,
    "dataDividendo": "2026-12-01",
    "media12m": 0.9,
+   "media3a": 0.8519,
+   "media5a": 0.7678,
+   "historicoMeses": 89,
    "fonte": "Yahoo Finance"
   },
   "GZIT11": {
@@ -1222,7 +1678,10 @@
    "cota": 32.73,
    "dividendo": 0.36,
    "dataDividendo": "2026-11-24",
-   "media12m": 0.4309,
+   "media12m": 0.46,
+   "media3a": 0.6212,
+   "media5a": 0.6212,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "HAAA11": {
@@ -1230,7 +1689,10 @@
    "cota": 53,
    "dividendo": 0.08,
    "dataDividendo": "2026-07-01",
-   "media12m": 0.08,
+   "media12m": 0.0467,
+   "media3a": 0.1118,
+   "media5a": 0.1118,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "HABT11": {
@@ -1239,6 +1701,9 @@
    "dividendo": 0.95,
    "dataDividendo": "2026-12-01",
    "media12m": 0.9467,
+   "media3a": 1.0047,
+   "media5a": 1.004,
+   "historicoMeses": 88,
    "fonte": "Yahoo Finance"
   },
   "HBCR11": {
@@ -1246,7 +1711,10 @@
    "cota": 144,
    "dividendo": 2,
    "dataDividendo": "2026-11-17",
-   "media12m": 1.3618,
+   "media12m": 1.2993,
+   "media3a": 1.6314,
+   "media5a": 1.6314,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "HCHG11": {
@@ -1254,7 +1722,10 @@
    "cota": 61.98,
    "dividendo": 0.1001,
    "dataDividendo": "2026-08-10",
-   "media12m": 0.6757,
+   "media12m": 0.3942,
+   "media3a": 0.6562,
+   "media5a": 0.6562,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "HCRI11": {
@@ -1262,7 +1733,10 @@
    "cota": 275.49,
    "dividendo": 2.575,
    "dataDividendo": "2026-11-13",
-   "media12m": 2.5937,
+   "media12m": 2.6051,
+   "media3a": 3.1894,
+   "media5a": 2.608,
+   "historicoMeses": 247,
    "fonte": "Yahoo Finance"
   },
   "HCTR11": {
@@ -1270,15 +1744,21 @@
    "cota": 9.18,
    "dividendo": 0.18,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.2564,
+   "media12m": 0.2592,
+   "media3a": 0.3159,
+   "media5a": 0.2559,
+   "historicoMeses": 89,
    "fonte": "Yahoo Finance"
   },
   "HDEL11": {
    "nome": "Hedge Desenvolvimento Logistico Fundo De Investimento Imobiliario",
    "cota": 3.3,
-   "dividendo": 76.5,
-   "dataDividendo": "2026-04-08",
-   "media12m": 45.9,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 45,
    "fonte": "Yahoo Finance"
   },
   "HFOF11": {
@@ -1287,6 +1767,9 @@
    "dividendo": 0.06,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0597,
+   "media3a": 0.0591,
+   "media5a": 0.0572,
+   "historicoMeses": 105,
    "fonte": "Yahoo Finance"
   },
   "HGAG11": {
@@ -1294,7 +1777,10 @@
    "cota": 19.79,
    "dividendo": 0.12,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.1282,
+   "media12m": 0.1175,
+   "media3a": 0.1642,
+   "media5a": 0.2242,
+   "historicoMeses": 52,
    "fonte": "Yahoo Finance"
   },
   "HGBL11": {
@@ -1303,6 +1789,9 @@
    "dividendo": 0.072,
    "dataDividendo": "2026-12-01",
    "media12m": 0.073,
+   "media3a": 0.0921,
+   "media5a": 0.0921,
+   "historicoMeses": 32,
    "fonte": "Yahoo Finance"
   },
   "HGBS11": {
@@ -1311,6 +1800,9 @@
    "dividendo": 0.17,
    "dataDividendo": "2026-12-01",
    "media12m": 0.1675,
+   "media3a": 0.1647,
+   "media5a": 0.1485,
+   "historicoMeses": 177,
    "fonte": "Yahoo Finance"
   },
   "HGCR11": {
@@ -1319,6 +1811,9 @@
    "dividendo": 1,
    "dataDividendo": "2026-12-01",
    "media12m": 0.975,
+   "media3a": 0.9875,
+   "media5a": 0.9958,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "HGIC11": {
@@ -1326,7 +1821,10 @@
    "cota": 39.11,
    "dividendo": 0.6,
    "dataDividendo": "2026-11-09",
-   "media12m": 0.6414,
+   "media12m": 0.588,
+   "media3a": 0.7678,
+   "media5a": 0.7678,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "HGLG11": {
@@ -1335,6 +1833,9 @@
    "dividendo": 1.17,
    "dataDividendo": "2026-12-01",
    "media12m": 1.1292,
+   "media3a": 1.1097,
+   "media5a": 1.1085,
+   "historicoMeses": 189,
    "fonte": "Yahoo Finance"
   },
   "HGRE11": {
@@ -1343,6 +1844,9 @@
    "dividendo": 0.85,
    "dataDividendo": "2026-12-01",
    "media12m": 0.9583,
+   "media3a": 0.9397,
+   "media5a": 0.851,
+   "historicoMeses": 214,
    "fonte": "Yahoo Finance"
   },
   "HGRU11": {
@@ -1351,14 +1855,20 @@
    "dividendo": 0.95,
    "dataDividendo": "2026-12-01",
    "media12m": 0.9913,
+   "media3a": 0.9919,
+   "media5a": 0.9191,
+   "historicoMeses": 100,
    "fonte": "Yahoo Finance"
   },
   "HILG11": {
    "nome": "Hire Log I Fundo De Investimento Imobiliario",
    "cota": 186.81,
-   "dividendo": 95.4038,
-   "dataDividendo": "2026-11-19",
-   "media12m": 18.5288,
+   "dividendo": 0.59,
+   "dataDividendo": "2026-10-08",
+   "media12m": 2.499,
+   "media3a": 1.8304,
+   "media5a": 1.8304,
+   "historicoMeses": 29,
    "fonte": "Yahoo Finance"
   },
   "HIRE11": {
@@ -1366,7 +1876,10 @@
    "cota": 100.36,
    "dividendo": 0.7,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.8867,
+   "media12m": 1.064,
+   "media3a": 1.064,
+   "media5a": 1.064,
+   "historicoMeses": 5,
    "fonte": "Yahoo Finance"
   },
   "HJCT11": {
@@ -1375,6 +1888,9 @@
    "dividendo": 1.07,
    "dataDividendo": "2026-12-01",
    "media12m": 1.1833,
+   "media3a": 1.0923,
+   "media5a": 1.0923,
+   "historicoMeses": 13,
    "fonte": "Yahoo Finance"
   },
   "HLOG11": {
@@ -1383,14 +1899,20 @@
    "dividendo": 0.072,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0796,
+   "media3a": 0.0634,
+   "media5a": 0.0606,
+   "historicoMeses": 83,
    "fonte": "Yahoo Finance"
   },
   "HOFC11": {
    "nome": "Hedge Office Income Fundo De Investimento Imobiliario",
    "cota": 31.21,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.21,
+   "dataDividendo": "2024-07-01",
    "media12m": 0,
+   "media3a": 0.0128,
+   "media5a": 0.0526,
+   "historicoMeses": 46,
    "fonte": "Yahoo Finance"
   },
   "HOSI11": {
@@ -1398,7 +1920,10 @@
    "cota": 71,
    "dividendo": 0.0331,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.328,
+   "media12m": 0.3007,
+   "media3a": 0.5413,
+   "media5a": 0.5204,
+   "historicoMeses": 81,
    "fonte": "Yahoo Finance"
   },
   "HPDP11": {
@@ -1407,6 +1932,9 @@
    "dividendo": 0.61,
    "dataDividendo": "2026-12-01",
    "media12m": 0.6683,
+   "media3a": 0.5861,
+   "media5a": 0.5273,
+   "historicoMeses": 83,
    "fonte": "Yahoo Finance"
   },
   "HRDF11": {
@@ -1415,6 +1943,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 82,
    "fonte": "Yahoo Finance"
   },
   "HREC11": {
@@ -1423,14 +1954,20 @@
    "dividendo": 0.1,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0908,
+   "media3a": 0.0884,
+   "media5a": 0.0884,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "HRES11": {
    "nome": "Fii Hire Residencial I - Fundo De Investimento Imobiliario",
    "cota": 145.45,
-   "dividendo": 14.01,
-   "dataDividendo": "2026-10-08",
-   "media12m": 11.7729,
+   "dividendo": 4.2713,
+   "dataDividendo": "2026-09-11",
+   "media12m": 1.2982,
+   "media3a": 1.2369,
+   "media5a": 1.2369,
+   "historicoMeses": 29,
    "fonte": "Yahoo Finance"
   },
   "HSAF11": {
@@ -1438,7 +1975,10 @@
    "cota": 72.34,
    "dividendo": 0.95,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.95,
+   "media12m": 0.8708,
+   "media3a": 0.9353,
+   "media5a": 0.9353,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "HSLG11": {
@@ -1447,6 +1987,9 @@
    "dividendo": 0.65,
    "dataDividendo": "2026-12-01",
    "media12m": 0.72,
+   "media3a": 0.7309,
+   "media5a": 0.7309,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "HSML11": {
@@ -1455,6 +1998,9 @@
    "dividendo": 0.75,
    "dataDividendo": "2026-12-01",
    "media12m": 0.73,
+   "media3a": 0.733,
+   "media5a": 0.6829,
+   "historicoMeses": 88,
    "fonte": "Yahoo Finance"
   },
   "HTMX11": {
@@ -1463,6 +2009,9 @@
    "dividendo": 1.2,
    "dataDividendo": "2026-12-01",
    "media12m": 1.3333,
+   "media3a": 1.6153,
+   "media5a": 1.3751,
+   "historicoMeses": 227,
    "fonte": "Yahoo Finance"
   },
   "HUCG11": {
@@ -1470,7 +2019,10 @@
    "cota": 77,
    "dividendo": 0.64,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.6628,
+   "media12m": 0.6076,
+   "media3a": 0.3025,
+   "media5a": 0.3567,
+   "historicoMeses": 55,
    "fonte": "Yahoo Finance"
   },
   "HUSC11": {
@@ -1478,7 +2030,10 @@
    "cota": 99,
    "dividendo": 1.16,
    "dataDividendo": "2026-12-01",
-   "media12m": 1.645,
+   "media12m": 1.0967,
+   "media3a": 0.9131,
+   "media5a": 0.8513,
+   "historicoMeses": 99,
    "fonte": "Yahoo Finance"
   },
   "HUSI11": {
@@ -1487,6 +2042,9 @@
    "dividendo": 10.6689,
    "dataDividendo": "2026-12-01",
    "media12m": 9.5151,
+   "media3a": 9.0922,
+   "media5a": 9.0922,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "HYPI11": {
@@ -1494,7 +2052,10 @@
    "cota": 181.5,
    "dividendo": 0.689,
    "dataDividendo": "2026-01-14",
-   "media12m": 0.5359,
+   "media12m": 0.185,
+   "media3a": 0.1934,
+   "media5a": 0.1934,
+   "historicoMeses": 19,
    "fonte": "Yahoo Finance"
   },
   "IAAG11": {
@@ -1502,15 +2063,21 @@
    "cota": 6.36,
    "dividendo": 0.1,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.1118,
+   "media12m": 0.1025,
+   "media3a": 0.1036,
+   "media5a": 0.0985,
+   "historicoMeses": 41,
    "fonte": "Yahoo Finance"
   },
   "IAGR11": {
    "nome": "Sfi Investimentos Do Agronegocio - Fiagro Imobiliario",
    "cota": 3.67,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.006,
+   "dataDividendo": "2025-06-02",
    "media12m": 0,
+   "media3a": 0.0084,
+   "media5a": 0.0099,
+   "historicoMeses": 46,
    "fonte": "Yahoo Finance"
   },
   "IBBP11": {
@@ -1518,7 +2085,10 @@
    "cota": 7.55,
    "dividendo": 0.0841,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.0794,
+   "media12m": 0.0795,
+   "media3a": 0.0725,
+   "media5a": 0.0725,
+   "historicoMeses": 24,
    "fonte": "Yahoo Finance"
   },
   "IBCR11": {
@@ -1526,7 +2096,10 @@
    "cota": 32.39,
    "dividendo": 0.35,
    "dataDividendo": "2026-11-12",
-   "media12m": 0.5818,
+   "media12m": 0.5917,
+   "media3a": 0.7188,
+   "media5a": 0.7188,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "ICDI11": {
@@ -1534,7 +2107,10 @@
    "cota": 92.99,
    "dividendo": 1.02,
    "dataDividendo": "2026-12-01",
-   "media12m": 1.07,
+   "media12m": 2.14,
+   "media3a": 2.14,
+   "media5a": 2.14,
+   "historicoMeses": 1,
    "fonte": "Yahoo Finance"
   },
   "ICNE11": {
@@ -1542,7 +2118,10 @@
    "cota": 497.35,
    "dividendo": 14.5726,
    "dataDividendo": "2026-11-18",
-   "media12m": 29.4362,
+   "media12m": 16.5354,
+   "media3a": 16.5354,
+   "media5a": 16.5354,
+   "historicoMeses": 12,
    "fonte": "Yahoo Finance"
   },
   "ICRI11": {
@@ -1551,6 +2130,9 @@
    "dividendo": 1.05,
    "dataDividendo": "2026-12-01",
    "media12m": 1.0375,
+   "media3a": 1.0329,
+   "media5a": 1.0329,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "IDFI11": {
@@ -1559,14 +2141,20 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 62,
    "fonte": "Yahoo Finance"
   },
   "IDGR11": {
    "nome": "Fundo De Investimento Imobiliario De Unidades Autonomas II",
    "cota": 1.5,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.0898,
+   "dataDividendo": "2025-01-02",
    "media12m": 0,
+   "media3a": 0.0025,
+   "media5a": 0.0016,
+   "historicoMeses": 55,
    "fonte": "Yahoo Finance"
   },
   "IDUA11": {
@@ -1574,7 +2162,10 @@
    "cota": 29.06,
    "dividendo": 0.0914,
    "dataDividendo": "2026-11-24",
-   "media12m": 0.4019,
+   "media12m": 0.2679,
+   "media3a": 0.2679,
+   "media5a": 0.2679,
+   "historicoMeses": 3,
    "fonte": "Yahoo Finance"
   },
   "INHF11": {
@@ -1582,7 +2173,10 @@
    "cota": 8.28,
    "dividendo": 0.2,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.1475,
+   "media12m": 0.1967,
+   "media3a": 0.1967,
+   "media5a": 0.1967,
+   "historicoMeses": 3,
    "fonte": "Yahoo Finance"
   },
   "INLG11": {
@@ -1591,14 +2185,20 @@
    "dividendo": 0.6,
    "dataDividendo": "2026-12-01",
    "media12m": 0.6133,
+   "media3a": 0.7044,
+   "media5a": 0.6411,
+   "historicoMeses": 83,
    "fonte": "Yahoo Finance"
   },
   "INRD11": {
    "nome": "Inter Residence Fundo DE Investimento Imobiliario FII",
    "cota": 72.65,
-   "dividendo": 12.4129,
-   "dataDividendo": "2026-10-19",
-   "media12m": 1.7648,
+   "dividendo": 0.72,
+   "dataDividendo": "2026-10-01",
+   "media12m": 0.5833,
+   "media3a": 0.5928,
+   "media5a": 0.5427,
+   "historicoMeses": 83,
    "fonte": "Yahoo Finance"
   },
   "IRDM11": {
@@ -1607,6 +2207,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 9,
    "fonte": "Yahoo Finance"
   },
   "IRIM11": {
@@ -1614,7 +2217,10 @@
    "cota": 59.98,
    "dividendo": 0.75,
    "dataDividendo": "2026-11-12",
-   "media12m": 0.8345,
+   "media12m": 0.835,
+   "media3a": 0.825,
+   "media5a": 0.825,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "ISCJ11": {
@@ -1623,6 +2229,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 12,
    "fonte": "Yahoo Finance"
   },
   "ITIP11": {
@@ -1630,7 +2239,10 @@
    "cota": 54.2,
    "dividendo": 3.9126,
    "dataDividendo": "2026-10-16",
-   "media12m": 1.077,
+   "media12m": 0.8077,
+   "media3a": 0.7718,
+   "media5a": 0.7718,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "ITIT11": {
@@ -1638,7 +2250,10 @@
    "cota": 56.92,
    "dividendo": 0.6,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.6182,
+   "media12m": 0.5667,
+   "media3a": 0.6006,
+   "media5a": 0.5839,
+   "historicoMeses": 57,
    "fonte": "Yahoo Finance"
   },
   "ITRI11": {
@@ -1647,6 +2262,9 @@
    "dividendo": 0.75,
    "dataDividendo": "2026-12-01",
    "media12m": 0.8583,
+   "media3a": 0.83,
+   "media5a": 0.83,
+   "historicoMeses": 28,
    "fonte": "Yahoo Finance"
   },
   "IVBP11": {
@@ -1655,6 +2273,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": null,
    "fonte": "Yahoo Finance"
   },
   "JASC11": {
@@ -1662,7 +2283,10 @@
    "cota": 104.97,
    "dividendo": 0.73,
    "dataDividendo": "2026-11-17",
-   "media12m": 0.7191,
+   "media12m": 0.7167,
+   "media3a": 0.6547,
+   "media5a": 0.5912,
+   "historicoMeses": 52,
    "fonte": "Yahoo Finance"
   },
   "JBFO11": {
@@ -1671,6 +2295,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 13,
    "fonte": "Yahoo Finance"
   },
   "JCCJ11": {
@@ -1679,6 +2306,9 @@
    "dividendo": 1.77,
    "dataDividendo": "2026-11-16",
    "media12m": 1.77,
+   "media3a": 0.8557,
+   "media5a": 0.7964,
+   "historicoMeses": 40,
    "fonte": "Yahoo Finance"
   },
   "JCIN11": {
@@ -1686,7 +2316,10 @@
    "cota": 148.9,
    "dividendo": 8.6007,
    "dataDividendo": "2026-02-13",
-   "media12m": 8.6007,
+   "media12m": 1.4335,
+   "media3a": 0.9453,
+   "media5a": 0.9453,
+   "historicoMeses": 29,
    "fonte": "Yahoo Finance"
   },
   "JFLL11": {
@@ -1694,7 +2327,10 @@
    "cota": 43,
    "dividendo": 0.15,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.2625,
+   "media12m": 0.2375,
+   "media3a": 0.4661,
+   "media5a": 0.4661,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "JGPX11": {
@@ -1702,7 +2338,10 @@
    "cota": 54.19,
    "dividendo": 1,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.954,
+   "media12m": 0.795,
+   "media3a": 0.8597,
+   "media5a": 0.9702,
+   "historicoMeses": 60,
    "fonte": "Yahoo Finance"
   },
   "JPPA11": {
@@ -1711,6 +2350,9 @@
    "dividendo": 1.2,
    "dataDividendo": "2026-12-01",
    "media12m": 1.2,
+   "media3a": 1.2,
+   "media5a": 1.2,
+   "historicoMeses": 5,
    "fonte": "Yahoo Finance"
   },
   "JSAF11": {
@@ -1719,6 +2361,9 @@
    "dividendo": 0.08,
    "dataDividendo": "2026-12-01",
    "media12m": 0.08,
+   "media3a": 0.0884,
+   "media5a": 0.0884,
+   "historicoMeses": 58,
    "fonte": "Yahoo Finance"
   },
   "JSCR11": {
@@ -1727,6 +2372,9 @@
    "dividendo": 0.08,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0964,
+   "media3a": 0.092,
+   "media5a": 0.092,
+   "historicoMeses": 28,
    "fonte": "Yahoo Finance"
   },
   "JSRE11": {
@@ -1735,6 +2383,9 @@
    "dividendo": 0.5,
    "dataDividendo": "2026-12-01",
    "media12m": 0.4883,
+   "media3a": 0.4678,
+   "media5a": 0.447,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "KCRE11": {
@@ -1743,6 +2394,9 @@
    "dividendo": 0.08,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0942,
+   "media3a": 0.0927,
+   "media5a": 0.091,
+   "historicoMeses": 53,
    "fonte": "Yahoo Finance"
   },
   "KDOL11": {
@@ -1750,15 +2404,21 @@
    "cota": 86.51,
    "dividendo": 0.51,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.4409,
+   "media12m": 0.4042,
+   "media3a": 0.46,
+   "media5a": 0.46,
+   "historicoMeses": 24,
    "fonte": "Yahoo Finance"
   },
   "KEVE11": {
    "nome": "Even II Kinea Fundo De Investimento Imobiliario",
    "cota": 525,
-   "dividendo": 93.432,
-   "dataDividendo": "2026-12-01",
-   "media12m": 50.1078,
+   "dividendo": 16.9261,
+   "dataDividendo": "2026-11-03",
+   "media12m": 7.8424,
+   "media3a": 7.7362,
+   "media5a": 7.7362,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "KFEN11": {
@@ -1767,6 +2427,9 @@
    "dividendo": 10.12,
    "dataDividendo": "2026-12-01",
    "media12m": 9.9867,
+   "media3a": 10.3895,
+   "media5a": 10.3895,
+   "historicoMeses": 22,
    "fonte": "Yahoo Finance"
   },
   "KFOF11": {
@@ -1775,6 +2438,9 @@
    "dividendo": 0.8,
    "dataDividendo": "2026-12-01",
    "media12m": 0.8,
+   "media3a": 0.7869,
+   "media5a": 0.7318,
+   "historicoMeses": 93,
    "fonte": "Yahoo Finance"
   },
   "KISU11": {
@@ -1782,7 +2448,10 @@
    "cota": 6.2,
    "dividendo": 0.3084,
    "dataDividendo": "2026-11-19",
-   "media12m": 0.1177,
+   "media12m": 0.0981,
+   "media3a": 0.0981,
+   "media5a": 0.0981,
+   "historicoMeses": 6,
    "fonte": "Yahoo Finance"
   },
   "KIVO11": {
@@ -1791,6 +2460,9 @@
    "dividendo": 0.92,
    "dataDividendo": "2026-12-01",
    "media12m": 0.8983,
+   "media3a": 0.9371,
+   "media5a": 0.9371,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "KNCA11": {
@@ -1798,7 +2470,10 @@
    "cota": 84,
    "dividendo": 1,
    "dataDividendo": "2026-12-01",
-   "media12m": 1.0373,
+   "media12m": 0.9508,
+   "media3a": 1.0403,
+   "media5a": 1.1042,
+   "historicoMeses": 59,
    "fonte": "Yahoo Finance"
   },
   "KNCR11": {
@@ -1807,6 +2482,9 @@
    "dividendo": 1,
    "dataDividendo": "2026-12-01",
    "media12m": 1.1311,
+   "media3a": 1.0973,
+   "media5a": 1.0462,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "KNHF11": {
@@ -1815,6 +2493,9 @@
    "dividendo": 1,
    "dataDividendo": "2026-12-01",
    "media12m": 1,
+   "media3a": 0.9294,
+   "media5a": 0.959,
+   "historicoMeses": 39,
    "fonte": "Yahoo Finance"
   },
   "KNHY11": {
@@ -1823,6 +2504,9 @@
    "dividendo": 1.05,
    "dataDividendo": "2026-12-01",
    "media12m": 1.0267,
+   "media3a": 1.1016,
+   "media5a": 1.0311,
+   "historicoMeses": 100,
    "fonte": "Yahoo Finance"
   },
   "KNIP11": {
@@ -1831,14 +2515,20 @@
    "dividendo": 1,
    "dataDividendo": "2026-12-01",
    "media12m": 0.8733,
+   "media3a": 0.8681,
+   "media5a": 0.8332,
+   "historicoMeses": 110,
    "fonte": "Yahoo Finance"
   },
   "KNPR11": {
    "nome": "Kinea Premium Properties Fundo De Investimento Imobiliario",
    "cota": 25.6,
-   "dividendo": 28,
-   "dataDividendo": "2026-11-05",
-   "media12m": 34,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 5,
    "fonte": "Yahoo Finance"
   },
   "KNRE11": {
@@ -1846,7 +2536,10 @@
    "cota": 0.22,
    "dividendo": 0.0012,
    "dataDividendo": "2026-01-02",
-   "media12m": 0.0012,
+   "media12m": 0.0001,
+   "media3a": 0.0002,
+   "media5a": 0.0001,
+   "historicoMeses": 110,
    "fonte": "Yahoo Finance"
   },
   "KNRI11": {
@@ -1855,6 +2548,9 @@
    "dividendo": 1.1,
    "dataDividendo": "2026-12-01",
    "media12m": 1.1175,
+   "media3a": 1.0389,
+   "media5a": 0.9556,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "KNSC11": {
@@ -1863,6 +2559,9 @@
    "dividendo": 0.08,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0924,
+   "media3a": 0.0906,
+   "media5a": 0.0881,
+   "historicoMeses": 58,
    "fonte": "Yahoo Finance"
   },
   "KNUQ11": {
@@ -1871,6 +2570,9 @@
    "dividendo": 1.06,
    "dataDividendo": "2026-12-01",
    "media12m": 1.1818,
+   "media3a": 1.1652,
+   "media5a": 1.1877,
+   "historicoMeses": 37,
    "fonte": "Yahoo Finance"
   },
   "KOPA11": {
@@ -1878,7 +2580,10 @@
    "cota": 190.59,
    "dividendo": 2.5,
    "dataDividendo": "2026-11-17",
-   "media12m": 40.9864,
+   "media12m": 2.225,
+   "media3a": 5.4746,
+   "media5a": 5.4746,
+   "historicoMeses": 35,
    "fonte": "Yahoo Finance"
   },
   "KORE11": {
@@ -1887,6 +2592,9 @@
    "dividendo": 0.6,
    "dataDividendo": "2026-12-01",
    "media12m": 0.6542,
+   "media3a": 1.0011,
+   "media5a": 1.0011,
+   "historicoMeses": 36,
    "fonte": "Yahoo Finance"
   },
   "LAFI11": {
@@ -1894,7 +2602,10 @@
    "cota": 125,
    "dividendo": 0.76,
    "dataDividendo": "2026-07-07",
-   "media12m": 3.29,
+   "media12m": 0.5375,
+   "media3a": 1.1638,
+   "media5a": 1.1638,
+   "historicoMeses": 24,
    "fonte": "Yahoo Finance"
   },
   "LASC11": {
@@ -1902,7 +2613,10 @@
    "cota": 106.99,
    "dividendo": 0.65,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.6658,
+   "media12m": 0.5592,
+   "media3a": 1.069,
+   "media5a": 1.069,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "LIFE11": {
@@ -1911,6 +2625,9 @@
    "dividendo": 0.115,
    "dataDividendo": "2026-12-01",
    "media12m": 0.1179,
+   "media3a": 0.1202,
+   "media5a": 0.1257,
+   "historicoMeses": 49,
    "fonte": "Yahoo Finance"
   },
   "LKDV11": {
@@ -1918,15 +2635,21 @@
    "cota": 1104.12,
    "dividendo": 82.3218,
    "dataDividendo": "2026-02-05",
-   "media12m": 82.3218,
+   "media12m": 6.8601,
+   "media3a": 4.3327,
+   "media5a": 4.3327,
+   "historicoMeses": 19,
    "fonte": "Yahoo Finance"
   },
   "LLAO11": {
    "nome": "Bs2 Allinvestments Fundo De Investimento Imobiliario",
    "cota": 57.2,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 1.39,
+   "dataDividendo": "2024-11-28",
    "media12m": 0,
+   "media3a": 0.1244,
+   "media5a": 0.0933,
+   "historicoMeses": 48,
    "fonte": "Yahoo Finance"
   },
   "LMAI11": {
@@ -1934,7 +2657,10 @@
    "cota": 30.5,
    "dividendo": 0.23,
    "dataDividendo": "2026-11-03",
-   "media12m": 0.2409,
+   "media12m": 0.2208,
+   "media3a": 0.4015,
+   "media5a": 0.4015,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "LPLP11": {
@@ -1942,7 +2668,10 @@
    "cota": 227.4,
    "dividendo": 3.3786,
    "dataDividendo": "2026-11-09",
-   "media12m": 7.291,
+   "media12m": 2.6366,
+   "media3a": 4.3422,
+   "media5a": 4.3422,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "LRDI11": {
@@ -1950,7 +2679,10 @@
    "cota": 189,
    "dividendo": 5.5909,
    "dataDividendo": "2026-11-23",
-   "media12m": 11.2097,
+   "media12m": 3.129,
+   "media3a": 2.2319,
+   "media5a": 2.2319,
+   "historicoMeses": 27,
    "fonte": "Yahoo Finance"
   },
   "LSAG11": {
@@ -1959,6 +2691,9 @@
    "dividendo": 1.05,
    "dataDividendo": "2026-12-01",
    "media12m": 1.0458,
+   "media3a": 1.1156,
+   "media5a": 1.228,
+   "historicoMeses": 55,
    "fonte": "Yahoo Finance"
   },
   "LSOI11": {
@@ -1967,6 +2702,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 14,
    "fonte": "Yahoo Finance"
   },
   "LSOP11": {
@@ -1974,7 +2712,10 @@
    "cota": 11.6,
    "dividendo": 0.2673,
    "dataDividendo": "2026-07-08",
-   "media12m": 0.1914,
+   "media12m": 0.0319,
+   "media3a": 0.0319,
+   "media5a": 0.0319,
+   "historicoMeses": 12,
    "fonte": "Yahoo Finance"
   },
   "LSPA11": {
@@ -1983,6 +2724,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 54,
    "fonte": "Yahoo Finance"
   },
   "LTMT11": {
@@ -1991,6 +2735,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 27,
    "fonte": "Yahoo Finance"
   },
   "LVBI11": {
@@ -1999,6 +2746,9 @@
    "dividendo": 1,
    "dataDividendo": "2026-12-01",
    "media12m": 0.7833,
+   "media3a": 0.816,
+   "media5a": 0.7451,
+   "historicoMeses": 80,
    "fonte": "Yahoo Finance"
   },
   "MANA11": {
@@ -2007,6 +2757,9 @@
    "dividendo": 0.11,
    "dataDividendo": "2026-12-01",
    "media12m": 0.1146,
+   "media3a": 0.1059,
+   "media5a": 0.107,
+   "historicoMeses": 51,
    "fonte": "Yahoo Finance"
   },
   "MAXR11": {
@@ -2014,7 +2767,10 @@
    "cota": 55.93,
    "dividendo": 0.45,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.3465,
+   "media12m": 0.3359,
+   "media3a": 0.4837,
+   "media5a": 0.5131,
+   "historicoMeses": 197,
    "fonte": "Yahoo Finance"
   },
   "MCCI11": {
@@ -2023,6 +2779,9 @@
    "dividendo": 1,
    "dataDividendo": "2026-11-13",
    "media12m": 1,
+   "media3a": 0.9111,
+   "media5a": 0.8822,
+   "historicoMeses": 84,
    "fonte": "Yahoo Finance"
   },
   "MCEM11": {
@@ -2031,6 +2790,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 5,
    "fonte": "Yahoo Finance"
   },
   "MCLO11": {
@@ -2038,7 +2800,10 @@
    "cota": 10.18,
    "dividendo": 0.07,
    "dataDividendo": "2026-11-06",
-   "media12m": 0.083,
+   "media12m": 0.0692,
+   "media3a": 0.0778,
+   "media5a": 0.0778,
+   "historicoMeses": 23,
    "fonte": "Yahoo Finance"
   },
   "MCRE11": {
@@ -2046,7 +2811,10 @@
    "cota": 6.56,
    "dividendo": 0.1,
    "dataDividendo": "2026-11-18",
-   "media12m": 0.1064,
+   "media12m": 0.1067,
+   "media3a": 0.1075,
+   "media5a": 0.1075,
+   "historicoMeses": 24,
    "fonte": "Yahoo Finance"
   },
   "MFCR11": {
@@ -2055,6 +2823,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 52,
    "fonte": "Yahoo Finance"
   },
   "MFII11": {
@@ -2063,14 +2834,20 @@
    "dividendo": 0.3,
    "dataDividendo": "2026-12-01",
    "media12m": 0.705,
+   "media3a": 0.9935,
+   "media5a": 1.0227,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "MGHT11": {
    "nome": "Fundo De Investimento Imobiliario Mogno Hoteis",
    "cota": 11.99,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.13,
+   "dataDividendo": "2024-07-11",
    "media12m": 0,
+   "media3a": 0.0981,
+   "media5a": 0.3046,
+   "historicoMeses": 57,
    "fonte": "Yahoo Finance"
   },
   "MIDW11": {
@@ -2078,7 +2855,10 @@
    "cota": 11,
    "dividendo": 0.11,
    "dataDividendo": "2026-11-17",
-   "media12m": 0.0795,
+   "media12m": 0.0578,
+   "media3a": 0.0578,
+   "media5a": 0.0578,
+   "historicoMeses": 11,
    "fonte": "Yahoo Finance"
   },
   "MMPD11": {
@@ -2086,7 +2866,10 @@
    "cota": 67.92,
    "dividendo": 0.1641,
    "dataDividendo": "2026-11-23",
-   "media12m": 5.5827,
+   "media12m": 0.7927,
+   "media3a": 0.9357,
+   "media5a": 0.9479,
+   "historicoMeses": 41,
    "fonte": "Yahoo Finance"
   },
   "MXRF11": {
@@ -2095,6 +2878,9 @@
    "dividendo": 0.095,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0987,
+   "media3a": 0.0981,
+   "media5a": 0.095,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "NAUI11": {
@@ -2102,7 +2888,10 @@
    "cota": 984,
    "dividendo": 38.6585,
    "dataDividendo": "2026-07-27",
-   "media12m": 77.3171,
+   "media12m": 3.2215,
+   "media3a": 1.7572,
+   "media5a": 1.7572,
+   "historicoMeses": 22,
    "fonte": "Yahoo Finance"
   },
   "NAVT11": {
@@ -2110,7 +2899,10 @@
    "cota": 70,
    "dividendo": 0.85,
    "dataDividendo": "2026-09-15",
-   "media12m": 0.85,
+   "media12m": 0.34,
+   "media3a": 0.34,
+   "media5a": 0.34,
+   "historicoMeses": 5,
    "fonte": "Yahoo Finance"
   },
   "NCRI11": {
@@ -2118,7 +2910,10 @@
    "cota": 6.48,
    "dividendo": 0.06,
    "dataDividendo": "2026-11-09",
-   "media12m": 0.1,
+   "media12m": 0.0917,
+   "media3a": 0.0973,
+   "media5a": 0.094,
+   "historicoMeses": 46,
    "fonte": "Yahoo Finance"
   },
   "NEWL11": {
@@ -2127,6 +2922,9 @@
    "dividendo": 1,
    "dataDividendo": "2026-12-01",
    "media12m": 1.0067,
+   "media3a": 0.9553,
+   "media5a": 0.9168,
+   "historicoMeses": 83,
    "fonte": "Yahoo Finance"
   },
   "NEWU11": {
@@ -2135,6 +2933,9 @@
    "dividendo": 0.7,
    "dataDividendo": "2026-12-01",
    "media12m": 0.5466,
+   "media3a": 0.2548,
+   "media5a": 0.1795,
+   "historicoMeses": 77,
    "fonte": "Yahoo Finance"
   },
   "NEXG11": {
@@ -2142,7 +2943,10 @@
    "cota": 128.99,
    "dividendo": 0.85,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.8682,
+   "media12m": 0.8583,
+   "media3a": 0.8729,
+   "media5a": 0.8729,
+   "historicoMeses": 36,
    "fonte": "Yahoo Finance"
   },
   "NSLU11": {
@@ -2150,7 +2954,10 @@
    "cota": 182,
    "dividendo": 1.81,
    "dataDividendo": "2026-12-01",
-   "media12m": 3.2007,
+   "media12m": 2.0765,
+   "media3a": 1.9791,
+   "media5a": 1.5974,
+   "historicoMeses": 242,
    "fonte": "Yahoo Finance"
   },
   "NVHO11": {
@@ -2158,7 +2965,10 @@
    "cota": 12.07,
    "dividendo": 0.0944,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.0894,
+   "media12m": 0.0812,
+   "media3a": 0.0917,
+   "media5a": 0.0823,
+   "historicoMeses": 104,
    "fonte": "Yahoo Finance"
   },
   "OBAL11": {
@@ -2166,7 +2976,10 @@
    "cota": 1095,
    "dividendo": 86.4061,
    "dataDividendo": "2026-07-17",
-   "media12m": 89.9606,
+   "media12m": 7.2005,
+   "media3a": 8.0271,
+   "media5a": 8.0271,
+   "historicoMeses": 30,
    "fonte": "Yahoo Finance"
   },
   "OCRE11": {
@@ -2175,6 +2988,9 @@
    "dividendo": 0.3011,
    "dataDividendo": "2026-12-01",
    "media12m": 0.3787,
+   "media3a": 0.5899,
+   "media5a": 0.6861,
+   "historicoMeses": 42,
    "fonte": "Yahoo Finance"
   },
   "OIAG11": {
@@ -2182,7 +2998,10 @@
    "cota": 7.38,
    "dividendo": 0.105,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.1159,
+   "media12m": 0.1163,
+   "media3a": 0.1083,
+   "media5a": 0.1168,
+   "historicoMeses": 54,
    "fonte": "Yahoo Finance"
   },
   "ONDA11": {
@@ -2190,7 +3009,10 @@
    "cota": 6.89,
    "dividendo": 0.05,
    "dataDividendo": "2026-11-17",
-   "media12m": 0.097,
+   "media12m": 0.0908,
+   "media3a": 0.0894,
+   "media5a": 0.0894,
+   "historicoMeses": 16,
    "fonte": "Yahoo Finance"
   },
   "OUFF11": {
@@ -2199,6 +3021,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 13,
    "fonte": "Yahoo Finance"
   },
   "OUJP11": {
@@ -2207,6 +3032,9 @@
    "dividendo": 0.85,
    "dataDividendo": "2026-11-16",
    "media12m": 1.2067,
+   "media3a": 1.0525,
+   "media5a": 1.0598,
+   "historicoMeses": 110,
    "fonte": "Yahoo Finance"
   },
   "OURE11": {
@@ -2215,6 +3043,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 13,
    "fonte": "Yahoo Finance"
   },
   "OXRL11": {
@@ -2222,7 +3053,10 @@
    "cota": 131.78,
    "dividendo": 0.9943,
    "dataDividendo": "2026-11-09",
-   "media12m": 0.863,
+   "media12m": 0.791,
+   "media3a": 0.7826,
+   "media5a": 0.7826,
+   "historicoMeses": 14,
    "fonte": "Yahoo Finance"
   },
   "PATA11": {
@@ -2231,6 +3065,9 @@
    "dividendo": 0.0558,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0786,
+   "media3a": 0.0957,
+   "media5a": 0.0957,
+   "historicoMeses": 26,
    "fonte": "Yahoo Finance"
   },
   "PATC11": {
@@ -2238,15 +3075,21 @@
    "cota": 34,
    "dividendo": 0.09,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.0667,
+   "media12m": 0.0325,
+   "media3a": 0.1297,
+   "media5a": 0.378,
+   "historicoMeses": 92,
    "fonte": "Yahoo Finance"
   },
   "PATL11": {
    "nome": "Patria Logistica Fundo De Investimento Imobiliario",
    "cota": 64.15,
-   "dividendo": 7.26,
-   "dataDividendo": "2026-07-01",
-   "media12m": 1.7067,
+   "dividendo": 0.57,
+   "dataDividendo": "2026-05-04",
+   "media12m": 0.2483,
+   "media3a": 0.4629,
+   "media5a": 0.4629,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "PCIP11": {
@@ -2254,7 +3097,10 @@
    "cota": 64.85,
    "dividendo": 0.73,
    "dataDividendo": "2026-11-11",
-   "media12m": 0.8536,
+   "media12m": 0.8517,
+   "media3a": 0.9042,
+   "media5a": 0.8567,
+   "historicoMeses": 86,
    "fonte": "Yahoo Finance"
   },
   "PDBM11": {
@@ -2263,6 +3109,9 @@
    "dividendo": 0.8824,
    "dataDividendo": "2026-12-01",
    "media12m": 1.167,
+   "media3a": 1.4611,
+   "media5a": 1.4611,
+   "historicoMeses": 16,
    "fonte": "Yahoo Finance"
   },
   "PEMA11": {
@@ -2271,6 +3120,9 @@
    "dividendo": 0.2663,
    "dataDividendo": "2026-12-01",
    "media12m": 0.43,
+   "media3a": 0.5552,
+   "media5a": 0.5552,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "PLAG11": {
@@ -2279,6 +3131,9 @@
    "dividendo": 0.68,
    "dataDividendo": "2026-12-01",
    "media12m": 0.6317,
+   "media3a": 0.5001,
+   "media5a": 0.4398,
+   "historicoMeses": 84,
    "fonte": "Yahoo Finance"
   },
   "PLCA11": {
@@ -2286,7 +3141,10 @@
    "cota": 68.96,
    "dividendo": 1.05,
    "dataDividendo": "2026-12-01",
-   "media12m": 1.0455,
+   "media12m": 0.9583,
+   "media3a": 0.9383,
+   "media5a": 0.9631,
+   "historicoMeses": 52,
    "fonte": "Yahoo Finance"
   },
   "PLCR11": {
@@ -2295,14 +3153,20 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 13,
    "fonte": "Yahoo Finance"
   },
   "PLRI11": {
    "nome": "Polo Fundo de Investimento Imobiliario – FII Recebiveis Imobiliarios IMO - Cotas Fund",
    "cota": 5.1,
-   "dividendo": 1.8667,
-   "dataDividendo": "2026-09-01",
-   "media12m": 0.9261,
+   "dividendo": 0.2515,
+   "dataDividendo": "2026-01-02",
+   "media12m": 0.021,
+   "media3a": 0.0469,
+   "media5a": 0.0969,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "PLTB11": {
@@ -2311,6 +3175,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": null,
    "fonte": "Yahoo Finance"
   },
   "PMFO11": {
@@ -2318,7 +3185,10 @@
    "cota": 78.42,
    "dividendo": 0.88,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.8582,
+   "media12m": 0.8567,
+   "media3a": 0.8497,
+   "media5a": 0.8288,
+   "historicoMeses": 39,
    "fonte": "Yahoo Finance"
   },
   "PMIS11": {
@@ -2327,6 +3197,9 @@
    "dividendo": 0.092,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0945,
+   "media3a": 0.0954,
+   "media5a": 0.0954,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "PMLL11": {
@@ -2335,6 +3208,9 @@
    "dividendo": 1,
    "dataDividendo": "2026-12-01",
    "media12m": 0.9883,
+   "media3a": 0.8672,
+   "media5a": 0.7815,
+   "historicoMeses": 96,
    "fonte": "Yahoo Finance"
   },
   "PMRL11": {
@@ -2342,15 +3218,21 @@
    "cota": 113.49,
    "dividendo": 0.573,
    "dataDividendo": "2026-01-14",
-   "media12m": 0.573,
+   "media12m": 0.0521,
+   "media3a": 0.0521,
+   "media5a": 0.0521,
+   "historicoMeses": 11,
    "fonte": "Yahoo Finance"
   },
   "PNDL11": {
    "nome": "Panorama Desenvolvimento Logistico - Fundo De Investimento Imobiliario",
    "cota": 160,
-   "dividendo": 436.4937,
-   "dataDividendo": "2026-05-12",
-   "media12m": 456.1763,
+   "dividendo": 3.41,
+   "dataDividendo": "2024-01-02",
+   "media12m": 0,
+   "media3a": 0.0947,
+   "media5a": 0.2191,
+   "historicoMeses": 43,
    "fonte": "Yahoo Finance"
   },
   "PNPR11": {
@@ -2358,15 +3240,21 @@
    "cota": 49.25,
    "dividendo": 1.1482,
    "dataDividendo": "2026-11-09",
-   "media12m": 9.4014,
+   "media12m": 0.5085,
+   "media3a": 0.2677,
+   "media5a": 0.2677,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "PNRC11": {
    "nome": "Panorama Real Estate Credito Fundo De Investimento Imobiliario",
    "cota": 28.13,
-   "dividendo": 5.47,
-   "dataDividendo": "2026-08-25",
-   "media12m": 4.7894,
+   "dividendo": 0.22,
+   "dataDividendo": "2026-08-03",
+   "media12m": 0.0954,
+   "media3a": 0.4796,
+   "media5a": 0.527,
+   "historicoMeses": 41,
    "fonte": "Yahoo Finance"
   },
   "PORD11": {
@@ -2375,6 +3263,9 @@
    "dividendo": 0.094,
    "dataDividendo": "2026-12-01",
    "media12m": 0.098,
+   "media3a": 0.0945,
+   "media5a": 0.0961,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "PQAG11": {
@@ -2382,7 +3273,10 @@
    "cota": 53.99,
    "dividendo": 0.51,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.4927,
+   "media12m": 0.4517,
+   "media3a": 0.4738,
+   "media5a": 0.4738,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "PQDP11": {
@@ -2391,6 +3285,9 @@
    "dividendo": 9.9,
    "dataDividendo": "2026-12-01",
    "media12m": 17.3938,
+   "media3a": 17.8334,
+   "media5a": 16.1573,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "PRSN11": {
@@ -2398,7 +3295,10 @@
    "cota": 4.81,
    "dividendo": 0.0864,
    "dataDividendo": "2026-07-08",
-   "media12m": 0.0839,
+   "media12m": 0.014,
+   "media3a": 0.0047,
+   "media5a": 0.0028,
+   "historicoMeses": 85,
    "fonte": "Yahoo Finance"
   },
   "PRSV11": {
@@ -2407,6 +3307,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "PSEC11": {
@@ -2414,7 +3317,10 @@
    "cota": 45.98,
    "dividendo": 0.6,
    "dataDividendo": "2026-11-11",
-   "media12m": 0.5875,
+   "media12m": 0.3917,
+   "media3a": 0.5944,
+   "media5a": 0.6067,
+   "historicoMeses": 82,
    "fonte": "Yahoo Finance"
   },
   "PVBI11": {
@@ -2423,6 +3329,9 @@
    "dividendo": 0.37,
    "dataDividendo": "2026-12-01",
    "media12m": 0.4025,
+   "media3a": 0.5185,
+   "media5a": 0.5185,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "RBDS11": {
@@ -2431,6 +3340,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 192,
    "fonte": "Yahoo Finance"
   },
   "RBFM11": {
@@ -2439,6 +3351,9 @@
    "dividendo": 0.108,
    "dataDividendo": "2026-12-01",
    "media12m": 0.1158,
+   "media3a": 0.1066,
+   "media5a": 0.0975,
+   "historicoMeses": 77,
    "fonte": "Yahoo Finance"
   },
   "RBFY11": {
@@ -2446,7 +3361,10 @@
    "cota": 72.98,
    "dividendo": 0.32,
    "dataDividendo": "2026-07-01",
-   "media12m": 0.21,
+   "media12m": 0.0525,
+   "media3a": 0.0779,
+   "media5a": 0.0779,
+   "historicoMeses": 14,
    "fonte": "Yahoo Finance"
   },
   "RBHG11": {
@@ -2454,7 +3372,10 @@
    "cota": 52.71,
    "dividendo": 0.75,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.7945,
+   "media12m": 0.7283,
+   "media3a": 0.8335,
+   "media5a": 0.8335,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "RBHY11": {
@@ -2462,23 +3383,32 @@
    "cota": 51.86,
    "dividendo": 0.88,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.9964,
+   "media12m": 0.9133,
+   "media3a": 1.0179,
+   "media5a": 1.0179,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "RBIC11": {
    "nome": "JPP Capital Recebíveis Imobiliários Fundo de Investimento Imobiliário",
    "cota": 73.03,
-   "dividendo": 1.2,
-   "dataDividendo": "2026-12-01",
-   "media12m": 1.2083,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 84,
    "fonte": "Yahoo Finance"
   },
   "RBIR11": {
    "nome": "Rb Capital Desenvolvimento Residencial IV Fundo De Investimento Imobiliario - FII",
    "cota": 62.11,
-   "dividendo": 5.8877,
-   "dataDividendo": "2026-11-03",
-   "media12m": 3.5549,
+   "dividendo": 2.4205,
+   "dataDividendo": "2026-10-01",
+   "media12m": 0.8313,
+   "media3a": 0.892,
+   "media5a": 0.64,
+   "historicoMeses": 81,
    "fonte": "Yahoo Finance"
   },
   "RBLG11": {
@@ -2486,7 +3416,10 @@
    "cota": 16,
    "dividendo": 0.11,
    "dataDividendo": "2026-12-02",
-   "media12m": 0.2155,
+   "media12m": 0.1796,
+   "media3a": 0.4622,
+   "media5a": 0.4622,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "RBOP11": {
@@ -2494,7 +3427,10 @@
    "cota": 170.04,
    "dividendo": 1.45,
    "dataDividendo": "2026-12-01",
-   "media12m": 2.0269,
+   "media12m": 0.9875,
+   "media3a": 1.3014,
+   "media5a": 2.9642,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "RBRD11": {
@@ -2503,22 +3439,31 @@
    "dividendo": 0.58,
    "dataDividendo": "2026-12-01",
    "media12m": 0.5642,
+   "media3a": 0.4828,
+   "media5a": 0.4,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "RBRF11": {
    "nome": "Fundo Investimento Imobiliario Rbr Alpha Fundos De Fundos",
    "cota": 6.65,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.3306,
+   "dataDividendo": "2025-11-25",
    "media12m": 0,
+   "media3a": 0.0514,
+   "media5a": 0.0503,
+   "historicoMeses": 110,
    "fonte": "Yahoo Finance"
   },
   "RBRI11": {
    "nome": "Fundo De Investimento Imobiliario - FII RBR Desenvolvimento III",
    "cota": 165,
-   "dividendo": 21.48,
-   "dataDividendo": "2026-11-03",
-   "media12m": 68.4199,
+   "dividendo": 13,
+   "dataDividendo": "2025-07-21",
+   "media12m": 0,
+   "media3a": 0.3824,
+   "media5a": 0.3824,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "RBRL11": {
@@ -2526,7 +3471,10 @@
    "cota": 69.55,
    "dividendo": 0.6,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.65,
+   "media12m": 0.7125,
+   "media3a": 0.7172,
+   "media5a": 0.6606,
+   "historicoMeses": 58,
    "fonte": "Yahoo Finance"
   },
   "RBRP11": {
@@ -2534,7 +3482,10 @@
    "cota": 48.6,
    "dividendo": 0.35,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.3818,
+   "media12m": 0.3833,
+   "media3a": 0.4286,
+   "media5a": 0.3687,
+   "historicoMeses": 100,
    "fonte": "Yahoo Finance"
   },
   "RBRS11": {
@@ -2543,6 +3494,9 @@
    "dividendo": 0.2,
    "dataDividendo": "2026-12-01",
    "media12m": 0.1633,
+   "media3a": 0.1417,
+   "media5a": 0.229,
+   "historicoMeses": 58,
    "fonte": "Yahoo Finance"
   },
   "RBRX11": {
@@ -2550,7 +3504,10 @@
    "cota": 6.5,
    "dividendo": 0.08,
    "dataDividendo": "2026-11-17",
-   "media12m": 0.0891,
+   "media12m": 0.0892,
+   "media3a": 0.0902,
+   "media5a": 0.0952,
+   "historicoMeses": 51,
    "fonte": "Yahoo Finance"
   },
   "RBRY11": {
@@ -2558,15 +3515,21 @@
    "cota": 75.4,
    "dividendo": 1,
    "dataDividendo": "2026-11-12",
-   "media12m": 1.05,
+   "media12m": 1.0667,
+   "media3a": 1.0515,
+   "media5a": 1.0269,
+   "historicoMeses": 90,
    "fonte": "Yahoo Finance"
   },
   "RBTS11": {
    "nome": "Rb Capital Tfo Situs Fundo Investimento Imobiliario Fii",
    "cota": 178.03,
-   "dividendo": 37.0986,
-   "dataDividendo": "2026-07-01",
-   "media12m": 22.2203,
+   "dividendo": 7.3419,
+   "dataDividendo": "2026-01-02",
+   "media12m": 0.6118,
+   "media3a": 0.2039,
+   "media5a": 0.3377,
+   "historicoMeses": 80,
    "fonte": "Yahoo Finance"
   },
   "RBVA11": {
@@ -2575,6 +3538,9 @@
    "dividendo": 0.09,
    "dataDividendo": "2026-12-01",
    "media12m": 0.09,
+   "media3a": 0.0878,
+   "media5a": 0.0875,
+   "historicoMeses": 91,
    "fonte": "Yahoo Finance"
   },
   "RCFF11": {
@@ -2582,7 +3548,10 @@
    "cota": 75,
    "dividendo": 0.1526,
    "dataDividendo": "2026-11-16",
-   "media12m": 0.9419,
+   "media12m": 0.3925,
+   "media3a": 0.4545,
+   "media5a": 0.4545,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "RCRB11": {
@@ -2591,6 +3560,9 @@
    "dividendo": 1.3,
    "dataDividendo": "2026-12-01",
    "media12m": 1.1567,
+   "media3a": 1.0025,
+   "media5a": 0.8447,
+   "historicoMeses": 85,
    "fonte": "Yahoo Finance"
   },
   "RCRI11": {
@@ -2598,7 +3570,10 @@
    "cota": 95.85,
    "dividendo": 1.1,
    "dataDividendo": "2026-11-16",
-   "media12m": 1.1545,
+   "media12m": 1.15,
+   "media3a": 1.0647,
+   "media5a": 1.0647,
+   "historicoMeses": 17,
    "fonte": "Yahoo Finance"
   },
   "RDIV11": {
@@ -2606,15 +3581,21 @@
    "cota": 86,
    "dividendo": 0.75,
    "dataDividendo": "2026-04-17",
-   "media12m": 0.622,
+   "media12m": 0.1037,
+   "media3a": 0.0957,
+   "media5a": 0.0957,
+   "historicoMeses": 13,
    "fonte": "Yahoo Finance"
   },
   "RDLI11": {
    "nome": "Rbr Desenvolvimento Logistico I - Fundo De Investimento Imobiliario Responsabilidade Limitada",
    "cota": 14.5,
-   "dividendo": 15.3831,
-   "dataDividendo": "2026-10-06",
-   "media12m": 19.9947,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 29,
    "fonte": "Yahoo Finance"
   },
   "RECD11": {
@@ -2622,7 +3603,10 @@
    "cota": 6.15,
    "dividendo": 0.1616,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.2077,
+   "media12m": 0.1102,
+   "media3a": 0.1091,
+   "media5a": 0.1091,
+   "historicoMeses": 25,
    "fonte": "Yahoo Finance"
   },
   "RECM11": {
@@ -2630,7 +3614,10 @@
    "cota": 5.84,
    "dividendo": 0.085,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.0995,
+   "media12m": 0.1004,
+   "media3a": 0.1056,
+   "media5a": 0.1056,
+   "historicoMeses": 24,
    "fonte": "Yahoo Finance"
   },
   "RECR11": {
@@ -2638,7 +3625,10 @@
    "cota": 69.9,
    "dividendo": 0.7636,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.8964,
+   "media12m": 0.89,
+   "media3a": 0.7264,
+   "media5a": 0.6431,
+   "historicoMeses": 66,
    "fonte": "Yahoo Finance"
   },
   "RECT11": {
@@ -2647,6 +3637,9 @@
    "dividendo": 0.45,
    "dataDividendo": "2026-11-10",
    "media12m": 0.45,
+   "media3a": 0.3431,
+   "media5a": 0.3215,
+   "historicoMeses": 91,
    "fonte": "Yahoo Finance"
   },
   "RECX11": {
@@ -2655,22 +3648,31 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 13,
    "fonte": "Yahoo Finance"
   },
   "REIT11": {
    "nome": "REIT Rivera Fundo Invest Imobiliario Cotas",
    "cota": 51.01,
-   "dividendo": 10,
-   "dataDividendo": "2026-10-01",
-   "media12m": 9.3175,
+   "dividendo": 2.91,
+   "dataDividendo": "2025-07-01",
+   "media12m": 0,
+   "media3a": 0.4314,
+   "media5a": 0.3047,
+   "historicoMeses": 150,
    "fonte": "Yahoo Finance"
   },
   "RELG11": {
    "nome": "Fundo De Investimento Imobiliario Rec Logistaca",
    "cota": 69.95,
-   "dividendo": 11.7515,
-   "dataDividendo": "2026-09-04",
-   "media12m": 2.1689,
+   "dividendo": 0.8,
+   "dataDividendo": "2026-07-08",
+   "media12m": 0.5333,
+   "media3a": 0.3978,
+   "media5a": 0.3978,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "REME11": {
@@ -2678,7 +3680,10 @@
    "cota": 86.96,
    "dividendo": 4.58,
    "dataDividendo": "2026-12-01",
-   "media12m": 5.4383,
+   "media12m": 1.472,
+   "media3a": 1.472,
+   "media5a": 1.472,
+   "historicoMeses": 5,
    "fonte": "Yahoo Finance"
   },
   "RENV11": {
@@ -2687,6 +3692,9 @@
    "dividendo": 0.08,
    "dataDividendo": "2026-11-06",
    "media12m": 0.08,
+   "media3a": 0.0518,
+   "media5a": 0.0518,
+   "historicoMeses": 28,
    "fonte": "Yahoo Finance"
   },
   "RFOF11": {
@@ -2694,7 +3702,10 @@
    "cota": 64.49,
    "dividendo": 3.84,
    "dataDividendo": "2026-05-21",
-   "media12m": 1.1817,
+   "media12m": 0.5908,
+   "media3a": 0.655,
+   "media5a": 0.6177,
+   "historicoMeses": 81,
    "fonte": "Yahoo Finance"
   },
   "RINV11": {
@@ -2702,7 +3713,10 @@
    "cota": 97.8,
    "dividendo": 1.1,
    "dataDividendo": "2026-11-16",
-   "media12m": 1.1345,
+   "media12m": 1.127,
+   "media3a": 1.0703,
+   "media5a": 1.104,
+   "historicoMeses": 45,
    "fonte": "Yahoo Finance"
   },
   "RMBS11": {
@@ -2710,7 +3724,10 @@
    "cota": 6.99,
    "dividendo": 0.0945,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.1049,
+   "media12m": 0.0953,
+   "media3a": 0.0953,
+   "media5a": 0.0953,
+   "historicoMeses": 11,
    "fonte": "Yahoo Finance"
   },
   "RNGO11": {
@@ -2719,14 +3736,20 @@
    "dividendo": 0.52,
    "dataDividendo": "2026-12-01",
    "media12m": 0.4867,
+   "media3a": 0.4042,
+   "media5a": 0.3847,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "ROOF11": {
    "nome": "Fundo De Investimento Imobiliario Rooftop I",
    "cota": 247.97,
-   "dividendo": 54.197,
-   "dataDividendo": "2026-09-23",
-   "media12m": 31.9375,
+   "dividendo": 9.678,
+   "dataDividendo": "2026-03-06",
+   "media12m": 0.8065,
+   "media3a": 2.4554,
+   "media5a": 1.6937,
+   "historicoMeses": 56,
    "fonte": "Yahoo Finance"
   },
   "RRES11": {
@@ -2734,7 +3757,10 @@
    "cota": 10.25,
    "dividendo": 0.17,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.1689,
+   "media12m": 0.1971,
+   "media3a": 0.1971,
+   "media5a": 0.1971,
+   "historicoMeses": 6,
    "fonte": "Yahoo Finance"
   },
   "RSPD11": {
@@ -2742,7 +3768,10 @@
    "cota": 673.7,
    "dividendo": 40.2655,
    "dataDividendo": "2026-11-03",
-   "media12m": 49.2368,
+   "media12m": 11.9958,
+   "media3a": 8.5708,
+   "media5a": 8.2442,
+   "historicoMeses": 85,
    "fonte": "Yahoo Finance"
   },
   "RURA11": {
@@ -2750,7 +3779,10 @@
    "cota": 7.3,
    "dividendo": 0.1,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.108,
+   "media12m": 0.099,
+   "media3a": 0.0972,
+   "media5a": 0.1003,
+   "historicoMeses": 57,
    "fonte": "Yahoo Finance"
   },
   "RZAG11": {
@@ -2758,7 +3790,10 @@
    "cota": 7.69,
    "dividendo": 0.125,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.125,
+   "media12m": 0.1146,
+   "media3a": 0.115,
+   "media5a": 0.117,
+   "historicoMeses": 62,
    "fonte": "Yahoo Finance"
   },
   "RZAK11": {
@@ -2766,7 +3801,10 @@
    "cota": 67.99,
    "dividendo": 1.05,
    "dataDividendo": "2026-11-17",
-   "media12m": 1.0682,
+   "media12m": 1.0708,
+   "media3a": 1.0769,
+   "media5a": 1.0769,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "RZAT11": {
@@ -2774,15 +3812,21 @@
    "cota": 77.8,
    "dividendo": 1,
    "dataDividendo": "2026-11-17",
-   "media12m": 1.2182,
+   "media12m": 1.1875,
+   "media3a": 1.07,
+   "media5a": 1.07,
+   "historicoMeses": 20,
    "fonte": "Yahoo Finance"
   },
   "RZEO11": {
    "nome": "Riza Eos Fundo De Investimento Nas Cadeias Produtivas Agroindustriais Fiagro Imobiliario",
    "cota": 125,
-   "dividendo": 20.62,
-   "dataDividendo": "2026-08-17",
-   "media12m": 11.1267,
+   "dividendo": 8,
+   "dataDividendo": "2026-06-16",
+   "media12m": 1.38,
+   "media3a": 1.1125,
+   "media5a": 1.1125,
+   "historicoMeses": 32,
    "fonte": "Yahoo Finance"
   },
   "RZLC11": {
@@ -2790,7 +3834,10 @@
    "cota": 1012.16,
    "dividendo": 11.5776,
    "dataDividendo": "2026-11-06",
-   "media12m": 12.0728,
+   "media12m": 11.0667,
+   "media3a": 11.2484,
+   "media5a": 11.2484,
+   "historicoMeses": 27,
    "fonte": "Yahoo Finance"
   },
   "RZTR11": {
@@ -2799,6 +3846,9 @@
    "dividendo": 0.85,
    "dataDividendo": "2026-12-01",
    "media12m": 0.9333,
+   "media3a": 0.9897,
+   "media5a": 0.9897,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "RZZI11": {
@@ -2806,7 +3856,10 @@
    "cota": 1300,
    "dividendo": 9.2,
    "dataDividendo": "2026-11-16",
-   "media12m": 7.1166,
+   "media12m": 6.8903,
+   "media3a": 5.9059,
+   "media5a": 5.9059,
+   "historicoMeses": 14,
    "fonte": "Yahoo Finance"
   },
   "RZZR11": {
@@ -2814,7 +3867,10 @@
    "cota": 128.97,
    "dividendo": 1.237,
    "dataDividendo": "2026-11-13",
-   "media12m": 1.2312,
+   "media12m": 1.229,
+   "media3a": 1.1526,
+   "media5a": 1.1526,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "RZZV11": {
@@ -2822,7 +3878,10 @@
    "cota": 1050,
    "dividendo": 8.3,
    "dataDividendo": "2026-11-16",
-   "media12m": 7.9464,
+   "media12m": 7.8858,
+   "media3a": 7.1172,
+   "media5a": 7.1172,
+   "historicoMeses": 23,
    "fonte": "Yahoo Finance"
   },
   "SAIC11": {
@@ -2831,6 +3890,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 99,
    "fonte": "Yahoo Finance"
   },
   "SAPI11": {
@@ -2839,14 +3901,20 @@
    "dividendo": 0.1,
    "dataDividendo": "2026-12-01",
    "media12m": 0.1165,
+   "media3a": 0.1036,
+   "media5a": 0.1008,
+   "historicoMeses": 38,
    "fonte": "Yahoo Finance"
   },
   "SARE11": {
    "nome": "Santander Renda De Alugueis Fundo Investimento Imobiliarios",
    "cota": 4.75,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.026,
+   "dataDividendo": "2025-07-01",
    "media12m": 0,
+   "media3a": 0.0148,
+   "media5a": 0.0297,
+   "historicoMeses": 83,
    "fonte": "Yahoo Finance"
   },
   "SCPF11": {
@@ -2854,7 +3922,10 @@
    "cota": 2.65,
    "dividendo": 0.04,
    "dataDividendo": "2026-07-07",
-   "media12m": 0.029,
+   "media12m": 0.0048,
+   "media3a": 0.0037,
+   "media5a": 0.0088,
+   "historicoMeses": 124,
    "fonte": "Yahoo Finance"
   },
   "SEED11": {
@@ -2863,6 +3934,9 @@
    "dividendo": 1.04,
    "dataDividendo": "2026-12-01",
    "media12m": 0.9717,
+   "media3a": 0.9264,
+   "media5a": 0.9366,
+   "historicoMeses": 56,
    "fonte": "Yahoo Finance"
   },
   "SEQR11": {
@@ -2870,7 +3944,10 @@
    "cota": 55.6,
    "dividendo": 0.6003,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.5867,
+   "media12m": 0.5863,
+   "media3a": 0.5878,
+   "media5a": 0.5878,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "SHPH11": {
@@ -2879,6 +3956,9 @@
    "dividendo": 4.5,
    "dataDividendo": "2026-12-01",
    "media12m": 5.375,
+   "media3a": 5.6631,
+   "media5a": 4.719,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "SHPP11": {
@@ -2886,7 +3966,10 @@
    "cota": 10.87,
    "dividendo": 0.06,
    "dataDividendo": "2026-11-17",
-   "media12m": 0.0539,
+   "media12m": 0.0534,
+   "media3a": 0.0585,
+   "media5a": 0.0585,
+   "historicoMeses": 17,
    "fonte": "Yahoo Finance"
   },
   "SJAU11": {
@@ -2895,6 +3978,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 56,
    "fonte": "Yahoo Finance"
   },
   "SMRE11": {
@@ -2903,6 +3989,9 @@
    "dividendo": 1,
    "dataDividendo": "2026-12-01",
    "media12m": 1.0132,
+   "media3a": 1.0298,
+   "media5a": 1.0298,
+   "historicoMeses": 30,
    "fonte": "Yahoo Finance"
   },
   "SNAG11": {
@@ -2910,7 +3999,10 @@
    "cota": 9.57,
    "dividendo": 0.12,
    "dataDividendo": "2026-11-16",
-   "media12m": 0.1309,
+   "media12m": 0.1308,
+   "media3a": 0.1154,
+   "media5a": 0.1024,
+   "historicoMeses": 52,
    "fonte": "Yahoo Finance"
   },
   "SNCI11": {
@@ -2919,6 +4011,9 @@
    "dividendo": 1,
    "dataDividendo": "2026-11-16",
    "media12m": 1,
+   "media3a": 0.9875,
+   "media5a": 0.9952,
+   "historicoMeses": 58,
    "fonte": "Yahoo Finance"
   },
   "SNEL11": {
@@ -2927,6 +4022,9 @@
    "dividendo": 0.1,
    "dataDividendo": "2026-11-16",
    "media12m": 0.1,
+   "media3a": 0.091,
+   "media5a": 0.091,
+   "historicoMeses": 36,
    "fonte": "Yahoo Finance"
   },
   "SNFF11": {
@@ -2934,7 +4032,10 @@
    "cota": 74,
    "dividendo": 3.0237,
    "dataDividendo": "2026-11-19",
-   "media12m": 1.3247,
+   "media12m": 1.1039,
+   "media3a": 1.1039,
+   "media5a": 1.1039,
+   "historicoMeses": 6,
    "fonte": "Yahoo Finance"
   },
   "SNFZ11": {
@@ -2943,6 +4044,9 @@
    "dividendo": 0.1,
    "dataDividendo": "2026-11-16",
    "media12m": 0.1,
+   "media3a": 0.082,
+   "media5a": 0.082,
+   "historicoMeses": 28,
    "fonte": "Yahoo Finance"
   },
   "SNME11": {
@@ -2950,7 +4054,10 @@
    "cota": 8.77,
    "dividendo": 0.1,
    "dataDividendo": "2026-11-16",
-   "media12m": 0.12,
+   "media12m": 0.1225,
+   "media3a": 0.1093,
+   "media5a": 0.1093,
+   "historicoMeses": 36,
    "fonte": "Yahoo Finance"
   },
   "SOFF11": {
@@ -2959,6 +4066,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 6,
    "fonte": "Yahoo Finance"
   },
   "SOLR11": {
@@ -2967,6 +4077,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "SPDE11": {
@@ -2974,7 +4087,10 @@
    "cota": 1266.67,
    "dividendo": 78.95,
    "dataDividendo": "2026-12-01",
-   "media12m": 44.8775,
+   "media12m": 30.3525,
+   "media3a": 19.8293,
+   "media5a": 19.8293,
+   "historicoMeses": 29,
    "fonte": "Yahoo Finance"
   },
   "SPMO11": {
@@ -2983,6 +4099,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 5,
    "fonte": "Yahoo Finance"
   },
   "SPTW11": {
@@ -2990,7 +4109,10 @@
    "cota": 21.87,
    "dividendo": 0.45,
    "dataDividendo": "2026-10-01",
-   "media12m": 0.505,
+   "media12m": 0.4208,
+   "media3a": 0.4286,
+   "media5a": 0.4042,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "SPXS11": {
@@ -2998,7 +4120,10 @@
    "cota": 7.27,
    "dividendo": 0.102,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.0979,
+   "media12m": 0.0988,
+   "media3a": 0.0988,
+   "media5a": 0.0946,
+   "historicoMeses": 52,
    "fonte": "Yahoo Finance"
   },
   "STRX11": {
@@ -3006,7 +4131,10 @@
    "cota": 141.96,
    "dividendo": 0.8,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.8,
+   "media12m": 0.0889,
+   "media3a": 0.0889,
+   "media5a": 0.0889,
+   "historicoMeses": 9,
    "fonte": "Yahoo Finance"
   },
   "STRY11": {
@@ -3015,6 +4143,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 1,
    "fonte": "Yahoo Finance"
   },
   "TCIN11": {
@@ -3022,7 +4153,10 @@
    "cota": 145.92,
    "dividendo": 2.67,
    "dataDividendo": "2026-11-10",
-   "media12m": 2.67,
+   "media12m": 0.2225,
+   "media3a": 0.2054,
+   "media5a": 0.2054,
+   "historicoMeses": 13,
    "fonte": "Yahoo Finance"
   },
   "TELM11": {
@@ -3030,7 +4164,10 @@
    "cota": 9.7,
    "dividendo": 0.09,
    "dataDividendo": "2026-11-13",
-   "media12m": 0.1397,
+   "media12m": 0.1505,
+   "media3a": 0.1233,
+   "media5a": 0.1233,
+   "historicoMeses": 23,
    "fonte": "Yahoo Finance"
   },
   "TEPP11": {
@@ -3039,6 +4176,9 @@
    "dividendo": 0.068,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0959,
+   "media3a": 0.0899,
+   "media5a": 0.072,
+   "historicoMeses": 79,
    "fonte": "Yahoo Finance"
   },
   "TGAR11": {
@@ -3047,6 +4187,9 @@
    "dividendo": 0.48,
    "dataDividendo": "2026-12-01",
    "media12m": 0.6975,
+   "media3a": 0.9872,
+   "media5a": 1.0891,
+   "historicoMeses": 111,
    "fonte": "Yahoo Finance"
   },
   "TJKB11": {
@@ -3054,7 +4197,10 @@
    "cota": 254.1,
    "dividendo": 2.9,
    "dataDividendo": "2026-11-18",
-   "media12m": 2.8364,
+   "media12m": 2.8417,
+   "media3a": 2.7471,
+   "media5a": 2.7471,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "TMPS11": {
@@ -3062,7 +4208,10 @@
    "cota": 62.57,
    "dividendo": 0.62,
    "dataDividendo": "2026-12-01",
-   "media12m": 2.2008,
+   "media12m": 0.8008,
+   "media3a": 0.8889,
+   "media5a": 0.881,
+   "historicoMeses": 41,
    "fonte": "Yahoo Finance"
   },
   "TOPP11": {
@@ -3070,7 +4219,10 @@
    "cota": 61,
    "dividendo": 0.45,
    "dataDividendo": "2026-11-16",
-   "media12m": 0.7436,
+   "media12m": 0.7517,
+   "media3a": 0.7608,
+   "media5a": 0.7608,
+   "historicoMeses": 26,
    "fonte": "Yahoo Finance"
   },
   "TORD11": {
@@ -3078,7 +4230,10 @@
    "cota": 0.92,
    "dividendo": 0.007,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.0061,
+   "media12m": 0.0064,
+   "media3a": 0.0064,
+   "media5a": 0.004,
+   "historicoMeses": 58,
    "fonte": "Yahoo Finance"
   },
   "TRBL11": {
@@ -3087,6 +4242,9 @@
    "dividendo": 0.44,
    "dataDividendo": "2026-12-01",
    "media12m": 0.78,
+   "media3a": 0.7258,
+   "media5a": 0.7253,
+   "historicoMeses": 40,
    "fonte": "Yahoo Finance"
   },
   "TRCO11": {
@@ -3094,15 +4252,21 @@
    "cota": 10.2,
    "dividendo": 0.0123,
    "dataDividendo": "2026-01-13",
-   "media12m": 0.0123,
+   "media12m": 0.001,
+   "media3a": 0.001,
+   "media5a": 0.001,
+   "historicoMeses": 12,
    "fonte": "Yahoo Finance"
   },
   "TRNT11": {
    "nome": "Fundo de Investimento Imobiliário - FII Torre Norte",
    "cota": 120,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.07,
+   "dataDividendo": "2024-06-14",
    "media12m": 0,
+   "media3a": 0.0353,
+   "media5a": 0.1484,
+   "historicoMeses": 246,
    "fonte": "Yahoo Finance"
   },
   "TRXB11": {
@@ -3111,6 +4275,9 @@
    "dividendo": 1,
    "dataDividendo": "2026-12-01",
    "media12m": 2.325,
+   "media3a": 1.9838,
+   "media5a": 1.9838,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "TRXF11": {
@@ -3119,6 +4286,9 @@
    "dividendo": 0.93,
    "dataDividendo": "2026-12-01",
    "media12m": 0.9833,
+   "media3a": 0.9995,
+   "media5a": 0.9053,
+   "historicoMeses": 82,
    "fonte": "Yahoo Finance"
   },
   "TRXY11": {
@@ -3127,6 +4297,9 @@
    "dividendo": 0.11,
    "dataDividendo": "2026-12-01",
    "media12m": 0.1131,
+   "media3a": 0.1105,
+   "media5a": 0.1105,
+   "historicoMeses": 23,
    "fonte": "Yahoo Finance"
   },
   "TSER11": {
@@ -3135,14 +4308,20 @@
    "dividendo": 1.6698,
    "dataDividendo": "2026-12-01",
    "media12m": 1.4634,
+   "media3a": 1.1704,
+   "media5a": 1.1704,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "TSNC11": {
    "nome": "Transinc Fundo",
    "cota": 58.9,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.626,
+   "dataDividendo": "2023-02-15",
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0.0626,
+   "historicoMeses": 50,
    "fonte": "Yahoo Finance"
   },
   "TVRI11": {
@@ -3151,6 +4330,9 @@
    "dividendo": 1.05,
    "dataDividendo": "2026-12-01",
    "media12m": 1.05,
+   "media3a": 1.0178,
+   "media5a": 1.0149,
+   "historicoMeses": 37,
    "fonte": "Yahoo Finance"
   },
   "URHF11": {
@@ -3159,6 +4341,9 @@
    "dividendo": 1,
    "dataDividendo": "2026-12-01",
    "media12m": 1.0033,
+   "media3a": 1.1626,
+   "media5a": 1.1626,
+   "historicoMeses": 29,
    "fonte": "Yahoo Finance"
   },
   "URPR11": {
@@ -3167,6 +4352,9 @@
    "dividendo": 0.3,
    "dataDividendo": "2026-12-01",
    "media12m": 0.3158,
+   "media3a": 0.6388,
+   "media5a": 0.6388,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "VCRA11": {
@@ -3174,7 +4362,10 @@
    "cota": 45.94,
    "dividendo": 0.85,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.9064,
+   "media12m": 0.8308,
+   "media3a": 0.9281,
+   "media5a": 1.0492,
+   "historicoMeses": 53,
    "fonte": "Yahoo Finance"
   },
   "VCRI11": {
@@ -3183,6 +4374,9 @@
    "dividendo": 0.09,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0921,
+   "media3a": 0.0896,
+   "media5a": 0.0916,
+   "historicoMeses": 47,
    "fonte": "Yahoo Finance"
   },
   "VCRR11": {
@@ -3191,6 +4385,9 @@
    "dividendo": 0.44,
    "dataDividendo": "2026-12-01",
    "media12m": 0.4392,
+   "media3a": 0.5339,
+   "media5a": 0.5784,
+   "historicoMeses": 58,
    "fonte": "Yahoo Finance"
   },
   "VERE11": {
@@ -3198,7 +4395,10 @@
    "cota": 445.76,
    "dividendo": 3,
    "dataDividendo": "2026-12-01",
-   "media12m": 4.064,
+   "media12m": 3.3867,
+   "media3a": 2.8247,
+   "media5a": 2.5827,
+   "historicoMeses": 86,
    "fonte": "Yahoo Finance"
   },
   "VGHF11": {
@@ -3207,6 +4407,9 @@
    "dividendo": 0.055,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0646,
+   "media3a": 0.0769,
+   "media5a": 0.0769,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "VGIA11": {
@@ -3214,15 +4417,21 @@
    "cota": 8.31,
    "dividendo": 0.12,
    "dataDividendo": "2026-11-13",
-   "media12m": 0.1318,
+   "media12m": 0.1325,
+   "media3a": 0.1221,
+   "media5a": 0.1278,
+   "historicoMeses": 60,
    "fonte": "Yahoo Finance"
   },
   "VGII11": {
    "nome": "Valora Cri Infra II Fundo De Investimento Imobiliario De Responsabilidade Limitada",
    "cota": 64.06,
-   "dividendo": 5.8,
-   "dataDividendo": "2026-07-28",
-   "media12m": 2.4429,
+   "dividendo": 1.87,
+   "dataDividendo": "2026-04-24",
+   "media12m": 0.3658,
+   "media3a": 0.7717,
+   "media5a": 0.7717,
+   "historicoMeses": 35,
    "fonte": "Yahoo Finance"
   },
   "VGIP11": {
@@ -3230,7 +4439,10 @@
    "cota": 63.73,
    "dividendo": 0.55,
    "dataDividendo": "2026-11-13",
-   "media12m": 0.8427,
+   "media12m": 0.8492,
+   "media3a": 0.8814,
+   "media5a": 0.8193,
+   "historicoMeses": 81,
    "fonte": "Yahoo Finance"
   },
   "VGIR11": {
@@ -3238,7 +4450,10 @@
    "cota": 8.54,
    "dividendo": 0.119,
    "dataDividendo": "2026-11-13",
-   "media12m": 0.1245,
+   "media12m": 0.1249,
+   "media3a": 0.117,
+   "media5a": 0.1093,
+   "historicoMeses": 100,
    "fonte": "Yahoo Finance"
   },
   "VGRH11": {
@@ -3247,6 +4462,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": null,
    "fonte": "Yahoo Finance"
   },
   "VGRI11": {
@@ -3255,6 +4473,9 @@
    "dividendo": 0.075,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0862,
+   "media3a": 0.1177,
+   "media5a": 0.1177,
+   "historicoMeses": 32,
    "fonte": "Yahoo Finance"
   },
   "VHFA11": {
@@ -3262,7 +4483,10 @@
    "cota": 9.92,
    "dividendo": 0.11,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.2127,
+   "media12m": 0.1267,
+   "media3a": 0.1191,
+   "media5a": 0.1191,
+   "historicoMeses": 22,
    "fonte": "Yahoo Finance"
   },
   "VIFI11": {
@@ -3271,6 +4495,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 13,
    "fonte": "Yahoo Finance"
   },
   "VILG11": {
@@ -3279,6 +4506,9 @@
    "dividendo": 0.81,
    "dataDividendo": "2026-12-01",
    "media12m": 0.8108,
+   "media3a": 0.7044,
+   "media5a": 0.652,
+   "historicoMeses": 93,
    "fonte": "Yahoo Finance"
   },
   "VIML11": {
@@ -3286,7 +4516,10 @@
    "cota": 51.97,
    "dividendo": 0.2852,
    "dataDividendo": "2026-11-23",
-   "media12m": 0.3919,
+   "media12m": 0.3874,
+   "media3a": 0.4319,
+   "media5a": 0.423,
+   "historicoMeses": 40,
    "fonte": "Yahoo Finance"
   },
   "VINO11": {
@@ -3295,6 +4528,9 @@
    "dividendo": 0.045,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0427,
+   "media3a": 0.0504,
+   "media5a": 0.0516,
+   "historicoMeses": 84,
    "fonte": "Yahoo Finance"
   },
   "VISC11": {
@@ -3303,14 +4539,20 @@
    "dividendo": 0.84,
    "dataDividendo": "2026-12-01",
    "media12m": 0.8375,
+   "media3a": 0.8311,
+   "media5a": 0.7687,
+   "historicoMeses": 109,
    "fonte": "Yahoo Finance"
   },
   "VIUR11": {
    "nome": "Vinci Imoveis Urbanos Fundo De Investimento Imobiliario",
    "cota": 2.38,
-   "dividendo": 0.2629,
-   "dataDividendo": "2026-04-09",
-   "media12m": 0.1862,
+   "dividendo": 0.089,
+   "dataDividendo": "2026-01-02",
+   "media12m": 0.0074,
+   "media3a": 0.0481,
+   "media5a": 0.0481,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "VJFD11": {
@@ -3319,6 +4561,9 @@
    "dividendo": 0.88,
    "dataDividendo": "2026-12-01",
    "media12m": 0.9717,
+   "media3a": 0.8704,
+   "media5a": 0.8704,
+   "historicoMeses": 26,
    "fonte": "Yahoo Finance"
   },
   "VOTS11": {
@@ -3327,6 +4572,9 @@
    "dividendo": 1.2,
    "dataDividendo": "2026-12-01",
    "media12m": 1.1608,
+   "media3a": 0.8733,
+   "media5a": 0.8797,
+   "historicoMeses": 101,
    "fonte": "Yahoo Finance"
   },
   "VPSI11": {
@@ -3335,6 +4583,9 @@
    "dividendo": 0.2727,
    "dataDividendo": "2026-12-01",
    "media12m": 0.2723,
+   "media3a": 0.25,
+   "media5a": 0.25,
+   "historicoMeses": 30,
    "fonte": "Yahoo Finance"
   },
   "VRTA11": {
@@ -3343,6 +4594,9 @@
    "dividendo": 0.85,
    "dataDividendo": "2026-12-01",
    "media12m": 0.85,
+   "media3a": 0.8472,
+   "media5a": 0.822,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "VRTM11": {
@@ -3351,6 +4605,9 @@
    "dividendo": 0.08,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0892,
+   "media3a": 0.0891,
+   "media5a": 0.0899,
+   "historicoMeses": 36,
    "fonte": "Yahoo Finance"
   },
   "VSHO11": {
@@ -3359,6 +4616,9 @@
    "dividendo": 1.5,
    "dataDividendo": "2026-12-01",
    "media12m": 0.9192,
+   "media3a": 0.7442,
+   "media5a": 0.6765,
+   "historicoMeses": 95,
    "fonte": "Yahoo Finance"
   },
   "VSLH11": {
@@ -3366,7 +4626,10 @@
    "cota": 1.31,
    "dividendo": 0.02,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.0257,
+   "media12m": 0.026,
+   "media3a": 0.0309,
+   "media5a": 0.0309,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "VTLT11": {
@@ -3375,6 +4638,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 9,
    "fonte": "Yahoo Finance"
   },
   "VTOT11": {
@@ -3382,7 +4648,10 @@
    "cota": 60.88,
    "dividendo": 0.85,
    "dataDividendo": "2026-11-16",
-   "media12m": 0.85,
+   "media12m": 0.425,
+   "media3a": 0.425,
+   "media5a": 0.425,
+   "historicoMeses": 2,
    "fonte": "Yahoo Finance"
   },
   "VTPL11": {
@@ -3390,7 +4659,10 @@
    "cota": 65.9,
    "dividendo": 0.5,
    "dataDividendo": "2026-11-12",
-   "media12m": 0.5422,
+   "media12m": 0.5019,
+   "media3a": 0.354,
+   "media5a": 0.354,
+   "historicoMeses": 29,
    "fonte": "Yahoo Finance"
   },
   "VVCR11": {
@@ -3398,7 +4670,10 @@
    "cota": 8.39,
    "dividendo": 0.08,
    "dataDividendo": "2026-11-19",
-   "media12m": 0.1025,
+   "media12m": 0.1023,
+   "media3a": 0.0956,
+   "media5a": 0.1198,
+   "historicoMeses": 103,
    "fonte": "Yahoo Finance"
   },
   "VVDI11": {
@@ -3406,7 +4681,10 @@
    "cota": 10,
    "dividendo": 0.11,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.1098,
+   "media12m": 0.0823,
+   "media3a": 0.0823,
+   "media5a": 0.0823,
+   "historicoMeses": 4,
    "fonte": "Yahoo Finance"
   },
   "VVMR11": {
@@ -3414,7 +4692,10 @@
    "cota": 78.13,
    "dividendo": 5.8,
    "dataDividendo": "2026-11-06",
-   "media12m": 3.12,
+   "media12m": 1.56,
+   "media3a": 0.8282,
+   "media5a": 0.8282,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "VVRI11": {
@@ -3422,7 +4703,10 @@
    "cota": 7.94,
    "dividendo": 0.035,
    "dataDividendo": "2026-11-19",
-   "media12m": 0.028,
+   "media12m": 0.0256,
+   "media3a": 0.0639,
+   "media5a": 0.0695,
+   "historicoMeses": 43,
    "fonte": "Yahoo Finance"
   },
   "VXXV11": {
@@ -3431,6 +4715,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "WHGR11": {
@@ -3439,6 +4726,9 @@
    "dividendo": 0.1,
    "dataDividendo": "2026-12-01",
    "media12m": 0.1,
+   "media3a": 0.0981,
+   "media5a": 0.0977,
+   "historicoMeses": 53,
    "fonte": "Yahoo Finance"
   },
   "WPLZ11": {
@@ -3447,6 +4737,9 @@
    "dividendo": 0.37,
    "dataDividendo": "2026-12-01",
    "media12m": 0.37,
+   "media3a": 0.3881,
+   "media5a": 0.3861,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "WTSP11": {
@@ -3454,7 +4747,10 @@
    "cota": 60,
    "dividendo": 0.8,
    "dataDividendo": "2026-11-17",
-   "media12m": 0.5273,
+   "media12m": 0.5292,
+   "media3a": 0.3719,
+   "media5a": 0.275,
+   "historicoMeses": 99,
    "fonte": "Yahoo Finance"
   },
   "XLPR11": {
@@ -3462,7 +4758,10 @@
    "cota": 74,
    "dividendo": 0.3897,
    "dataDividendo": "2026-12-01",
-   "media12m": 0.5782,
+   "media12m": 0.4818,
+   "media3a": 0.6706,
+   "media5a": 0.6706,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "XPCA11": {
@@ -3471,6 +4770,9 @@
    "dividendo": 0.09,
    "dataDividendo": "2026-12-01",
    "media12m": 0.1033,
+   "media3a": 0.0979,
+   "media5a": 0.1072,
+   "historicoMeses": 61,
    "fonte": "Yahoo Finance"
   },
   "XPCI11": {
@@ -3479,14 +4781,20 @@
    "dividendo": 0.85,
    "dataDividendo": "2026-12-01",
    "media12m": 0.88,
+   "media3a": 0.8806,
+   "media5a": 0.8558,
+   "historicoMeses": 84,
    "fonte": "Yahoo Finance"
   },
   "XPCM11": {
    "nome": "XP Corporate Macaé Fundo de Investimento Imobiliário - FII",
    "cota": 6.65,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.0197,
+   "dataDividendo": "2024-01-02",
    "media12m": 0,
+   "media3a": 0.0005,
+   "media5a": 0.0423,
+   "historicoMeses": 148,
    "fonte": "Yahoo Finance"
   },
   "XPIN11": {
@@ -3494,7 +4802,10 @@
    "cota": 62.04,
    "dividendo": 0.322,
    "dataDividendo": "2026-11-18",
-   "media12m": 0.8655,
+   "media12m": 0.7199,
+   "media3a": 0.7064,
+   "media5a": 0.6465,
+   "historicoMeses": 78,
    "fonte": "Yahoo Finance"
   },
   "XPLG11": {
@@ -3503,6 +4814,9 @@
    "dividendo": 0.82,
    "dataDividendo": "2026-12-01",
    "media12m": 0.82,
+   "media3a": 0.7839,
+   "media5a": 0.7156,
+   "historicoMeses": 78,
    "fonte": "Yahoo Finance"
   },
   "XPML11": {
@@ -3510,7 +4824,10 @@
    "cota": 89.1,
    "dividendo": 0.8,
    "dataDividendo": "2026-11-18",
-   "media12m": 0.9118,
+   "media12m": 0.9125,
+   "media3a": 0.9153,
+   "media5a": 0.8157,
+   "historicoMeses": 78,
    "fonte": "Yahoo Finance"
   },
   "XPSF11": {
@@ -3519,14 +4836,20 @@
    "dividendo": 0.07,
    "dataDividendo": "2026-12-01",
    "media12m": 0.07,
+   "media3a": 0.0688,
+   "media5a": 0.0673,
+   "historicoMeses": 82,
    "fonte": "Yahoo Finance"
   },
   "YUFI11": {
    "nome": "Yuca Fundo De Investimento Imobiliario",
    "cota": 15,
-   "dividendo": 0,
-   "dataDividendo": null,
+   "dividendo": 0.1716,
+   "dataDividendo": "2025-05-02",
    "media12m": 0,
+   "media3a": 0.0987,
+   "media5a": 0.0987,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   },
   "ZAGH11": {
@@ -3534,7 +4857,10 @@
    "cota": 6,
    "dividendo": 0.05,
    "dataDividendo": "2026-11-10",
-   "media12m": 0.0517,
+   "media12m": 0.0524,
+   "media3a": 0.0578,
+   "media5a": 0.0578,
+   "historicoMeses": 32,
    "fonte": "Yahoo Finance"
   },
   "ZAVC11": {
@@ -3543,6 +4869,9 @@
    "dividendo": 0.13,
    "dataDividendo": "2026-12-01",
    "media12m": 0.1267,
+   "media3a": 0.1241,
+   "media5a": 0.1241,
+   "historicoMeses": 32,
    "fonte": "Yahoo Finance"
   },
   "ZAVI11": {
@@ -3551,6 +4880,9 @@
    "dividendo": 0.11,
    "dataDividendo": "2026-12-01",
    "media12m": 0.1158,
+   "media3a": 0.1155,
+   "media5a": 0.1171,
+   "historicoMeses": 49,
    "fonte": "Yahoo Finance"
   },
   "ZIFI11": {
@@ -3559,6 +4891,9 @@
    "dividendo": 0,
    "dataDividendo": null,
    "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 34,
    "fonte": "Yahoo Finance"
   }
  }
