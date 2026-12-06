@@ -1,6 +1,6 @@
 # Simulador de Investimento em FII
 
-Página única (`index.html`), publicada no GitHub Pages. Digite o código do fundo, clique em **Buscar cotação**, informe aportes e tempo, e veja o patrimônio e os dividendos ao final.
+Página única (`index.html`), publicada no GitHub Pages. Digite o código do fundo, informe aportes e tempo, e veja o patrimônio e os dividendos ao final.
 
 ## De onde vêm a cotação e o dividendo (sem brapi, sem servidor)
 
@@ -14,4 +14,4 @@ Ao digitar parte do código ou do nome, a página mostra os FIIs de `data/fiis.j
 
 ## Simulação
 
-Compra só cotas inteiras; o troco fica guardado e entra na compra do mês seguinte. Dividendos são reinvestidos todo mês. Cotação e dividendo ficam constantes no período. Não é recomendação de investimento.
+Mês 1: só o aporte inicial. A partir do mês 2: recebe os dividendos das cotas do mês anterior e faz o aporte mensal, reinvestindo tudo. Compra só cotas inteiras; o troco fica guardado para o mês seguinte. Cotação e dividendo ficam constantes no período. Não é recomendação de investimento.

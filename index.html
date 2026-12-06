@@ -105,7 +105,6 @@
         .sugestoes .nome { font-size: 12px; color: #555; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
         .sugestoes .preco { font-size: 12px; color: #333; flex: 0 0 auto; }
         .sugestoes mark { background: #fff3a8; color: inherit; padding: 0; }
-        .busca-row button { flex: 0 0 auto; padding: 10px 14px; font-size: 14px; }
         button:disabled { opacity: .6; cursor: wait; }
         .status { font-size: 13px; margin-top: 6px; min-height: 1em; color: #555; }
         .status.ok { color: #1e7e34; }
@@ -149,7 +148,6 @@
                         <input type="text" id="nomeFundo" name="nomeFundo" maxlength="60" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="lista-sugestoes" placeholder="Comece a digitar..." required>
                         <ul id="lista-sugestoes" class="sugestoes" role="listbox" hidden></ul>
                     </div>
-                    <button type="button" id="btn-buscar">Buscar cotação</button>
                 </div>
                 <div id="status-busca" class="status"></div>
             </div>
@@ -305,7 +303,6 @@
                 return false;
             }
 
-            $('btn-buscar').disabled = true;
             setStatus(`Buscando cotação e dividendo de ${ticker}...`);
             try {
                 let d = await buscarNoArquivo(ticker);
@@ -328,11 +325,9 @@
                 ultimoTickerBuscado = ticker;
                 return true;
             } finally {
-                $('btn-buscar').disabled = false;
             }
         }
 
-        $('btn-buscar').addEventListener('click', buscarCotacao);
         // ================= Sugestões enquanto digita =================
         // A lista vem de data/fiis.json (todos os FIIs negociados, com cotação), sem banco de dados.
         const semAcento = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -408,7 +403,12 @@
 
         $('nomeFundo').addEventListener('input', () => { ultimoTickerBuscado = null; mostrarSugestoes(); });
         $('nomeFundo').addEventListener('focus', () => { if ($('nomeFundo').value.trim() && !ultimoTickerBuscado) mostrarSugestoes(); });
-        $('nomeFundo').addEventListener('blur', () => setTimeout(fecharSugestoes, 150));
+        $('nomeFundo').addEventListener('blur', () => setTimeout(() => {
+            fecharSugestoes();
+            // Digitou o código completo e saiu do campo: busca sozinho
+            const t = $('nomeFundo').value.trim().toUpperCase();
+            if (/^[A-Z]{4}\d{1,2}[A-Z]?$/.test(t) && t !== ultimoTickerBuscado) buscarCotacao();
+        }, 150));
         $('lista-sugestoes').addEventListener('mousedown', (e) => {
             e.preventDefault(); // não tira o foco do campo
             const li = e.target.closest('li[data-i]');
@@ -432,23 +432,28 @@
         // ================= Simulação =================
         // Compra só cotas inteiras. O troco fica guardado e entra na compra do mês seguinte.
         // Cotação e dividendo ficam constantes durante todo o período.
+        // Mês 1: só o aporte inicial (compra das primeiras cotas).
+        // A partir do mês 2: recebe os dividendos das cotas do mês anterior e faz o aporte mensal.
+        // Compra só cotas inteiras; o troco fica guardado para o mês seguinte.
+        // Cotação e dividendo ficam constantes durante todo o período.
         function simular(dados, detalhado = false) {
             const { nomeFundo, valorCota, tempoInvestimento, aporteInicial, aporteMensal, dividendoMensal } = dados;
 
-            let totalCotas = Math.floor((aporteInicial + 1e-9) / valorCota);
-            let caixa = aporteInicial - totalCotas * valorCota;
+            let totalCotas = 0;
+            let caixa = 0;
             let dividendoAcumulado = 0;
-            let totalInvestido = aporteInicial;
+            let totalInvestido = 0;
             const resultadosMensais = [];
 
             for (let mes = 1; mes <= tempoInvestimento; mes++) {
-                // Dividendos do mês com as cotas que já tinha
+                const aporteDoMes = mes === 1 ? aporteInicial : aporteMensal;
+                // Dividendos pagos neste mês pelas cotas que já tinha (no mês 1 ainda não há)
                 const dividendoDoMes = totalCotas * dividendoMensal;
                 dividendoAcumulado += dividendoDoMes;
-                totalInvestido += aporteMensal;
+                totalInvestido += aporteDoMes;
 
-                // Reinveste: aporte + dividendos + troco do mês anterior
-                caixa += aporteMensal + dividendoDoMes;
+                // Compra cotas com aporte + dividendos + troco do mês anterior
+                caixa += aporteDoMes + dividendoDoMes;
                 const novasCotas = Math.floor((caixa + 1e-9) / valorCota);
                 totalCotas += novasCotas;
                 caixa = Math.max(0, caixa - novasCotas * valorCota);
@@ -456,10 +461,12 @@
                 if (detalhado) {
                     resultadosMensais.push({
                         mes,
+                        aporte: aporteDoMes,
+                        dividendoMensal: dividendoDoMes,
+                        novasCotas,
                         cotas: totalCotas,
                         patrimonio: totalCotas * valorCota + caixa,
-                        dividendosAcumulados: dividendoAcumulado,
-                        dividendoMensal: dividendoDoMes
+                        dividendosAcumulados: dividendoAcumulado
                     });
                 }
             }
@@ -496,10 +503,12 @@
                     <thead>
                         <tr>
                             <th>Mês</th>
+                            <th>Aporte do Mês (R$)</th>
+                            <th>Dividendos Recebidos no Mês (R$)</th>
+                            <th>Cotas Compradas</th>
                             <th>Total de Cotas</th>
                             <th>Patrimônio Acumulado (R$)</th>
                             <th>Dividendos Acumulados (R$)</th>
-                            <th>Dividendo Mensal (R$)</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -508,10 +517,12 @@
                 tabelaHTML += `
                     <tr>
                         <td>${item.mes}</td>
+                        <td>${moeda(item.aporte)}${item.mes === 1 ? ' <small>(inicial)</small>' : ''}</td>
+                        <td>${moeda(item.dividendoMensal)}</td>
+                        <td>${item.novasCotas.toLocaleString('pt-BR')}</td>
                         <td>${item.cotas.toLocaleString('pt-BR')}</td>
                         <td>${moeda(item.patrimonio)}</td>
                         <td>${moeda(item.dividendosAcumulados)}</td>
-                        <td>${moeda(item.dividendoMensal)}</td>
                     </tr>
                 `;
             });
@@ -540,7 +551,7 @@
         function validarDados(dados) {
             const { valorCota, tempoInvestimento, aporteInicial, aporteMensal } = dados;
             const erro = (msg) => { $('resultado').innerHTML = `<p class="error">${msg}</p>`; return false; };
-            if (!(valorCota > 0)) return erro('O valor da cota deve ser maior que zero. Clique em "Buscar cotação" ou digite o valor.');
+            if (!(valorCota > 0)) return erro('O valor da cota deve ser maior que zero. Escolha um fundo da lista ou digite o valor.');
             if (!(tempoInvestimento >= 1 && tempoInvestimento <= 600)) return erro('Informe um tempo entre 1 e 600 meses.');
             if (aporteInicial <= 0 && aporteMensal <= 0) return erro('Informe o aporte inicial e/ou o aporte mensal.');
             return true;
