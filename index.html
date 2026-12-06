@@ -284,17 +284,22 @@
                     const j = await fetchComTempo(proxy(yahoo), 9000);
                     const r = j && j.chart && j.chart.result && j.chart.result[0];
                     if (!r || !r.meta || !r.meta.regularMarketPrice) continue;
+                    const cotaAtual = r.meta.regularMarketPrice;
+                    // Ignora pagamentos acima de 8% da cota (amortizações)
                     const divs = Object.values((r.events && r.events.dividends) || {})
                         .map(d => ({ data: new Date(d.date * 1000).toISOString().slice(0, 10), valor: Number(d.amount) }))
-                        .filter(d => d.valor > 0)
+                        .filter(d => d.valor > 0 && d.valor <= 0.08 * cotaAtual)
                         .sort((a, b) => a.data.localeCompare(b.data));
                     const ultimo = divs[divs.length - 1];
+                    const inicio = r.meta.firstTradeDate ? r.meta.firstTradeDate * 1000 : (divs[0] ? new Date(divs[0].data).getTime() : null);
+                    const historicoMeses = inicio ? Math.max(1, Math.round((Date.now() - inicio) / (30.44 * 86400000))) : null;
+                    // Soma dos pagamentos do período / meses do período (ou do histórico, se menor)
                     const mediaAnos = (anos) => {
                         const corte = new Date(); corte.setFullYear(corte.getFullYear() - anos);
-                        const j = divs.filter(d => d.data >= corte.toISOString().slice(0, 10));
-                        return j.length ? j.reduce((s, d) => s + d.valor, 0) / j.length : 0;
+                        const j = divs.filter(d => d.data > corte.toISOString().slice(0, 10));
+                        const meses = Math.max(1, Math.min(anos * 12, historicoMeses || anos * 12));
+                        return j.length ? j.reduce((s, d) => s + d.valor, 0) / meses : 0;
                     };
-                    const inicio = r.meta.firstTradeDate ? r.meta.firstTradeDate * 1000 : (divs[0] ? new Date(divs[0].data).getTime() : null);
                     return {
                         nome: r.meta.longName || r.meta.shortName || ticker,
                         cota: r.meta.regularMarketPrice,
@@ -303,7 +308,7 @@
                         media12m: mediaAnos(1),
                         media3a: mediaAnos(3),
                         media5a: mediaAnos(5),
-                        historicoMeses: inicio ? Math.round((Date.now() - inicio) / (30.44 * 86400000)) : null,
+                        historicoMeses,
                         fonte: 'Yahoo Finance (ao vivo)',
                         atualizadoEm: new Date().toISOString()
                     };
@@ -392,6 +397,12 @@
 
         function atualizarDY() {
             const cota = lerMoeda('valorCota'), div = lerMoeda('dividendoMensal');
+            const dy = cota > 0 ? div * 12 / cota : 0;
+            $('dy-anual').title = '';
+            if (dy > 0.3) {
+                $('dy-anual').textContent = `DY anual estimado: ${(dy * 100).toLocaleString('pt-BR', { maximumFractionDigits: 1 })}% ⚠ valor fora do comum: confira o dividendo, porque o histórico deste fundo pode ter pagamentos irregulares.`;
+                return;
+            }
             $('dy-anual').textContent = cota > 0 && div > 0
                 ? `DY anual estimado: ${(div * 12 / cota * 100).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}% (${(div / cota * 100).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}% ao mês)`
                 : '';

@@ -42,28 +42,35 @@ async function yahoo(ticker) {
   return null;
 }
 
-// Média por pagamento dos dividendos pagos nos últimos N anos.
-// Se o fundo tem menos histórico, usa o que existe (historicoMeses avisa na tela).
-function media(lista, anos) {
+// Média mensal dos dividendos dos últimos N anos = soma dos pagamentos / meses do período.
+// Assim, fundos que pagam a cada 3 ou 6 meses não ficam inflados. Se o fundo tem menos
+// histórico que o período, divide pelos meses que existem (historicoMeses avisa na tela).
+// Pagamentos acima de 8% da cota num único evento são tratados como amortização e ignorados.
+function media(lista, anos, historicoMeses) {
   const corte = new Date();
   corte.setFullYear(corte.getFullYear() - anos);
-  const janela = lista.filter((d) => d.data >= corte.toISOString().slice(0, 10));
-  return janela.length ? +(janela.reduce((s, d) => s + d.valor, 0) / janela.length).toFixed(4) : 0;
+  const janela = lista.filter((d) => d.data > corte.toISOString().slice(0, 10));
+  if (!janela.length) return 0;
+  const meses = Math.max(1, Math.min(anos * 12, historicoMeses ?? anos * 12));
+  return +(janela.reduce((s, d) => s + d.valor, 0) / meses).toFixed(4);
 }
 
 function montar(nome, cota, divs, fonte, primeiroPregao) {
-  const lista = divs.filter((d) => d.valor > 0).sort((a, b) => a.data.localeCompare(b.data));
+  const lista = divs
+    .filter((d) => d.valor > 0 && d.valor <= 0.08 * cota)
+    .sort((a, b) => a.data.localeCompare(b.data));
   const ultimo = lista.at(-1);
   const inicio = primeiroPregao ? new Date(primeiroPregao * 1000) : lista[0] ? new Date(lista[0].data) : null;
+  const historicoMeses = inicio ? Math.max(1, Math.round((Date.now() - inicio) / (30.44 * 86400000))) : null;
   return {
     nome,
     cota: +Number(cota).toFixed(2),
     dividendo: ultimo ? +ultimo.valor.toFixed(4) : 0,
     dataDividendo: ultimo ? ultimo.data : null,
-    media12m: media(lista, 1),
-    media3a: media(lista, 3),
-    media5a: media(lista, 5),
-    historicoMeses: inicio ? Math.max(0, Math.round((Date.now() - inicio) / (30.44 * 86400000))) : null,
+    media12m: media(lista, 1, historicoMeses),
+    media3a: media(lista, 3, historicoMeses),
+    media5a: media(lista, 5, historicoMeses),
+    historicoMeses,
     fonte,
   };
 }
