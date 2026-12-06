@@ -14,4 +14,4 @@ Ao digitar parte do código ou do nome, a página mostra os FIIs de `data/fiis.j
 
 ## Simulação
 
-Mês 1: só o aporte inicial. A partir do mês 2: recebe os dividendos das cotas do mês anterior e faz o aporte mensal, reinvestindo tudo. Compra só cotas inteiras; o troco fica guardado para o mês seguinte. Cotação e dividendo ficam constantes no período. Não é recomendação de investimento.
+Mês 1: só o aporte inicial. A partir do mês 2: recebe os dividendos das cotas do mês anterior e faz o aporte mensal, reinvestindo tudo. Compra só cotas inteiras; o troco fica guardado para o mês seguinte. Cotação e dividendo ficam constantes no período. O dividendo pode ser a média dos últimos 12 meses (padrão) ou o último pago; a tela mostra o DY anual estimado. Não é recomendação de investimento.
