@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-21T21:33:04.025Z",
+ "atualizadoEm": "2026-12-22T03:07:52.122Z",
  "fiis": {
   "AAZQ11": {
    "nome": "Az Quest Sole Fundo De Investimento Nas Cadeias Produtivas Do Agronegocio - Fiagro - Imobiliario",
@@ -677,7 +677,7 @@
    "cota": 62.45,
    "dividendo": 1,
    "dataDividendo": "2026-11-24",
-   "media12m": 0.8833,
+   "media12m": 0.85,
    "media3a": 0.498,
    "media5a": 0.498,
    "historicoMeses": 35,
@@ -710,7 +710,7 @@
    "cota": 109.16,
    "dividendo": 0.83,
    "dataDividendo": "2026-11-24",
-   "media12m": 0.825,
+   "media12m": 0.7575,
    "media3a": 0.7211,
    "media5a": 0.7213,
    "historicoMeses": 41,
@@ -844,8 +844,8 @@
    "dataDividendo": "2026-12-09",
    "media12m": 1,
    "media3a": 1.0067,
-   "media5a": 1.0092,
-   "historicoMeses": 37,
+   "media5a": 0.9826,
+   "historicoMeses": 38,
    "fonte": "Yahoo Finance"
   },
   "CNES11": {
@@ -1689,7 +1689,7 @@
    "cota": 31,
    "dividendo": 0.36,
    "dataDividendo": "2026-11-24",
-   "media12m": 0.46,
+   "media12m": 0.395,
    "media3a": 0.6212,
    "media5a": 0.6212,
    "historicoMeses": 34,
@@ -2273,9 +2273,9 @@
    "dividendo": 0.75,
    "dataDividendo": "2026-12-01",
    "media12m": 0.8583,
-   "media3a": 0.83,
-   "media5a": 0.83,
-   "historicoMeses": 28,
+   "media3a": 0.8014,
+   "media5a": 0.8014,
+   "historicoMeses": 29,
    "fonte": "Yahoo Finance"
   },
   "IVBP11": {
@@ -2383,9 +2383,9 @@
    "dividendo": 0.08,
    "dataDividendo": "2026-12-01",
    "media12m": 0.0964,
-   "media3a": 0.092,
-   "media5a": 0.092,
-   "historicoMeses": 28,
+   "media3a": 0.0888,
+   "media5a": 0.0888,
+   "historicoMeses": 29,
    "fonte": "Yahoo Finance"
   },
   "JSRE11": {
@@ -3403,11 +3403,11 @@
   "RBIC11": {
    "nome": "JPP Capital Recebíveis Imobiliários Fundo de Investimento Imobiliário",
    "cota": 73.47,
-   "dividendo": 0,
-   "dataDividendo": null,
-   "media12m": 0,
-   "media3a": 0,
-   "media5a": 0,
+   "dividendo": 1.2,
+   "dataDividendo": "2026-12-01",
+   "media12m": 1.2083,
+   "media3a": 1.1042,
+   "media5a": 1.1679,
    "historicoMeses": 85,
    "fonte": "Yahoo Finance"
   },
@@ -4342,8 +4342,8 @@
    "dataDividendo": "2026-12-01",
    "media12m": 1.05,
    "media3a": 1.0178,
-   "media5a": 1.0149,
-   "historicoMeses": 37,
+   "media5a": 0.9882,
+   "historicoMeses": 38,
    "fonte": "Yahoo Finance"
   },
   "URHF11": {
