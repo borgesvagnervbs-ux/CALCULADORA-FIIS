@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-24T02:21:56.268Z",
+ "atualizadoEm": "2026-12-24T19:29:59.112Z",
  "fiis": {
   "AAZQ11": {
    "nome": "Az Quest Sole Fundo De Investimento Nas Cadeias Produtivas Do Agronegocio - Fiagro - Imobiliario",
@@ -108,7 +108,7 @@
    "media12m": 4.1024,
    "media3a": 3.2118,
    "media5a": 1.9271,
-   "historicoMeses": 247,
+   "historicoMeses": 248,
    "fonte": "Yahoo Finance"
   },
   "ALZC11": {
@@ -676,10 +676,10 @@
    "nome": "Fundo De Investimento Imobiliario Btg Pactual Terras Agricolas",
    "cota": 61.05,
    "dividendo": 1,
-   "dataDividendo": "2026-11-24",
-   "media12m": 0.85,
-   "media3a": 0.498,
-   "media5a": 0.498,
+   "dataDividendo": "2026-12-22",
+   "media12m": 0.9333,
+   "media3a": 0.5266,
+   "media5a": 0.5266,
    "historicoMeses": 35,
    "fonte": "Yahoo Finance"
   },
@@ -708,11 +708,11 @@
   "BTSI11": {
    "nome": "Btsp II Fundo De Investimento Imobiliario - Fii",
    "cota": 109.16,
-   "dividendo": 0.83,
-   "dataDividendo": "2026-11-24",
-   "media12m": 0.7575,
-   "media3a": 0.7211,
-   "media5a": 0.7213,
+   "dividendo": 4.45,
+   "dataDividendo": "2026-12-22",
+   "media12m": 1.1283,
+   "media3a": 0.8447,
+   "media5a": 0.8298,
    "historicoMeses": 41,
    "fonte": "Yahoo Finance"
   },
@@ -1193,10 +1193,10 @@
    "nome": "Fundo de Investimento Imobiliario - FII Edificio Galeria",
    "cota": 15.1,
    "dividendo": 0.06,
-   "dataDividendo": "2026-11-24",
-   "media12m": 0.0662,
-   "media3a": 0.0628,
-   "media5a": 0.0792,
+   "dataDividendo": "2026-12-22",
+   "media12m": 0.0712,
+   "media3a": 0.0644,
+   "media5a": 0.0802,
    "historicoMeses": 171,
    "fonte": "Yahoo Finance"
   },
@@ -1526,7 +1526,7 @@
    "dataDividendo": "2026-12-01",
    "media12m": 0.4685,
    "media3a": 0.3213,
-   "media5a": 0.2224,
+   "media5a": 0.2225,
    "historicoMeses": 52,
    "fonte": "Yahoo Finance"
   },
@@ -1635,9 +1635,9 @@
    "dividendo": 0.6805,
    "dataDividendo": "2026-12-08",
    "media12m": 0.7426,
-   "media3a": 0.7994,
-   "media5a": 0.7994,
-   "historicoMeses": 22,
+   "media3a": 0.7647,
+   "media5a": 0.7647,
+   "historicoMeses": 23,
    "fonte": "Yahoo Finance"
   },
   "GRUL11": {
@@ -1658,8 +1658,8 @@
    "dataDividendo": "2026-12-08",
    "media12m": 0.0917,
    "media3a": 0.0947,
-   "media5a": 0.102,
-   "historicoMeses": 45,
+   "media5a": 0.0998,
+   "historicoMeses": 46,
    "fonte": "Yahoo Finance"
   },
   "GSFI11": {
@@ -1687,11 +1687,11 @@
   "GZIT11": {
    "nome": "Gazit Malls Fundo De Investimento Imobiliario",
    "cota": 30.28,
-   "dividendo": 0.36,
-   "dataDividendo": "2026-11-24",
-   "media12m": 0.395,
-   "media3a": 0.6034,
-   "media5a": 0.6034,
+   "dividendo": 0.42,
+   "dataDividendo": "2026-12-22",
+   "media12m": 0.43,
+   "media3a": 0.6154,
+   "media5a": 0.6154,
    "historicoMeses": 35,
    "fonte": "Yahoo Finance"
   },
@@ -1747,7 +1747,7 @@
    "media12m": 2.6005,
    "media3a": 3.1804,
    "media5a": 2.6525,
-   "historicoMeses": 247,
+   "historicoMeses": 248,
    "fonte": "Yahoo Finance"
   },
   "HCTR11": {
@@ -2171,11 +2171,11 @@
   "IDUA11": {
    "nome": "Fundo De Investimento Imobiliario De Unidades Autonomas IV",
    "cota": 29.06,
-   "dividendo": 0.0914,
-   "dataDividendo": "2026-11-24",
-   "media12m": 0.2009,
-   "media3a": 0.2009,
-   "media5a": 0.2009,
+   "dividendo": 0.0509,
+   "dataDividendo": "2026-12-22",
+   "media12m": 0.2137,
+   "media3a": 0.2137,
+   "media5a": 0.2137,
    "historicoMeses": 4,
    "fonte": "Yahoo Finance"
   },
@@ -2287,6 +2287,17 @@
    "media3a": 0,
    "media5a": 0,
    "historicoMeses": null,
+   "fonte": "Yahoo Finance"
+  },
+  "IVCI11": {
+   "nome": "IVCI11",
+   "cota": 101.2,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": 1,
    "fonte": "Yahoo Finance"
   },
   "JASC11": {
@@ -2680,9 +2691,9 @@
    "dividendo": 2.7529,
    "dataDividendo": "2026-12-07",
    "media12m": 2.866,
-   "media3a": 4.4232,
-   "media5a": 4.4232,
-   "historicoMeses": 34,
+   "media3a": 4.2968,
+   "media5a": 4.2968,
+   "historicoMeses": 35,
    "fonte": "Yahoo Finance"
   },
   "LRDI11": {
@@ -2705,6 +2716,17 @@
    "media3a": 1.1156,
    "media5a": 1.206,
    "historicoMeses": 56,
+   "fonte": "Yahoo Finance"
+  },
+  "LSII11": {
+   "nome": "FII LSII    CI",
+   "cota": 11,
+   "dividendo": 0,
+   "dataDividendo": null,
+   "media12m": 0,
+   "media3a": 0,
+   "media5a": 0,
+   "historicoMeses": null,
    "fonte": "Yahoo Finance"
   },
   "LSOI11": {
@@ -3154,8 +3176,8 @@
    "dataDividendo": "2026-12-01",
    "media12m": 0.9583,
    "media3a": 0.9383,
-   "media5a": 0.9631,
-   "historicoMeses": 52,
+   "media5a": 0.9449,
+   "historicoMeses": 53,
    "fonte": "Yahoo Finance"
   },
   "PLCR11": {
@@ -3353,7 +3375,7 @@
    "media12m": 0,
    "media3a": 0,
    "media5a": 0,
-   "historicoMeses": 192,
+   "historicoMeses": 193,
    "fonte": "Yahoo Finance"
   },
   "RBFM11": {
@@ -3582,9 +3604,9 @@
    "dividendo": 1.1,
    "dataDividendo": "2026-12-14",
    "media12m": 1.15,
-   "media3a": 1.1294,
-   "media5a": 1.1294,
-   "historicoMeses": 17,
+   "media3a": 1.0667,
+   "media5a": 1.0667,
+   "historicoMeses": 18,
    "fonte": "Yahoo Finance"
   },
   "RDIV11": {
@@ -4133,8 +4155,8 @@
    "dataDividendo": "2026-12-08",
    "media12m": 0.0982,
    "media3a": 0.0991,
-   "media5a": 0.0965,
-   "historicoMeses": 52,
+   "media5a": 0.0947,
+   "historicoMeses": 53,
    "fonte": "Yahoo Finance"
   },
   "STRX11": {
@@ -4209,9 +4231,9 @@
    "dividendo": 2.9,
    "dataDividendo": "2026-11-18",
    "media12m": 2.6,
-   "media3a": 2.7471,
-   "media5a": 2.7471,
-   "historicoMeses": 34,
+   "media3a": 2.6686,
+   "media5a": 2.6686,
+   "historicoMeses": 35,
    "fonte": "Yahoo Finance"
   },
   "TMPS11": {
