@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2027-01-01T02:30:08.368Z",
+ "atualizadoEm": "2027-01-01T20:42:10.978Z",
  "fiis": {
   "AAZQ11": {
    "nome": "Az Quest Sole Fundo De Investimento Nas Cadeias Produtivas Do Agronegocio - Fiagro - Imobiliario",
@@ -4045,8 +4045,8 @@
    "dataDividendo": "2026-12-16",
    "media12m": 1,
    "media3a": 0.9875,
-   "media5a": 1.0125,
-   "historicoMeses": 58,
+   "media5a": 0.9953,
+   "historicoMeses": 59,
    "fonte": "Yahoo Finance"
   },
   "SNEL11": {
@@ -4816,7 +4816,7 @@
    "media12m": 0.88,
    "media3a": 0.8806,
    "media5a": 0.8558,
-   "historicoMeses": 84,
+   "historicoMeses": 85,
    "fonte": "Yahoo Finance"
   },
   "XPCM11": {
